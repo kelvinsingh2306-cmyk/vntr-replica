@@ -1,0 +1,40 @@
+[
+ {
+  "key": "2026-12-11|A",
+  "date": "2026-12-11",
+  "strategy": "A",
+  "trend": "down",
+  "decision": "SKIP",
+  "why": "Day after a wild day (yesterday's range was 1.6x normal).",
+  "side": "",
+  "entry_time": "",
+  "entry": null,
+  "stop": null,
+  "target": null,
+  "exit_time": "",
+  "exit": null,
+  "result": "",
+  "pnl": 0.0,
+  "range_pts": 199.25,
+  "total": 0.0
+ },
+ {
+  "key": "2026-12-11|A7",
+  "date": "2026-12-11",
+  "strategy": "A7",
+  "trend": "down",
+  "decision": "SKIP",
+  "why": "Day after a wild day (yesterday's range was 1.6x normal).",
+  "side": "",
+  "entry_time": "",
+  "entry": null,
+  "stop": null,
+  "target": null,
+  "exit_time": "",
+  "exit": null,
+  "result": "",
+  "pnl": 0.0,
+  "range_pts": 199.25,
+  "total": 0.0
+ }
+]
