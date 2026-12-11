@@ -14,7 +14,9 @@ RES, SRC = ROOT / "results", Path(__file__).resolve().parent
 OUT = RES / "dashboard"; OUT.mkdir(exist_ok=True)
 SHORT = {"ORB 9:00-11:00 (current)": "ORB 9-11am", "ORB from 9:30 open": "ORB 9:30 open",
          "ICT Silver Bullet (FVG 10-11am after sweep)": "ICT Silver Bullet", "ICT liquidity sweep reversal": "ICT liquidity sweep",
-         "ICT FVG in 9:30-11 killzone": "ICT FVG killzone", "VWAP reversion": "VWAP reversion", "Gap fade": "Gap fade"}
+         "ICT FVG in 9:30-11 killzone": "ICT FVG killzone", "VWAP reversion": "VWAP reversion", "Gap fade": "Gap fade",
+         "5-min ORB (Zarattini paper)": "5-min ORB (paper)", "Intraday momentum (Gao et al.)": "Last-half-hour momentum",
+         "Noise-area momentum (Zarattini et al.)": "Noise-area momentum"}
 
 
 def meta(note):
@@ -67,7 +69,7 @@ def main():
     write("zoo_configs", [{"key": f"{SHORT[r.family]}|{r.params}", "strategy": SHORT[r.family], "settings": r.params,
                            "disc_pf": r.discovery_profit_factor, "test_pf": r.test_profit_factor, "recent_pf": r.recent_profit_factor,
                            "test_trades": int(r.test_trades), "picked": "yes" if (r.params in picks and best[r.family]["params"] == r.params) else "no"}
-                          for r in g.itertuples()], "Every setting tried for every strategy (162 in all). Each dot is one setting's profit factor on 2023-2026.")
+                          for r in g.itertuples()], "Every setting tried for every strategy (all of them). Each dot is one setting's profit factor on 2023-2026.")
 
     lrows = []
     for r in lu.itertuples():

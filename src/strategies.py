@@ -285,3 +285,107 @@ def gen_gap(D, gmin=0.2, gmax=0.8, stop_frac=1.0, exit_at=m(12), use_trend=False
     t["side"] = np.where(bad, 0, side)
     t["exit_i"][:] = exit_at
     return t
+
+
+# ------------------------------------------------------------------ documented strategies from research papers
+
+def gen_orb5_paper(D, tp_r=10.0, use_trend=False):
+    """Zarattini & Aziz (2023) 5-minute ORB: direction of the first 5-minute candle (9:30-9:35),
+    enter at the next candle's open, stop at the other end of the first candle, target tp_r x risk
+    or the close."""
+    t = empty(D["nd"])
+    O, H, L, C = D["O"], D["H"], D["L"], D["C"]
+    o1, c1 = O[:, 30], C[:, 34]
+    h1, l1 = H[:, 30:35].max(1), L[:, 30:35].min(1)
+    side = np.sign(c1 - o1).astype(np.int64)
+    if use_trend:
+        side = np.where(side * D["trend"] > 0, side, 0)
+    e = O[:, 35]
+    st = np.where(side > 0, l1 - TICK, h1 + TICK)
+    risk = np.abs(e - st)
+    side = np.where(risk >= 2.0, side, 0)
+    t["ent_i"][:] = 34; t["side"] = side; t["entry"] = e; t["stop"] = st; t["tgt"] = e + side * tp_r * risk
+    t["exit_i"][:] = 419
+    return t
+
+
+def gen_intraday_mom(D, min_move_atr=0.0, stop_atr=0.5, use_trend=False):
+    """Gao, Han, Li & Zhou (JFE 2018) market intraday momentum: the return from yesterday's close
+    to 10:00 ET predicts the last half hour. Enter at 15:30 in that direction, exit at 16:00."""
+    t = empty(D["nd"])
+    r = D["C"][:, 59] - D["prev_close"]
+    atr = D["atr"]
+    side = np.where(np.abs(r) >= min_move_atr * atr, np.sign(r), 0)
+    side = np.nan_to_num(side).astype(np.int64)
+    if use_trend:
+        side = np.where(side * D["trend"] > 0, side, 0)
+    e = D["C"][:, 389]
+    risk = np.nan_to_num(stop_atr * atr, nan=50.0)
+    t["ent_i"][:] = 389; t["side"] = side; t["entry"] = e; t["stop"] = e - side * risk; t["tgt"] = e + side * 100 * risk
+    t["exit_i"][:] = 419
+    return t
+
+
+@numba.njit(cache=True)
+def _noise(O, H, L, C, V, prev_close, sig, vm, step, trend, use_trend):
+    """Zarattini, Aziz & Barbon (2024) 'noise area' intraday momentum. Checks at every `step`
+    minutes from 10:00: above the upper band -> long, below the lower band -> short; a long exits
+    when price is back below max(upper band, VWAP) (mirror for shorts). Flat at 16:00.
+    Returns points per contract, max adverse excursion in points, number of round trips."""
+    nd, nm = C.shape
+    pts = np.zeros(nd); mae = np.zeros(nd); ntr = np.zeros(nd, np.int64); risk = np.zeros(nd)
+    for d in range(nd):
+        if np.isnan(prev_close[d]) or np.isnan(sig[d, 0]):
+            continue
+        o = O[d, 30]
+        up_ref = max(o, prev_close[d]); lo_ref = min(o, prev_close[d])
+        pv = 0.0; vv = 0.0
+        pos = 0; e = 0.0; real = 0.0; worst = 0.0
+        risk[d] = sig[d, 30] * vm * o
+        for i in range(30, nm):
+            tp = (H[d, i] + L[d, i] + C[d, i]) / 3; v = max(V[d, i], 1.0)
+            pv += tp * v; vv += v
+            vw = pv / vv
+            if pos != 0:
+                adv = (e - L[d, i]) * pos if pos > 0 else (H[d, i] - e)
+                if real - adv < worst:
+                    worst = real - adv
+            if i < 59 or (i + 1 - 30) % step != 0 or i >= nm - 1:
+                continue
+            s_ = sig[d, i - 30] * vm
+            ub = up_ref * (1 + s_); lb = lo_ref * (1 - s_)
+            c = C[d, i]
+            # exits
+            if pos > 0 and c < max(ub, vw):
+                real += (c - e); pos = 0
+            elif pos < 0 and c > min(lb, vw):
+                real += (e - c); pos = 0
+            # entries / reversals
+            want = 0
+            if c > ub:
+                want = 1
+            elif c < lb:
+                want = -1
+            if use_trend and want * trend[d] <= 0:
+                want = 0
+            if want != 0 and want != pos:
+                if pos != 0:
+                    real += (c - e) * pos
+                pos = want; e = c; ntr[d] += 1
+        if pos != 0:
+            real += (C[d, nm - 1] - e) * pos
+        pts[d] = real; mae[d] = -worst
+    return pts, mae, ntr, risk
+
+
+def noise_sigma(D, lookback=14):
+    """sigma[d, k] = mean over the previous `lookback` days of |close at minute 30+k / 9:30 open - 1|."""
+    O, C = D["O"], D["C"]
+    mv = np.abs(C[:, 30:] / O[:, 30:31] - 1)
+    s = pd.DataFrame(mv).rolling(lookback).mean().shift(1).to_numpy()
+    return s
+
+
+def run_noise(D, vm=1.0, step=30, use_trend=False, lookback=14):
+    sig = noise_sigma(D, lookback)
+    return _noise(D["O"], D["H"], D["L"], D["C"], D["V"], D["prev_close"], sig, vm, step, D["trend"], use_trend)

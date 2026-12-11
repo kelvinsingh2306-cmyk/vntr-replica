@@ -46,7 +46,14 @@ def prep():
 
 
 def daily(D, t, risk_budget=None, qty=2, vix_min=0):
-    pts, mae, xi = S.exits(D["O"], D["H"], D["L"], D["C"], t["ent_i"], t["side"], t["entry"], t["stop"], t["tgt"], t["exit_i"], t["limit_fill"])
+    if isinstance(t, tuple):  # multi-trade strategies return (points, mae, round trips, risk proxy)
+        pts, mae, ntr, rk = t
+        side = (ntr > 0).astype(np.int64)
+        t = {"entry": np.zeros(D["nd"]), "stop": rk, "side": side}
+        ntrades = ntr
+    else:
+        pts, mae, xi = S.exits(D["O"], D["H"], D["L"], D["C"], t["ent_i"], t["side"], t["entry"], t["stop"], t["tgt"], t["exit_i"], t["limit_fill"])
+        ntrades = (t["side"] != 0).astype(np.int64)
     side = t["side"].copy()
     if vix_min:
         side = np.where(D["vix"] >= vix_min, side, 0)
@@ -56,7 +63,7 @@ def daily(D, t, risk_budget=None, qty=2, vix_min=0):
     else:
         q = np.full(D["nd"], float(qty))
     q = np.where(side != 0, q, 0)
-    pnl = pts * MULT * q - COST * q
+    pnl = pts * MULT * q - COST * q * np.maximum(ntrades, 1)
     worst = -(mae * MULT * q + COST * q)
     hit = (q > 0) & (-worst >= LUCID["dll"])
     pnl = np.where(hit, -LUCID["dll"] - 0.25 * MULT * q, pnl)
@@ -160,6 +167,12 @@ def grids(D):
                                         for tp, g, tr in itertools.product([1.0, 2.0, 3.0], [1.0, 3.0, 6.0], [False, True])]
     G["VWAP reversion"] = [((k, sk, tr), lambda k=k, sk=sk, tr=tr: S.gen_vwap(D, S.m(10, 30), S.m(15), k, sk, tr))
                            for k, sk, tr in itertools.product([1.5, 2.0, 2.5, 3.0], [0.5, 1.0, 1.5], [False, True])]
+    G["5-min ORB (Zarattini paper)"] = [((tp, tr), lambda tp=tp, tr=tr: S.gen_orb5_paper(D, tp, tr))
+                                        for tp, tr in itertools.product([2.0, 5.0, 10.0], [False, True])]
+    G["Intraday momentum (Gao et al.)"] = [((mv, sa, tr), lambda mv=mv, sa=sa, tr=tr: S.gen_intraday_mom(D, mv, sa, tr))
+                                           for mv, sa, tr in itertools.product([0.0, 0.1, 0.25], [0.25, 0.5], [False, True])]
+    G["Noise-area momentum (Zarattini et al.)"] = [((vm, st, tr), lambda vm=vm, st=st, tr=tr: S.run_noise(D, vm, st, tr))
+                                                   for vm, st, tr in itertools.product([1.0, 1.5, 2.0], [30, 60], [False, True])]
     G["Gap fade"] = [((lo, hi, sf, ex, tr), lambda lo=lo, hi=hi, sf=sf, ex=ex, tr=tr: S.gen_gap(D, lo, hi, sf, ex, tr))
                      for lo, hi, sf, ex, tr in itertools.product([0.1, 0.25], [0.6, 1.0], [0.5, 1.0], [S.m(11), S.m(15, 55)], [False, True])]
     return G
