@@ -1,0 +1,730 @@
+{
+ "data": [
+  "2019-01-02",
+  "2026-12-09"
+ ],
+ "days": 1980,
+ "discovery": "2019-01-02 to 2022-12-31",
+ "test": "2023-01-01 to 2026-12-09",
+ "baseline": {
+  "split": {
+   "discovery": {
+    "days": 1001,
+    "net": 12395.5,
+    "avg_day": 12.383116883116884,
+    "std_day": 198.7062840593506,
+    "sharpe": 0.989278659716273,
+    "win_rate": 0.36663336663336665,
+    "avg_win": 193.12806539509538,
+    "avg_loss": -196.25,
+    "profit_factor": 1.2119522934211089,
+    "max_dd": -4915.0,
+    "trades": 666,
+    "per_trade": 18.61186186186186
+   },
+   "test": {
+    "days": 979,
+    "net": 10384.0,
+    "avg_day": 10.606741573033707,
+    "std_day": 273.35227519690176,
+    "sharpe": 0.6159700057977486,
+    "win_rate": 0.33605720122574056,
+    "avg_win": 277.27963525835867,
+    "avg_loss": -259.1057692307692,
+    "profit_factor": 1.1284496728145372,
+    "max_dd": -4311.5,
+    "trades": 641,
+    "per_trade": 16.1996879875195
+   },
+   "all": {
+    "days": 1980,
+    "net": 22779.5,
+    "avg_day": 11.50479797979798,
+    "std_day": 238.49297694641575,
+    "sharpe": 0.7657793884326257,
+    "win_rate": 0.3515151515151515,
+    "avg_win": 232.9066091954023,
+    "avg_loss": -228.39918032786886,
+    "profit_factor": 1.1635007733799394,
+    "max_dd": -4915.0,
+    "trades": 1307,
+    "per_trade": 17.42884468247896
+   }
+  },
+  "years": {
+   "2019": {
+    "net": -1071,
+    "trades": 152,
+    "pf": 0.84
+   },
+   "2020": {
+    "net": -610,
+    "trades": 171,
+    "pf": 0.97
+   },
+   "2021": {
+    "net": 3600,
+    "trades": 167,
+    "pf": 1.28
+   },
+   "2022": {
+    "net": 10477,
+    "trades": 176,
+    "pf": 1.49
+   },
+   "2023": {
+    "net": 1204,
+    "trades": 179,
+    "pf": 1.07
+   },
+   "2024": {
+    "net": -1334,
+    "trades": 164,
+    "pf": 0.93
+   },
+   "2025": {
+    "net": 4710,
+    "trades": 160,
+    "pf": 1.24
+   },
+   "2026": {
+    "net": 5804,
+    "trades": 138,
+    "pf": 1.23
+   }
+  }
+ },
+ "filter_tables": {
+  "vix": [
+   {
+    "bucket": "<15",
+    "disc_trades": 95,
+    "disc_per_trade": -5.1,
+    "test_trades": 177,
+    "test_per_trade": -12.4
+   },
+   {
+    "bucket": "15-20",
+    "disc_trades": 187,
+    "disc_per_trade": 7.4,
+    "test_trades": 344,
+    "test_per_trade": 23.9
+   },
+   {
+    "bucket": "20-25",
+    "disc_trades": 170,
+    "disc_per_trade": 35.6,
+    "test_trades": 86,
+    "test_per_trade": -18.9
+   },
+   {
+    "bucket": "25-30",
+    "disc_trades": 115,
+    "disc_per_trade": 38.0,
+    "test_trades": 22,
+    "test_per_trade": 111.9
+   },
+   {
+    "bucket": "30+",
+    "disc_trades": 99,
+    "disc_per_trade": 10.9,
+    "test_trades": 12,
+    "test_per_trade": 293.0
+   }
+  ],
+  "gap_atr": [
+   {
+    "bucket": "big down",
+    "disc_trades": 90,
+    "disc_per_trade": 49.0,
+    "test_trades": 79,
+    "test_per_trade": 50.8
+   },
+   {
+    "bucket": "down",
+    "disc_trades": 121,
+    "disc_per_trade": -20.4,
+    "test_trades": 118,
+    "test_per_trade": -10.6
+   },
+   {
+    "bucket": "flat",
+    "disc_trades": 170,
+    "disc_per_trade": 18.5,
+    "test_trades": 169,
+    "test_per_trade": -2.1
+   },
+   {
+    "bucket": "up",
+    "disc_trades": 170,
+    "disc_per_trade": 25.5,
+    "test_trades": 155,
+    "test_per_trade": 11.7
+   },
+   {
+    "bucket": "big up",
+    "disc_trades": 102,
+    "disc_per_trade": 31.2,
+    "test_trades": 120,
+    "test_per_trade": 51.4
+   }
+  ],
+  "or_atr": [
+   {
+    "bucket": "<0.3",
+    "disc_trades": 22,
+    "disc_per_trade": 43.2,
+    "test_trades": 27,
+    "test_per_trade": -42.5
+   },
+   {
+    "bucket": "0.3-0.45",
+    "disc_trades": 127,
+    "disc_per_trade": 7.8,
+    "test_trades": 116,
+    "test_per_trade": -3.1
+   },
+   {
+    "bucket": "0.45-0.6",
+    "disc_trades": 174,
+    "disc_per_trade": 22.4,
+    "test_trades": 161,
+    "test_per_trade": -6.8
+   },
+   {
+    "bucket": "0.6-0.8",
+    "disc_trades": 169,
+    "disc_per_trade": 16.0,
+    "test_trades": 176,
+    "test_per_trade": 26.5
+   },
+   {
+    "bucket": "0.8+",
+    "disc_trades": 161,
+    "disc_per_trade": 25.2,
+    "test_trades": 161,
+    "test_per_trade": 51.7
+   }
+  ],
+  "entry_hour": [
+   {
+    "bucket": "12:00",
+    "disc_trades": 336,
+    "disc_per_trade": 12.3,
+    "test_trades": 314,
+    "test_per_trade": 25.9
+   },
+   {
+    "bucket": "13:00",
+    "disc_trades": 149,
+    "disc_per_trade": 44.7,
+    "test_trades": 146,
+    "test_per_trade": 1.0
+   },
+   {
+    "bucket": "14:00",
+    "disc_trades": 88,
+    "disc_per_trade": -27.3,
+    "test_trades": 104,
+    "test_per_trade": 18.0
+   },
+   {
+    "bucket": "15:00",
+    "disc_trades": 93,
+    "disc_per_trade": 43.0,
+    "test_trades": 77,
+    "test_per_trade": 3.1
+   }
+  ],
+  "dow": [
+   {
+    "bucket": "Mon",
+    "disc_trades": 123,
+    "disc_per_trade": 57.3,
+    "test_trades": 117,
+    "test_per_trade": -17.0
+   },
+   {
+    "bucket": "Tue",
+    "disc_trades": 134,
+    "disc_per_trade": -6.5,
+    "test_trades": 133,
+    "test_per_trade": -3.3
+   },
+   {
+    "bucket": "Wed",
+    "disc_trades": 144,
+    "disc_per_trade": -3.6,
+    "test_trades": 140,
+    "test_per_trade": 18.0
+   },
+   {
+    "bucket": "Thu",
+    "disc_trades": 136,
+    "disc_per_trade": 40.0,
+    "test_trades": 127,
+    "test_per_trade": 72.6
+   },
+   {
+    "bucket": "Fri",
+    "disc_trades": 129,
+    "disc_per_trade": 10.1,
+    "test_trades": 124,
+    "test_per_trade": 8.6
+   }
+  ],
+  "vol_ratio": [
+   {
+    "bucket": "<0.8",
+    "disc_trades": 167,
+    "disc_per_trade": 29.8,
+    "test_trades": 128,
+    "test_per_trade": -26.0
+   },
+   {
+    "bucket": "0.8-1",
+    "disc_trades": 161,
+    "disc_per_trade": 12.0,
+    "test_trades": 154,
+    "test_per_trade": -9.6
+   },
+   {
+    "bucket": "1-1.25",
+    "disc_trades": 138,
+    "disc_per_trade": 11.1,
+    "test_trades": 159,
+    "test_per_trade": 32.1
+   },
+   {
+    "bucket": "1.25-1.6",
+    "disc_trades": 108,
+    "disc_per_trade": 28.6,
+    "test_trades": 122,
+    "test_per_trade": 1.7
+   },
+   {
+    "bucket": "1.6+",
+    "disc_trades": 92,
+    "disc_per_trade": 9.4,
+    "test_trades": 78,
+    "test_per_trade": 126.8
+   }
+  ],
+  "with_trend": [
+   {
+    "bucket": "against 20-day trend",
+    "disc_trades": 296,
+    "disc_per_trade": -0.4,
+    "test_trades": 300,
+    "test_per_trade": 0.8
+   },
+   {
+    "bucket": "with 20-day trend",
+    "disc_trades": 357,
+    "disc_per_trade": 35.7,
+    "test_trades": 341,
+    "test_per_trade": 29.7
+   }
+  ],
+  "with_trend50": [
+   {
+    "bucket": "against 50-day trend",
+    "disc_trades": 295,
+    "disc_per_trade": 5.4,
+    "test_trades": 302,
+    "test_per_trade": -4.5
+   },
+   {
+    "bucket": "with 50-day trend",
+    "disc_trades": 333,
+    "disc_per_trade": 35.6,
+    "test_trades": 339,
+    "test_per_trade": 34.6
+   }
+  ],
+  "side": [
+   {
+    "bucket": "short",
+    "disc_trades": 280,
+    "disc_per_trade": 18.4,
+    "test_trades": 270,
+    "test_per_trade": 42.7
+   },
+   {
+    "bucket": "long",
+    "disc_trades": 386,
+    "disc_per_trade": 18.8,
+    "test_trades": 371,
+    "test_per_trade": -3.1
+   }
+  ],
+  "fomc": [
+   {
+    "bucket": "normal day",
+    "disc_trades": 642,
+    "disc_per_trade": 19.3,
+    "test_trades": 618,
+    "test_per_trade": 19.4
+   },
+   {
+    "bucket": "Fed day",
+    "disc_trades": 24,
+    "disc_per_trade": -0.2,
+    "test_trades": 23,
+    "test_per_trade": -69.1
+   }
+  ]
+ },
+ "ideas": [
+  {
+   "idea": "VIX <= 25",
+   "discovery_net": 6950.5,
+   "discovery_profit_factor": 1.228,
+   "discovery_trades": 452,
+   "discovery_per_trade": 15.377,
+   "discovery_max_dd": -2263.5,
+   "test_net": 4406.5,
+   "test_profit_factor": 1.058,
+   "test_trades": 607,
+   "test_per_trade": 7.259,
+   "test_max_dd": -4311.5,
+   "keep": false
+  },
+  {
+   "idea": "VIX >= 15",
+   "discovery_net": 12959.0,
+   "discovery_profit_factor": 1.236,
+   "discovery_trades": 572,
+   "discovery_per_trade": 22.656,
+   "discovery_max_dd": -4498.0,
+   "test_net": 13274.5,
+   "test_profit_factor": 1.213,
+   "test_trades": 465,
+   "test_per_trade": 28.547,
+   "test_max_dd": -3842.5,
+   "keep": true
+  },
+  {
+   "idea": "skip big gaps (|gap| > 0.5 ATR)",
+   "discovery_net": 5011.5,
+   "discovery_profit_factor": 1.124,
+   "discovery_trades": 461,
+   "discovery_per_trade": 10.871,
+   "discovery_max_dd": -2783.0,
+   "test_net": 208.0,
+   "test_profit_factor": 1.004,
+   "test_trades": 442,
+   "test_per_trade": 0.471,
+   "test_max_dd": -3200.5,
+   "keep": false
+  },
+  {
+   "idea": "range not huge (< 0.8 ATR)",
+   "discovery_net": 8550.0,
+   "discovery_profit_factor": 1.213,
+   "discovery_trades": 492,
+   "discovery_per_trade": 17.378,
+   "discovery_max_dd": -1884.0,
+   "test_net": 2055.5,
+   "test_profit_factor": 1.038,
+   "test_trades": 480,
+   "test_per_trade": 4.282,
+   "test_max_dd": -4149.5,
+   "keep": false
+  },
+  {
+   "idea": "range not tiny (> 0.3 ATR)",
+   "discovery_net": 11660.0,
+   "discovery_profit_factor": 1.206,
+   "discovery_trades": 631,
+   "discovery_per_trade": 18.479,
+   "discovery_max_dd": -4572.5,
+   "test_net": 11532.0,
+   "test_profit_factor": 1.148,
+   "test_trades": 614,
+   "test_per_trade": 18.782,
+   "test_max_dd": -4407.5,
+   "keep": false
+  },
+  {
+   "idea": "skip Fed days",
+   "discovery_net": 12399.5,
+   "discovery_profit_factor": 1.219,
+   "discovery_trades": 642,
+   "discovery_per_trade": 19.314,
+   "discovery_max_dd": -4951.0,
+   "test_net": 11973.5,
+   "test_profit_factor": 1.156,
+   "test_trades": 618,
+   "test_per_trade": 19.375,
+   "test_max_dd": -4570.5,
+   "keep": false
+  },
+  {
+   "idea": "skip Mondays",
+   "discovery_net": 5344.5,
+   "discovery_profit_factor": 1.106,
+   "discovery_trades": 543,
+   "discovery_per_trade": 9.843,
+   "discovery_max_dd": -4314.5,
+   "test_net": 12378.5,
+   "test_profit_factor": 1.187,
+   "test_trades": 524,
+   "test_per_trade": 23.623,
+   "test_max_dd": -4603.0,
+   "keep": false
+  },
+  {
+   "idea": "with 20-day trend only",
+   "discovery_net": 12738.0,
+   "discovery_profit_factor": 1.458,
+   "discovery_trades": 357,
+   "discovery_per_trade": 35.681,
+   "discovery_max_dd": -1782.5,
+   "test_net": 10133.5,
+   "test_profit_factor": 1.265,
+   "test_trades": 341,
+   "test_per_trade": 29.717,
+   "test_max_dd": -3881.0,
+   "keep": true
+  },
+  {
+   "idea": "with 50-day trend only",
+   "discovery_net": 11856.5,
+   "discovery_profit_factor": 1.471,
+   "discovery_trades": 333,
+   "discovery_per_trade": 35.605,
+   "discovery_max_dd": -2369.0,
+   "test_net": 11739.0,
+   "test_profit_factor": 1.329,
+   "test_trades": 339,
+   "test_per_trade": 34.628,
+   "test_max_dd": -4426.5,
+   "keep": true
+  },
+  {
+   "idea": "breakout hour volume >= 1.0x normal",
+   "discovery_net": 5477.0,
+   "discovery_profit_factor": 1.159,
+   "discovery_trades": 341,
+   "discovery_per_trade": 16.062,
+   "discovery_max_dd": -2445.5,
+   "test_net": 15201.0,
+   "test_profit_factor": 1.32,
+   "test_trades": 359,
+   "test_per_trade": 42.343,
+   "test_max_dd": -4615.0,
+   "keep": false
+  },
+  {
+   "idea": "breakout hour volume >= 1.25x normal",
+   "discovery_net": 3958.0,
+   "discovery_profit_factor": 1.209,
+   "discovery_trades": 200,
+   "discovery_per_trade": 19.79,
+   "discovery_max_dd": -2681.5,
+   "test_net": 10094.5,
+   "test_profit_factor": 1.333,
+   "test_trades": 200,
+   "test_per_trade": 50.472,
+   "test_max_dd": -3347.5,
+   "keep": false
+  },
+  {
+   "idea": "target 1.5R",
+   "discovery_net": 11626.0,
+   "discovery_profit_factor": 1.186,
+   "discovery_trades": 666,
+   "discovery_per_trade": 17.456,
+   "discovery_max_dd": -5299.0,
+   "test_net": 8553.0,
+   "test_profit_factor": 1.1,
+   "test_trades": 641,
+   "test_per_trade": 13.343,
+   "test_max_dd": -4859.5,
+   "keep": false
+  },
+  {
+   "idea": "target 2R",
+   "discovery_net": 10195.5,
+   "discovery_profit_factor": 1.16,
+   "discovery_trades": 666,
+   "discovery_per_trade": 15.309,
+   "discovery_max_dd": -5537.5,
+   "test_net": 10411.0,
+   "test_profit_factor": 1.12,
+   "test_trades": 641,
+   "test_per_trade": 16.242,
+   "test_max_dd": -4901.0,
+   "keep": false
+  },
+  {
+   "idea": "target 3R",
+   "discovery_net": 11831.5,
+   "discovery_profit_factor": 1.185,
+   "discovery_trades": 666,
+   "discovery_per_trade": 17.765,
+   "discovery_max_dd": -5745.5,
+   "test_net": 8871.5,
+   "test_profit_factor": 1.101,
+   "test_trades": 641,
+   "test_per_trade": 13.84,
+   "test_max_dd": -6735.0,
+   "keep": false
+  },
+  {
+   "idea": "no target, hold to 4pm",
+   "discovery_net": 11875.0,
+   "discovery_profit_factor": 1.186,
+   "discovery_trades": 666,
+   "discovery_per_trade": 17.83,
+   "discovery_max_dd": -6318.0,
+   "test_net": 9597.0,
+   "test_profit_factor": 1.109,
+   "test_trades": 641,
+   "test_per_trade": 14.972,
+   "test_max_dd": -7123.5,
+   "keep": false
+  },
+  {
+   "idea": "breakeven after 1R, 2R target",
+   "discovery_net": 11469.5,
+   "discovery_profit_factor": 1.195,
+   "discovery_trades": 666,
+   "discovery_per_trade": 17.221,
+   "discovery_max_dd": -4935.0,
+   "test_net": 11269.0,
+   "test_profit_factor": 1.139,
+   "test_trades": 641,
+   "test_per_trade": 17.58,
+   "test_max_dd": -5134.0,
+   "keep": false
+  },
+  {
+   "idea": "half off at 1R, rest to 2R",
+   "discovery_net": 11932.5,
+   "discovery_profit_factor": 1.204,
+   "discovery_trades": 666,
+   "discovery_per_trade": 17.917,
+   "discovery_max_dd": -4925.0,
+   "test_net": 10826.5,
+   "test_profit_factor": 1.134,
+   "test_trades": 641,
+   "test_per_trade": 16.89,
+   "test_max_dd": -4329.25,
+   "keep": false
+  },
+  {
+   "idea": "half off at 1R, rest to 4pm",
+   "discovery_net": 12893.5,
+   "discovery_profit_factor": 1.22,
+   "discovery_trades": 666,
+   "discovery_per_trade": 19.36,
+   "discovery_max_dd": -5357.5,
+   "test_net": 10406.5,
+   "test_profit_factor": 1.129,
+   "test_trades": 641,
+   "test_per_trade": 16.235,
+   "test_max_dd": -4329.25,
+   "keep": false
+  },
+  {
+   "idea": "trail 1R behind, no target",
+   "discovery_net": 8716.5,
+   "discovery_profit_factor": 1.172,
+   "discovery_trades": 666,
+   "discovery_per_trade": 13.088,
+   "discovery_max_dd": -4433.5,
+   "test_net": -87.0,
+   "test_profit_factor": 0.999,
+   "test_trades": 641,
+   "test_per_trade": -0.136,
+   "test_max_dd": -7892.5,
+   "keep": false
+  },
+  {
+   "idea": "trail 1.5R behind, no target",
+   "discovery_net": 10708.75,
+   "discovery_profit_factor": 1.18,
+   "discovery_trades": 666,
+   "discovery_per_trade": 16.079,
+   "discovery_max_dd": -5853.5,
+   "test_net": 5837.5,
+   "test_profit_factor": 1.069,
+   "test_trades": 641,
+   "test_per_trade": 9.107,
+   "test_max_dd": -7029.75,
+   "keep": false
+  },
+  {
+   "idea": "stop = full range",
+   "discovery_net": 12143.0,
+   "discovery_profit_factor": 1.178,
+   "discovery_trades": 666,
+   "discovery_per_trade": 18.233,
+   "discovery_max_dd": -5041.0,
+   "test_net": 11374.0,
+   "test_profit_factor": 1.124,
+   "test_trades": 641,
+   "test_per_trade": 17.744,
+   "test_max_dd": -5578.0,
+   "keep": false
+  },
+  {
+   "idea": "range from 9:30 (cash open)",
+   "discovery_net": 12871.5,
+   "discovery_profit_factor": 1.216,
+   "discovery_trades": 681,
+   "discovery_per_trade": 18.901,
+   "discovery_max_dd": -6786.5,
+   "test_net": 8796.5,
+   "test_profit_factor": 1.107,
+   "test_trades": 651,
+   "test_per_trade": 13.512,
+   "test_max_dd": -4236.5,
+   "keep": false
+  },
+  {
+   "idea": "1-hour range (9:00-10:00)",
+   "discovery_net": 12740.0,
+   "discovery_profit_factor": 1.19,
+   "discovery_trades": 879,
+   "discovery_per_trade": 14.494,
+   "discovery_max_dd": -3585.5,
+   "test_net": -23.0,
+   "test_profit_factor": 1.0,
+   "test_trades": 864,
+   "test_per_trade": -0.027,
+   "test_max_dd": -7946.0,
+   "keep": false
+  },
+  {
+   "idea": "no new entries after 1pm",
+   "discovery_net": 10797.0,
+   "discovery_profit_factor": 1.236,
+   "discovery_trades": 485,
+   "discovery_per_trade": 22.262,
+   "discovery_max_dd": -2836.5,
+   "test_net": 8277.0,
+   "test_profit_factor": 1.134,
+   "test_trades": 460,
+   "test_per_trade": 17.993,
+   "test_max_dd": -5026.5,
+   "keep": true
+  },
+  {
+   "idea": "long only",
+   "discovery_net": 7125.0,
+   "discovery_profit_factor": 1.237,
+   "discovery_trades": 390,
+   "discovery_per_trade": 18.269,
+   "discovery_max_dd": -3318.5,
+   "test_net": -892.0,
+   "test_profit_factor": 0.98,
+   "test_trades": 375,
+   "test_per_trade": -2.379,
+   "test_max_dd": -4869.5,
+   "keep": false
+  }
+ ]
+}
