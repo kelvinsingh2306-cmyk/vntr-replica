@@ -1,6 +1,7 @@
 """Monte Carlo, Topstep payout-eligibility simulation, size x stop surface, and the
 daily take/skip signal for NQ. Writes results/dashboard_data.json for the dashboard."""
 import json
+import os
 import sys
 from pathlib import Path
 
@@ -8,7 +9,7 @@ import numpy as np
 import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from data import load  # noqa: E402
+from data import DATA, load  # noqa: E402
 from engine import SPECS, WINDOWS, _session_bars, run_book, stats  # noqa: E402
 
 RES = Path(__file__).resolve().parent.parent / "results"
@@ -108,14 +109,20 @@ def today_signal(df, leg):
     return sig
 
 
+BACKTEST_IV = os.environ.get("NQ_BACKTEST_IV", "1m")  # "1m" = Databento minute bars, "1h" = Yahoo
+
+
 def main():
-    data = {"NQ": load("NQ"), "GC": load("GC")}
+    hourly = {"NQ": load("NQ"), "GC": load("GC")}
+    iv = BACKTEST_IV if (DATA / f"NQ_{BACKTEST_IV}.csv").exists() else "1h"
+    data = {**hourly, "NQ": load("NQ", iv)}
     summary = json.loads((RES / "summary.json").read_text())
     leg = summary["NQ only"]["book"][0]
     daily = run_book(data, [leg], 1500)
     cut = pd.Timestamp(summary["NQ only"]["split_date"])
     eq = daily["pnl"].cumsum()
     out = {
+        "backtest_data": "Databento CME 1-minute bars" if iv == "1m" else "Yahoo Finance 1-hour bars",
         "generated": str(pd.Timestamp.now(tz="America/New_York").floor("min")),
         "data_range": [str(daily.index.min().date()), str(daily.index.max().date())],
         "leg": leg,
@@ -123,12 +130,14 @@ def main():
         "equity": [{"date": str(i.date()), "eq": round(float(v), 2), "pnl": round(float(p), 2)}
                    for (i, v), p in zip(eq.items(), daily["pnl"])],
         "stats": summary["NQ only"],
+        "stats_bt": {"in_sample": stats(daily[daily.index < cut]["pnl"]), "out_of_sample": stats(daily[daily.index >= cut]["pnl"]),
+                     "no_stop": stats(daily["no_stop"]), "tiktok_posthoc_clip": stats(daily["tiktok_clip"])},
         "combo": summary["NQ + gold"],
         "monte_carlo": monte_carlo(daily["pnl"]),
         "payout": payout_sim(daily["pnl"]),
         "surface": surface(data, leg),
         "calendar": calendar(daily),
-        "signal": today_signal(data["NQ"], leg),
+        "signal": today_signal(hourly["NQ"], leg),  # latest session: Yahoo is same-day, Databento lags
     }
     (RES / "dashboard_data.json").write_text(json.dumps(out, default=str))
     print(json.dumps({k: out[k] for k in ("payout", "signal")}, indent=1, default=str)[:2500])
