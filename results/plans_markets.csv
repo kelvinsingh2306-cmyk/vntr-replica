@@ -1,0 +1,7 @@
+key,market,version,disc_pf,disc_win_rate,disc_trades,disc_net,disc_max_dd,test_pf,test_win_rate,test_trades,test_net,test_max_dd,last12_pf,last12_win_rate,last12_trades,last12_net,last12_max_dd,median_risk_last12
+MNQ|round 4 rule,MNQ,round 4 rule,1.452,0.505,378,10389,-1914,1.521,0.492,364,15784,-3179,1.495,0.489,88,5696,-3179,266
+MNQ|+ candle,MNQ,+ candle,1.517,0.52,273,8468,-1659,1.645,0.496,252,13302,-2538,1.539,0.467,60,4158,-2538,266
+MNQ|+ candle + $300 cap,MNQ,+ candle + $300 cap,1.618,0.526,266,9098,-1601,1.554,0.498,223,9129,-1666,1.373,0.459,37,1611,-1666,248
+MES|round 4 rule,MES,round 4 rule,0.937,0.395,362,-890,-2376,1.386,0.456,375,5586,-1727,1.788,0.522,92,3356,-722,102
+MES|+ candle,MES,+ candle,0.953,0.393,247,-443,-1622,1.28,0.452,241,2726,-1256,1.786,0.552,58,2107,-570,105
+MES|+ candle + $300 cap,MES,+ candle + $300 cap,0.953,0.393,247,-443,-1622,1.12,0.448,239,1169,-1256,1.447,0.544,57,1198,-570,105

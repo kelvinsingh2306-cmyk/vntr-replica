@@ -81,6 +81,35 @@
     </div>
   </section>
 
+  <h1 id="plans-title" style="margin-top:32px">Which Lucid account</h1>
+  <p class="lead" id="plans-lead">Every Lucid plan was simulated with strategy A on MNQ, sized at 1 contract per $1,000 of max loss, from an evaluation started on every trading day of 2023 to 2026, then up to a year funded under that plan's payout rules. Flex 50K with 2 micros was the best value: each $88.90 evaluation was worth <b data-draw="pl-50" data-source="plans" data-field="t_ev" data-where="key=MNQ|Flex|50|standard">—</b> on average, <b data-draw="pl-50x" data-source="plans" data-field="t_ev_per_fee" data-where="key=MNQ|Flex|50|standard">—</b> times its fee, with <b data-draw="pl-50p" data-source="plans" data-field="t_pass" data-where="key=MNQ|Flex|50|standard">—</b> passing. Flex 150K was worth the most in dollars (<b data-draw="pl-150" data-source="plans" data-field="t_ev" data-where="key=MNQ|Flex|150|standard">—</b>) but costs $226 and takes about seven months to pass. Pro holds back a payout buffer and Direct costs too much, so both trail. Half or double the size did worse on every plan.</p>
+  <section class="card full" id="plans-chart-card" data-embeddable>
+    <h2>Value per evaluation, 2023 to 2026</h2>
+    <div class="legend" data-draw="pl-legend"></div>
+    <div class="chart tall" data-draw="pl-chart" data-source="plans"></div>
+    <p class="note">Average paid out to you per evaluation bought, minus the fee. MNQ, 1 micro per $1,000 of max loss, skipping trades that risk more than 30% of max loss.</p>
+  </section>
+  <section class="card full" id="plans-table-card" data-embeddable>
+    <h2>Every plan, side by side</h2>
+    <div class="scroll">
+      <table data-source="plans" data-row-key="key">
+        <thead><tr><th data-field="plan">Plan</th><th data-field="contracts">Micros</th><th data-field="fee">Fee</th><th data-field="t_pass">Pass</th><th data-field="t_fail">Fail</th><th data-field="t_days_to_pass">Days to pass</th><th data-field="t_paid_if_pass">Paid if passed</th><th data-field="t_got_paid">Evals that got paid</th><th data-field="t_blown_before_payout">Funded, blown before a payout</th><th data-field="t_ev">Value per eval</th><th data-field="t_ev_per_fee">Value per $1 of fee</th><th data-field="r_pass">Pass, last 12 months</th></tr></thead>
+        <tbody data-draw="pl-rows"></tbody>
+      </table>
+    </div>
+    <p class="note">2023 to 2026 starts unless marked. Direct has no evaluation, so it always "passes". In the last 12 months about half of evaluations passed on every plan, and the accounts that passed then hit the losing stretch from June to October 2026, so almost none were paid before the data ends. Assumed rules: max loss trails the end-of-day high and locks at start + $100; Flex pays 50% of profit up to $1,000/$2,000/$2,500/$3,000 after 5 days of $100/$150/$200/$250+; Pro pays only above start + max loss + $100, with a 35% consistency rule; Daily pays anything above that buffer daily but trails intraday when funded; Direct needs a profit goal per payout and a 20% consistency rule.</p>
+  </section>
+  <section class="card full" id="mes-card" data-embeddable>
+    <h2>Nasdaq (MNQ) or S&amp;P 500 (MES)?</h2>
+    <div class="scroll">
+      <table data-source="plans_markets" data-row-key="key">
+        <thead><tr><th data-field="market">Market</th><th data-field="version">Rules</th><th data-field="disc_pf">PF 2019–22</th><th data-field="test_pf">PF 2023–26</th><th data-field="last12_pf">PF last 12 months</th><th data-field="last12_trades">Trades, last 12 months</th><th data-field="last12_net">Net, last 12 months</th><th data-field="last12_max_dd">Worst dip</th><th data-field="median_risk_last12">Typical risk per trade</th></tr></thead>
+        <tbody data-draw="mes-rows"></tbody>
+      </table>
+    </div>
+    <p class="note">1 contract. MES uses ES prices ($5 a point). The same rules lost money on the S&amp;P in 2019 to 2022 and only worked from 2023, so MES is not a proven replacement, even though its last 12 months were smooth and it traded 6 times in the last month against once for MNQ.</p>
+  </section>
+
   <h1 id="lm-title" style="margin-top:32px">Last month, replayed on a fresh 25K</h1>
   <p class="lead" id="lm-lead">From November 11 to December 10, the final rules would have taken <b data-draw="lm-trades" data-source="last_month_summary" data-field="trades" data-where="key=summary">—</b> trade and made <b data-draw="lm-net" data-source="last_month_summary" data-field="net" data-where="key=summary">—</b>, leaving the evaluation <b data-draw="lm-left" data-source="last_month_summary" data-field="to_target" data-where="key=summary">—</b> short of the $1,250 target and never near the $1,000 loss line. The 150-point cap skipped most days, because NQ's opening ranges have been huge. The round 4 rule, without the two new skips, would have made <b data-draw="lm-r4" data-source="last_month_summary" data-field="r4_net" data-where="key=summary">—</b>, but with $300 to $890 at risk on each trade.</p>
   <section class="card full" id="lm-card" data-embeddable>
@@ -468,6 +497,39 @@
   const lmNum = (v) => (v == null ? '' : d3.format(',.2f')(+v));
   dash.draw('lm-rows', (tb) => tableRows(tb, 'last_month', (r) => [`${r.weekday} ${r.date.slice(5)}`, r.trend, r.yesterday, (+r.range_pts).toFixed(0), r.candle, lmPill(r.decision), r.why,
     lmNum(r.entry), lmNum(r.stop), lmNum(r.target), r.result || '', r.decision === 'TRADE' ? NQ.usd(+r.pnl) : '', NQ.usd(+r.balance), NQ.usd(+r.floor), +r.r4_pnl ? NQ.usd(+r.r4_pnl) : '']));
+  txt('pl-50', pick('plans', 'MNQ|Flex|50|standard', 't_ev', NQ.usd));
+  txt('pl-50x', pick('plans', 'MNQ|Flex|50|standard', 't_ev_per_fee', (v) => v.toFixed(0)));
+  txt('pl-50p', pick('plans', 'MNQ|Flex|50|standard', 't_pass', NQ.pct));
+  txt('pl-150', pick('plans', 'MNQ|Flex|150|standard', 't_ev', NQ.usd));
+  NQ.PLAN_KINDS = ['Flex', 'Daily', 'Pro', 'Direct'];
+  NQ.planColor = (k) => dash.colors[NQ.PLAN_KINDS.indexOf(k) % dash.colors.length];
+  const plStd = (r) => r.market === 'MNQ' && r.sizing === 'standard';
+  dash.draw('pl-legend', (el) => NQ.legend(el, NQ.PLAN_KINDS.map((k) => [k, NQ.planColor(k)])));
+  dash.draw('pl-rows', (tb) => tableRows(tb, 'plans', (r) => [r.plan, r.contracts, NQ.usd(+r.fee), NQ.pct(+r.t_pass), NQ.pct(+r.t_fail),
+    r.t_days_to_pass == null || r.t_days_to_pass === '' ? '—' : Math.round(+r.t_days_to_pass), NQ.usd(+r.t_paid_if_pass), NQ.pct(+r.t_got_paid), NQ.pct(+r.t_blown_before_payout),
+    NQ.usd(+r.t_ev), (+r.t_ev_per_fee).toFixed(1), r.kind === 'Direct' ? '—' : NQ.pct(+r.r_pass)], plStd));
+  dash.draw('mes-rows', (tb) => tableRows(tb, 'plans_markets', (r) => [r.market, r.version, f2(+r.disc_pf), f2(+r.test_pf), f2(+r.last12_pf), r.last12_trades,
+    NQ.usd(+r.last12_net), NQ.usd(+r.last12_max_dd), NQ.usd(+r.median_risk_last12)]));
+  dash.draw('pl-chart', (el) => {
+    NQ.clear(el);
+    const s = dash.data('plans');
+    if (s.status === 'error') { el.textContent = 'Could not load the plan comparison.'; return; }
+    if (s.status !== 'ok' || !s.data.length) { el.textContent = '—'; return; }
+    const rows = s.data.filter(plStd).map((r) => ({ key: r.key, plan: r.plan, kind: r.kind, v: +r.t_ev, x: +r.t_ev_per_fee })).sort((a, b) => b.v - a.v);
+    const h = Math.max(240, rows.length * 22 + 40), m = { t: 8, r: 70, b: 24, l: 90 };
+    const svg = NQ.svg(el, h).attr('aria-label', 'Value per evaluation for each Lucid plan');
+    const w = +svg.attr('width');
+    const y = d3.scaleBand().domain(rows.map((d) => d.plan)).range([m.t, h - m.b]).padding(0.2);
+    const x = d3.scaleLinear().domain(d3.extent([0, ...rows.map((d) => d.v)])).nice().range([m.l, w - m.r]);
+    svg.append('g').attr('transform', `translate(0,${h - m.b})`).call(d3.axisBottom(x).ticks(5).tickFormat(NQ.usdK).tickSizeOuter(0)).call((g) => g.selectAll('line,.domain').style('stroke', 'var(--cds-chart-axis)'));
+    svg.append('g').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).tickSize(0)).call((g) => g.select('.domain').remove());
+    svg.append('line').attr('x1', x(0)).attr('x2', x(0)).attr('y1', m.t).attr('y2', h - m.b).style('stroke', 'var(--cds-chart-reference)');
+    svg.append('g').selectAll('rect').data(rows).join('rect').attr('y', (d) => y(d.plan)).attr('height', y.bandwidth())
+      .attr('x', (d) => Math.min(x(0), x(d.v))).attr('width', (d) => Math.abs(x(d.v) - x(0))).attr('rx', 2).style('fill', (d) => NQ.planColor(d.kind))
+      .attr('data-source', 'plans').attr('data-field', 't_ev').attr('data-where', (d) => 'key=' + d.key);
+    svg.append('g').selectAll('text').data(rows).join('text').attr('y', (d) => y(d.plan) + y.bandwidth() / 2).attr('dy', '0.35em')
+      .attr('x', (d) => x(Math.max(0, d.v)) + 4).text((d) => `${NQ.usd(d.v)} (${d.x.toFixed(1)}x fee)`);
+  });
   dash.draw('sig-rows', (tb) => tableRows(tb, 'signal', (r) => [r.strategy, pill(r.status), r.reason, r.levels || '', r.filters]));
   dash.draw('l12-summary-rows', (tb) => tableRows(tb, 'last12_summary', (r) => [r.strategy, NQ.usd(+r.net), r.trades, NQ.pct(+r.win_rate), f2(+r.profit_factor),
     NQ.usd(+r.max_dd), NQ.usd(+r.best_day), NQ.usd(+r.worst_day), r.months_up, f2(+r.test_pf)]));
