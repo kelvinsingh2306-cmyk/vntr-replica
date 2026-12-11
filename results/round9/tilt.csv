@@ -1,0 +1,7 @@
+base,sizing,disc_R,disc_maxdd_R,disc_ret_dd,test_R,test_maxdd_R,test_ret_dd,test_flex50_pass,test_flex50_ev,last12_flex50_pass,last12_flex50_ev
+A,flat (2 and 2),42.7,7.9,5.41,51.2,7.8,6.56,0.743,1336,0.503,-89
+A,tilt 2 agree / 1 against,43.8,9.7,4.52,58.1,8.7,6.68,0.817,1149,0.503,28
+A,tilt 3 agree / 1 against,44.3,10.8,4.1,61.5,10.4,5.91,0.684,1632,0.524,547
+A7,flat (2 and 2),68.2,7.6,8.97,65.5,11.1,5.9,0.672,2259,0.217,14
+A7,tilt 2 agree / 1 against,69.0,7.4,9.32,73.6,10.9,6.75,0.737,1805,0.503,78
+A7,tilt 3 agree / 1 against,69.3,9.3,7.45,77.7,12.9,6.02,0.673,2011,0.238,90
