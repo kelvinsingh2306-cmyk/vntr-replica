@@ -56,6 +56,27 @@
   <h1 id="title">NQ research bot</h1>
   <p class="sub">Honest backtests of 10 popular Nasdaq futures day-trading strategies on 8 years of 1-minute data (2019 to 2026), scored on Lucid Trading's 25K Flex rules, plus a daily paper-trading signal. Backtests and paper signals only, not financial advice.</p>
 
+  <section class="card full" id="signal" data-embeddable>
+    <h2>Today's signals (paper trading)</h2>
+    <p class="note">Session <span data-draw="sig-date" data-source="signal" data-field="date" data-row="0">—</span>. Updated on weekdays at about 9:58 and 11:07 am ET from 10-minute-delayed prices. A7 is the round 7 version of A (on big-range days the stop is cut to 150 points instead of skipping); both are paper traded side by side. Advice only: nothing is ever placed for you.</p>
+    <div class="scroll" style="margin-top:8px">
+      <table class="text" data-source="signal" data-row-key="key">
+        <thead><tr><th data-field="strategy">Strategy</th><th data-field="status">Status</th><th data-field="reason">What to do</th><th data-field="levels">Levels</th><th data-field="filters">Today's filters</th></tr></thead>
+        <tbody data-draw="sig-rows"></tbody>
+      </table>
+    </div>
+  </section>
+  <section class="card full" id="ledger" data-embeddable>
+    <h2>Paper ledger: A vs A7</h2>
+    <p class="note">Filled in after each weekday close (about 4:20 pm ET): what each version would have done on 1 MNQ, with the same rules and fills as the backtest. Started Friday, December 11. Running totals: A <b data-draw="led-a" data-source="paper_ledger">—</b>, A7 <b data-draw="led-a7" data-source="paper_ledger">—</b>.</p>
+    <div class="scroll" style="margin-top:8px">
+      <table class="text" data-source="paper_ledger" data-row-key="key">
+        <thead><tr><th data-field="date">Date</th><th data-field="strategy">Version</th><th data-field="decision">Decision</th><th data-field="why">Why</th><th data-field="side">Side</th><th data-field="entry">Entry</th><th data-field="stop">Stop</th><th data-field="target">Target</th><th data-field="exit">Exit</th><th data-field="result">Result</th><th data-field="pnl">P&amp;L</th><th data-field="total">Running total</th></tr></thead>
+        <tbody data-draw="led-rows"></tbody>
+      </table>
+    </div>
+  </section>
+
   <h1 id="r7-title" style="margin-top:24px">Round 7: four ideas tested</h1>
   <p class="lead" id="r7-lead">Round 7 tested four ideas, each picked on 2019 to 2022 and then checked on 2023 to 2026. One is kept. On days when the 9:30 to 9:45 range is too big for the account, A now trades anyway: the stop is cut to the $300 limit (150 points on 1 MNQ) and the target stays at two ranges, instead of skipping the day. That brought trading back to most days and made <b data-draw="r7-net" data-source="r7_range" data-field="net_2023_26" data-where="key=same entry, stop cut to the limit, target 2 ranges">—</b> on 2023 to 2026, against <b data-draw="r7-net0" data-source="r7_range" data-field="net_2023_26" data-where="key=skip the day (current)">—</b> before. On the Lucid 25K it passes fewer evaluations (<b data-draw="r7-pass" data-source="r7_range" data-field="pass_2023_26" data-where="key=same entry, stop cut to the limit, target 2 ranges">—</b> against <b data-draw="r7-pass0" data-source="r7_range" data-field="pass_2023_26" data-where="key=skip the day (current)">—</b>) but the accounts that pass get paid more, so each evaluation was worth more on every Flex, Pro and Daily plan. The catch: of evaluations started in the last 12 months, only <b data-draw="r7-pass12" data-source="r7_range" data-field="pass_last12" data-where="key=same entry, stop cut to the limit, target 2 ranges">—</b> passed with it, because each of the extra trades risks the full $300 and the market has been choppy. News-day filters, order flow and extra markets did not earn a place.</p>
   <section class="card full" id="r7-range-card" data-embeddable>
@@ -136,16 +157,6 @@
     </ol>
   </section>
 
-  <section class="card full" id="signal" data-embeddable>
-    <h2>Today's signals (paper trading)</h2>
-    <p class="note">Session <span data-draw="sig-date" data-source="signal" data-field="date" data-row="0">—</span>. Updated on weekdays at about 9:58 and 11:07 am ET from 10-minute-delayed prices. Advice only: nothing is ever placed for you.</p>
-    <div class="scroll" style="margin-top:8px">
-      <table class="text" data-source="signal" data-row-key="key">
-        <thead><tr><th data-field="strategy">Strategy</th><th data-field="status">Status</th><th data-field="reason">What to do</th><th data-field="levels">Levels</th><th data-field="filters">Today's filters</th></tr></thead>
-        <tbody data-draw="sig-rows"></tbody>
-      </table>
-    </div>
-  </section>
 
   <h1 id="plans-title" style="margin-top:32px">Which Lucid account</h1>
   <p class="lead" id="plans-lead">Every Lucid plan was simulated with strategy A on MNQ, sized at 1 contract per $1,000 of max loss, from an evaluation started on every trading day of 2023 to 2026, then up to a year funded under that plan's payout rules. Flex 50K with 2 micros was the best value: each $88.90 evaluation was worth <b data-draw="pl-50" data-source="plans" data-field="t_ev" data-where="key=MNQ|Flex|50|standard">—</b> on average, <b data-draw="pl-50x" data-source="plans" data-field="t_ev_per_fee" data-where="key=MNQ|Flex|50|standard">—</b> times its fee, with <b data-draw="pl-50p" data-source="plans" data-field="t_pass" data-where="key=MNQ|Flex|50|standard">—</b> passing. Flex 150K was worth the most in dollars (<b data-draw="pl-150" data-source="plans" data-field="t_ev" data-where="key=MNQ|Flex|150|standard">—</b>) but costs $226 and takes about seven months to pass. Pro holds back a payout buffer and Direct costs too much, so both trail. Half or double the size did worse on every plan.</p>
@@ -645,6 +656,14 @@
     svg.append('g').selectAll('text').data(rows).join('text').attr('y', (d) => y(d.plan) + yi(d.setup) + yi.bandwidth() / 2).attr('dy', '0.35em')
       .attr('x', (d) => x(Math.max(0, d.v)) + 4).style('font-size', '11px').text((d) => `${NQ.usd(d.v)} (${d.x.toFixed(1)}x)`);
   });
+  dash.draw('led-rows', (tb) => {
+    tableRows(tb, 'paper_ledger', (r) => [r.date, r.strategy, lmPill(r.decision), r.why, r.side, r.entry == null ? '' : `${lmNum(r.entry)} (${r.entry_time})`, lmNum(r.stop), lmNum(r.target),
+      r.exit == null ? '' : `${lmNum(r.exit)} (${r.exit_time})`, r.result, r.decision === 'TRADE' ? NQ.usd(+r.pnl) : '', NQ.usd(+r.total)]);
+    const s = dash.data('paper_ledger');
+    if (s.status === 'ok' && !s.data.length) { const tr = document.createElement('tr'); const td = document.createElement('td'); td.colSpan = 12; td.textContent = 'No entries yet. The first one is added after the close on Friday, December 11.'; tr.appendChild(td); tb.appendChild(tr); }
+  });
+  const ledTot = (k) => () => { const s = dash.data('paper_ledger'); if (s.status !== 'ok') return null; const rows = s.data.filter((r) => r.strategy === k).sort((x, y) => (x.date < y.date ? 1 : -1)); return rows.length ? NQ.usd(+rows[0].total) : '$0'; };
+  txt('led-a', ledTot('A')); txt('led-a7', ledTot('A7'));
   dash.draw('sig-rows', (tb) => tableRows(tb, 'signal', (r) => [r.strategy, pill(r.status), r.reason, r.levels || '', r.filters]));
   dash.draw('l12-summary-rows', (tb) => tableRows(tb, 'last12_summary', (r) => [r.strategy, NQ.usd(+r.net), r.trades, NQ.pct(+r.win_rate), f2(+r.profit_factor),
     NQ.usd(+r.max_dd), NQ.usd(+r.best_day), NQ.usd(+r.worst_day), r.months_up, f2(+r.test_pf)]));
