@@ -14,7 +14,7 @@
   .nq .kpi-label { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
   .nq .kpi { font-family: var(--font-anthropic-serif); font-size: var(--cds-font-size-title); font-variant-numeric: tabular-nums; margin-top: var(--cds-gap-xs); }
   .nq .chart { position: relative; min-height: 240px; }
-  .nq .chart.tall { min-height: 300px; }
+  .nq .chart.tall { min-height: 320px; }
   .nq svg text { font-size: var(--cds-font-size-caption); fill: var(--cds-text-secondary); }
   .nq .tip { position: absolute; pointer-events: none; background: var(--cds-surface-popover); border: 1px solid var(--cds-border); box-shadow: var(--cds-shadow-popover); border-radius: var(--cds-radius); padding: 6px 8px; font-size: var(--cds-font-size-caption); white-space: nowrap; z-index: 5; font-variant-numeric: tabular-nums; }
   .nq .sig { display: grid; gap: var(--cds-gap-md); grid-template-columns: minmax(160px, 220px) 1fr; align-items: start; }
@@ -29,25 +29,91 @@
   .nq .levels { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: var(--cds-gap-sm); margin-top: var(--cds-gap-sm); }
   .nq .levels div { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
   .nq .levels b { color: var(--color-fg); font-variant-numeric: tabular-nums; font-weight: var(--cds-font-weight-medium); }
-  .nq .cal { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 3px; }
-  .nq .cal .cell { border-radius: 4px; padding: 4px; min-height: 38px; font-size: var(--cds-font-size-caption); font-variant-numeric: tabular-nums; border: 1px solid var(--color-border-line); }
-  .nq .cal .cell .dn { color: var(--color-fg-muted); }
-  .nq .cal .hd { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); text-align: center; }
-  .nq .month { margin: var(--cds-gap-sm) 0 var(--cds-gap-xs); font-weight: var(--cds-font-weight-medium); font-size: var(--cds-font-size-body); }
   .nq .heat td { text-align: center; }
+  .nq .legend { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin: 4px 0 8px; }
+  .nq .legend span::before { content: ''; display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 5px; background: var(--sw, currentColor); vertical-align: -1px; }
+  .nq .rules { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: var(--cds-gap-sm); }
+  .nq .rules div { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+  .nq .rules b { display: block; color: var(--color-fg); font-size: var(--cds-font-size-body); font-weight: var(--cds-font-weight-medium); }
   .nq details { margin-top: var(--cds-gap-lg); }
   .nq summary { cursor: pointer; font-weight: var(--cds-font-weight-medium); }
   .nq details li { margin: 4px 0; line-height: 1.45; font-size: var(--cds-font-size-body); }
+  .nq .seg { display: inline-flex; gap: 4px; margin: 0 0 8px; flex-wrap: wrap; }
+  .nq .seg button { font: inherit; font-size: var(--cds-font-size-caption); padding: 3px 10px; border-radius: var(--cds-radius); border: 1px solid var(--color-border-line); background: transparent; color: var(--color-fg); cursor: pointer; }
+  .nq .seg button[aria-pressed="true"] { background: var(--color-fg); color: var(--color-panel); }
 </style>
 
 <div class="nq" data-read lang="en">
   <h1 id="title">NQ research bot</h1>
-  <p class="sub">Honest backtest of a Nasdaq futures opening range breakout on 2 MNQ, with Topstep 150K rules, costs and a $1,500 daily stop enforced during the day. Backtest only, not live, not financial advice.</p>
+  <p class="sub">Honest backtests of popular Nasdaq futures day-trading strategies on 8 years of 1-minute data (2019 to 2026), scored on Lucid Trading's 25K Flex rules. Backtest only, not live, not financial advice.</p>
 
-  <p class="lead" id="takeaway">On the held-back period it never saw, the strategy made <b data-draw="oos-net" data-source="stats" data-field="net" data-where="key=NQ only|out_of_sample">—</b> over <b data-draw="oos-days" data-source="stats" data-field="days" data-where="key=NQ only|out_of_sample">—</b> sessions with a profit factor of <b data-draw="oos-pf" data-source="stats" data-field="profit_factor" data-where="key=NQ only|out_of_sample">—</b>. That is a real but modest edge, far below the TikTok post's numbers.</p>
+  <p class="lead" id="takeaway">We tested 7 popular strategies, including three ICT setups, across 162 settings. Settings were picked on 2019 to 2022 only, then scored on 2023 to 2026. Only the opening range breakouts kept an edge: the 9:30 open breakout with the trend had a profit factor of <b data-draw="lead-930" data-source="zoo_league" data-field="test_pf" data-where="key=ORB 9:30 open">—</b> on the unseen years, and the 9:00 to 11:00 breakout <b data-draw="lead-911" data-source="zoo_league" data-field="test_pf" data-where="key=ORB 9-11am">—</b>. The ICT Silver Bullet came in at <b data-draw="lead-sb" data-source="zoo_league" data-field="test_pf" data-where="key=ICT Silver Bullet">—</b>, which loses money.</p>
+
+  <section class="card full" id="league-card" data-embeddable>
+    <h2>Strategy league table</h2>
+    <div class="scroll">
+      <table data-source="zoo_league" data-row-key="key">
+        <thead><tr><th data-field="strategy">Strategy</th><th data-field="verdict">Verdict</th><th data-field="disc_pf">PF 2019–22 (picked here)</th><th data-field="test_pf">PF 2023–26 (unseen)</th><th data-field="recent_pf">PF 2025–26</th><th data-field="family_median_test_pf">PF 2023–26, all settings (median)</th><th data-field="test_net">Net 2023–26, 2 MNQ</th><th data-field="test_trades">Trades</th><th data-field="test_max_dd">Max DD</th></tr></thead>
+        <tbody data-draw="league-rows"></tbody>
+      </table>
+    </div>
+    <p class="note">PF = profit factor: dollars won per dollar lost, after costs. Above 1.0 makes money; 1.2+ is a usable intraday edge. "All settings" shows whether a strategy works broadly or only at one lucky setting.</p>
+  </section>
+
+  <section class="card full" id="configs-card" data-embeddable>
+    <h2>Every setting tried, on the unseen years</h2>
+    <div class="chart" data-draw="configs" data-source="zoo_configs"></div>
+    <p class="note">Each dot is one setting's profit factor on 2023 to 2026. The ringed dot is the setting chosen from 2019 to 2022. Dots left of the line lost money. A strategy whose dots sit mostly right of the line has a real edge; one with a single dot out there got lucky.</p>
+  </section>
+
+  <section class="card full" id="zoo-equity-card" data-embeddable>
+    <h2>Equity curves, 2019 to 2026</h2>
+    <div class="legend" data-draw="zoo-legend"></div>
+    <div class="chart tall" data-draw="zoo-equity" data-source="zoo_equity"></div>
+    <p class="note">Cumulative P&amp;L on 2 MNQ after commissions and slippage, using each strategy's chosen settings. The dashed line marks January 2023: everything to its right was never used to choose anything.</p>
+  </section>
+
+  <section class="card full" id="years-card" data-embeddable>
+    <h2>Net by year</h2>
+    <div class="scroll" data-draw="zoo-years" data-source="zoo_years" style="min-height:180px"></div>
+    <p class="note">Net $ per calendar year on 2 MNQ. 2026 runs to December 9.</p>
+  </section>
+
+  <h1 id="lucid-title" style="margin-top:32px">Lucid Trading 25K Flex</h1>
+  <section class="card full" id="lucid-rules" data-embeddable>
+    <h2>The rules we simulate</h2>
+    <div class="rules">
+      <div><b>$1,250</b>Profit target</div>
+      <div><b>$600</b>Daily loss limit (trading stops for the day)</div>
+      <div><b>$1,000</b>Max loss, trails the end-of-day high</div>
+      <div><b>40%</b>Consistency: no day over 40% of profit</div>
+      <div><b>20 micros</b>Max size (or 2 minis)</div>
+      <div><b>$53.20</b>Evaluation fee</div>
+    </div>
+    <p class="note">Funded phase as published by Lucid: $1,000 trailing loss that locks at +$100, payouts after 5 days of +$100, up to 50% of profit and $1,000 per payout, 90% to you, up to 5 payouts modelled. Check lucidtrading.com before relying on these.</p>
+  </section>
+
+  <section class="card full" id="lucid-ev-card" data-embeddable>
+    <h2>Expected value per $53 evaluation, by risk per trade</h2>
+    <div class="seg" id="vix-seg" role="group" aria-label="VIX filter"><button type="button" data-vix="Any VIX" aria-pressed="true">Any VIX</button><button type="button" data-vix="VIX 15+" aria-pressed="false">Only when VIX is 15+</button></div>
+    <div class="legend" data-draw="lucid-legend"></div>
+    <div class="chart" data-draw="lucid-ev" data-source="zoo_lucid"></div>
+    <p class="note">An evaluation started on every trading day of 2023 to 2026. Expected value = chance of passing x average payouts received - $53.20 fee. Even a losing strategy passes now and then by luck, so compare against the losing ones, not against zero.</p>
+  </section>
+
+  <section class="card full" id="lucid-table-card" data-embeddable>
+    <h2>Lucid simulation for the two breakout strategies</h2>
+    <div class="scroll">
+      <table data-source="zoo_lucid" data-row-key="key">
+        <thead><tr><th data-field="strategy">Strategy</th><th data-field="vix_filter">Filter</th><th data-field="risk_per_trade">Risk per trade</th><th data-field="avg_micros">Avg micros</th><th data-field="pass">Pass</th><th data-field="fail">Fail</th><th data-field="median_days_to_pass">Median days to pass</th><th data-field="avg_payout_if_pass">Payouts if passed</th><th data-field="ev_per_eval">Value per eval</th></tr></thead>
+        <tbody data-draw="lucid-rows"></tbody>
+      </table>
+    </div>
+    <p class="note">"Risk per trade" sizes each trade so that hitting its stop loses about that much; trades too wide for even 1 micro are skipped. With only $1,000 of room, risking more than about $250 a trade fails most evaluations.</p>
+  </section>
 
   <section class="card full" id="signal" data-embeddable>
-    <h2>Today's signal</h2>
+    <h2>Today's signal (current rule, unchanged)</h2>
     <div class="sig">
       <div>
         <div class="kpi-label">Session <span data-draw="sig-date" data-source="signal" data-field="date" data-row="0">—</span></div>
@@ -58,86 +124,31 @@
         <div class="levels">
           <div>Range high <b data-draw="sig-rh" data-source="signal" data-field="range_high" data-row="0">—</b></div>
           <div>Range low <b data-draw="sig-rl" data-source="signal" data-field="range_low" data-row="0">—</b></div>
-          <div>Range size (points) <b data-draw="sig-rng" data-source="signal" data-field="range_pts" data-row="0">—</b></div>
           <div>Long stop / target <b data-draw="sig-ls" data-source="signal" data-field="long_stop" data-row="0">—</b> / <b data-draw="sig-lt" data-source="signal" data-field="long_target" data-row="0">—</b></div>
           <div>Short stop / target <b data-draw="sig-ss" data-source="signal" data-field="short_stop" data-row="0">—</b> / <b data-draw="sig-st" data-source="signal" data-field="short_target" data-row="0">—</b></div>
-          <div>Risk per MNQ ($) <b data-draw="sig-risk" data-source="signal" data-field="risk_per_mnq" data-row="0">—</b></div>
         </div>
-        <p class="note">Rule: <span data-draw="sig-rule" data-source="signal" data-field="rule" data-row="0">—</span>. Advice only: the bot never places orders.</p>
+        <p class="note">Rule: <span data-draw="sig-rule" data-source="signal" data-field="rule" data-row="0">—</span>. Advice only: the bot never places orders. The signal has not been switched to a new rule yet.</p>
       </div>
     </div>
   </section>
 
-  <div class="grid" id="kpis">
-    <div class="card" id="kpi-net" data-embeddable><div class="kpi-label">Net P&amp;L, all 2.4 years</div><div class="kpi" data-draw="k-net" data-source="stats" data-field="net" data-where="key=NQ only|no_stop">—</div></div>
-    <div class="card" id="kpi-oos" data-embeddable><div class="kpi-label">Net, held-back period</div><div class="kpi" data-draw="k-oos" data-source="stats" data-field="net" data-where="key=NQ only|out_of_sample">—</div></div>
-    <div class="card" id="kpi-sharpe" data-embeddable><div class="kpi-label">Sharpe, held-back</div><div class="kpi" data-draw="k-sharpe" data-source="stats" data-field="sharpe" data-where="key=NQ only|out_of_sample">—</div></div>
-    <div class="card" id="kpi-win" data-embeddable><div class="kpi-label">Winning days, held-back</div><div class="kpi" data-draw="k-win" data-source="stats" data-field="win_rate" data-where="key=NQ only|out_of_sample">—</div></div>
-    <div class="card" id="kpi-dd" data-embeddable><div class="kpi-label">Max drawdown, held-back</div><div class="kpi" data-draw="k-dd" data-source="stats" data-field="max_dd" data-where="key=NQ only|out_of_sample">—</div></div>
-    <div class="card" id="kpi-payout" data-embeddable><div class="kpi-label">Topstep accounts reaching payout</div><div class="kpi" data-draw="k-pay" data-source="payout_summary" data-field="eligible" data-row="0">—</div></div>
-  </div>
-
-  <section class="card full" id="equity-card" data-embeddable>
-    <h2>Equity curve, in-sample vs held-back</h2>
-    <div class="chart tall" data-draw="equity" data-source="equity"></div>
-    <p class="note">Cumulative P&amp;L in $ for 2 MNQ after commissions and slippage. Settings were picked using only the part left of the dashed line.</p>
-  </section>
-
-  <div class="grid2">
-    <section class="card" id="dist-card" data-embeddable>
-      <h2>Daily P&amp;L distribution</h2>
-      <div class="chart" data-draw="dist" data-source="pnl_bins"></div>
-      <p class="note">Number of trading days per $100 bucket. Days with no trade sit at $0.</p>
-    </section>
-    <section class="card" id="dd-card" data-embeddable>
-      <h2>Drawdown from peak</h2>
-      <div class="chart" data-draw="dd" data-source="equity"></div>
-      <p class="note">How far below its best level the account was, in $.</p>
-    </section>
-  </div>
-
-  <section class="card full" id="mc-card" data-embeddable>
-    <h2>Monte Carlo: one year of trading, 10,000 reshuffles</h2>
-    <div class="chart" data-draw="mc" data-source="mc mc_summary"></div>
-    <p class="note">Median year <b data-draw="mc-med" data-source="mc_summary" data-field="median_year" data-row="0">—</b>, losing years <b data-draw="mc-lose" data-source="mc_summary" data-field="losing_years" data-row="0">—</b>, 5th to 95th percentile <b data-draw="mc-p5" data-source="mc_summary" data-field="p5" data-row="0">—</b> to <b data-draw="mc-p95" data-source="mc_summary" data-field="p95" data-row="0">—</b>. Bands show the 5–95% and 25–75% ranges. This reuses the backtest's own days, so it adds no new evidence.</p>
-  </section>
-
-  <div class="grid2">
-    <section class="card" id="payout-card" data-embeddable>
-      <h2>Topstep 150K: days to payout eligibility</h2>
-      <div class="chart" data-draw="payout" data-source="payout"></div>
-      <p class="note">A fresh funded account started on each of <b data-draw="pay-starts" data-source="payout_summary" data-field="starts" data-row="0">—</b> days. Eligible <b data-draw="pay-elig" data-source="payout_summary" data-field="eligible" data-row="0">—</b>, blown first <b data-draw="pay-blown" data-source="payout_summary" data-field="blown" data-row="0">—</b>, median <b data-draw="pay-med" data-source="payout_summary" data-field="median_days" data-row="0">—</b> trading days. Rules: $4,500 trailing max loss, 5 winning days of $150 or more.</p>
-    </section>
-    <section class="card" id="cal-card" data-embeddable>
-      <h2>Last three months, day by day</h2>
-      <div data-draw="calendar" data-source="equity" style="min-height:200px"></div>
-    </section>
-  </div>
-
-  <section class="card full" id="surface-card" data-embeddable>
-    <h2>Size vs daily stop: share of Topstep accounts reaching payout</h2>
-    <div class="scroll" data-draw="surface" data-source="surface" style="min-height:200px"></div>
-    <p class="note">Rows are contracts (MNQ), columns are the daily stop. Bigger size earns more per day but blows more accounts. The daily stop is checked on each hourly bar's worst price, which is cautious.</p>
-  </section>
-
-  <section class="card full" id="stats-card" data-embeddable>
-    <h2>Honest numbers vs the TikTok method</h2>
-    <div class="scroll">
-      <table data-source="stats" data-row-key="key">
-        <thead><tr><th data-field="book">Book</th><th data-field="period">Test</th><th data-field="days">Days</th><th data-field="net">Net $</th><th data-field="sharpe">Sharpe</th><th data-field="win_rate">Win days</th><th data-field="profit_factor">Profit factor</th><th data-field="max_dd">Max DD $</th></tr></thead>
-        <tbody data-draw="stats-rows"></tbody>
+  <details id="round2">
+    <summary>Round 2: filters and exits tested on the 9:00 to 11:00 breakout</summary>
+    <div class="scroll" style="margin-top:8px">
+      <table data-source="v2_ideas" data-row-key="idea">
+        <thead><tr><th data-field="idea">Idea</th><th data-field="kept">Verdict on 2019–2022</th><th data-field="disc_net">2019–22 net $</th><th data-field="disc_pf">2019–22 PF</th><th data-field="test_net">2023–26 net $</th><th data-field="test_pf">2023–26 PF</th></tr></thead>
+        <tbody data-draw="v2-ideas-rows"></tbody>
       </table>
     </div>
-    <p class="note">The TikTok-style row floors each day's closing loss at -$1,500 after the fact, which ignores days that went past the stop and recovered. Adding gold looked fine that way and lost money once the stop was enforced during the day.</p>
-  </section>
+  </details>
 
   <details id="notes">
     <summary>How this was tested</summary>
     <ul>
-      <li>Data: free Yahoo Finance NQ and gold futures hourly bars, July 2024 to December 2026. Hourly bars are coarse; 1-minute data would sharpen every number here.</li>
-      <li>Strategy: 2-hour opening range from 9:00 ET, enter on an hourly close outside it, stop half the range away, target 1x the risk, flat by 16:00 ET.</li>
-      <li>Costs: $1.50 per contract round trip plus 1 tick of slippage per side. If a stop and target fall in the same bar, the stop is assumed hit.</li>
-      <li>Settings were chosen on the first 45% of days only, preferring settings whose neighbours also worked, then scored once on the rest.</li>
+      <li>Data: Databento CME 1-minute NQ bars (front month, rolled on volume), January 2019 to December 9, 2026, and daily VIX closes.</li>
+      <li>Each strategy is written as exact rules that only use information available at the moment of entry. ICT setups: a fair value gap is a 3-bar gap on 5-minute bars; a liquidity sweep is a run above the overnight or prior-day high (or below the low) followed by a 5-minute close back inside.</li>
+      <li>Costs: $1.50 per micro round trip plus 1 tick of slippage each side. Limit orders fill only if price trades through by a tick. If a stop and target fall in the same minute, the stop counts.</li>
+      <li>Settings chosen on 2019 to 2022 only (best profit factor with at least 150 trades), then scored once on 2023 to 2026. Testing 7 strategies and 162 settings still raises the chance that the winner was lucky, which is why the "all settings" column matters.</li>
     </ul>
   </details>
 </div>
@@ -145,8 +156,8 @@
 <script>
   window.NQ = {
     usd: (v) => (v < 0 ? '-' : '') + '$' + d3.format(',.0f')(Math.abs(v)),
-    usdK: (v) => (v < 0 ? '-' : '') + '$' + d3.format('.3~s')(Math.abs(v)).replace('k', 'k'),
-    pct: d3.format('.1%'),
+    usdK: (v) => (v < 0 ? '-' : '') + '$' + d3.format('.3~s')(Math.abs(v)),
+    pct: d3.format('.0%'),
     parse: d3.utcParse('%Y-%m-%d'),
     fmtDate: d3.utcFormat('%b %-d, %Y'),
     row(id, key) { const s = dash.data(id); return s.status === 'ok' ? s.data.find((r) => r.key === key) : null; },
@@ -155,227 +166,160 @@
     place(el, t, x, y) { const w = el.clientWidth; t.hidden = false; const tw = t.offsetWidth; t.style.left = Math.max(0, Math.min(w - tw, x + 12)) + 'px'; t.style.top = Math.max(0, y - 30) + 'px'; },
     svg(el, h) { const w = el.clientWidth || 600; return d3.select(el).append('svg').attr('width', w).attr('height', h).attr('role', 'img'); },
     clear(el) { el.replaceChildren(); },
+    STRATS: ['ORB 9:30 open', 'ORB 9-11am', 'VWAP reversion', 'ICT liquidity sweep', 'Gap fade', 'ICT FVG killzone', 'ICT Silver Bullet'],
+    color(s) { const i = NQ.STRATS.indexOf(s); return dash.colors[(i < 0 ? 0 : i) % dash.colors.length]; },
+    axisX(svg, x, h, m, ticks, fmt) { svg.append('g').attr('transform', `translate(0,${h - m.b})`).call(d3.axisBottom(x).ticks(ticks).tickFormat(fmt || null).tickSizeOuter(0)).call((g) => g.selectAll('line,.domain').style('stroke', 'var(--cds-chart-axis)')); },
+    axisY(svg, y, w, m, fmt) { svg.append('g').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickFormat(fmt || null).tickSize(-(w - m.l - m.r))).call((g) => g.select('.domain').remove()).call((g) => g.selectAll('line').style('stroke', 'var(--cds-chart-grid)')); },
+    legend(el, names) { el.replaceChildren(); for (const n of names) { const s = document.createElement('span'); s.textContent = n; s.style.setProperty('--sw', NQ.color(n)); el.appendChild(s); } },
+    vix: 'Any VIX',
   };
-  dash.calc('pnl_bins', {
-    title: 'Daily P&L buckets', description: 'Counts trading days in $100 buckets of daily P&L.',
-    inputs: ['equity'],
-    fn: (equity) => {
-      const m = new Map();
-      for (const r of equity) { const b = Math.floor(Number(r.pnl) / 100) * 100; m.set(b, (m.get(b) || 0) + 1); }
-      return [...m.entries()].sort((a, b) => a[0] - b[0]).map(([bucket, days]) => ({ bucket, days }));
-    },
-  });
 </script>
 
 <script>
-  // Text drawings
   const txt = (name, fn) => dash.draw(name, (el) => { const v = fn(); el.textContent = v == null ? '—' : v; });
-  const S = (key, f) => () => { const r = NQ.row('stats', key); return r ? f(r) : null; };
-  txt('oos-net', S('NQ only|out_of_sample', (r) => NQ.usd(+r.net)));
-  txt('oos-days', S('NQ only|out_of_sample', (r) => r.days));
-  txt('oos-pf', S('NQ only|out_of_sample', (r) => (+r.profit_factor).toFixed(2)));
-  txt('k-net', S('NQ only|no_stop', (r) => NQ.usd(+r.net)));
-  txt('k-oos', S('NQ only|out_of_sample', (r) => NQ.usd(+r.net)));
-  txt('k-sharpe', S('NQ only|out_of_sample', (r) => (+r.sharpe).toFixed(2)));
-  txt('k-win', S('NQ only|out_of_sample', (r) => NQ.pct(+r.win_rate)));
-  txt('k-dd', S('NQ only|out_of_sample', (r) => NQ.usd(+r.max_dd)));
-  const P = (f) => () => { const r = NQ.first('payout_summary'); return r ? f(r) : null; };
-  txt('k-pay', P((r) => NQ.pct(+r.eligible)));
-  txt('pay-starts', P((r) => r.starts));
-  txt('pay-elig', P((r) => NQ.pct(+r.eligible)));
-  txt('pay-blown', P((r) => NQ.pct(+r.blown)));
-  txt('pay-med', P((r) => r.median_days));
-  const M = (f) => () => { const r = NQ.first('mc_summary'); return r ? f(r) : null; };
-  txt('mc-med', M((r) => NQ.usd(+r.median_year)));
-  txt('mc-lose', M((r) => NQ.pct(+r.losing_years)));
-  txt('mc-p5', M((r) => NQ.usd(+r.p5)));
-  txt('mc-p95', M((r) => NQ.usd(+r.p95)));
+  const LG = (key) => () => { const r = NQ.row('zoo_league', key); return r ? (+r.test_pf).toFixed(2) : null; };
+  txt('lead-930', LG('ORB 9:30 open')); txt('lead-911', LG('ORB 9-11am')); txt('lead-sb', LG('ICT Silver Bullet'));
   const G = (f) => () => { const r = NQ.first('signal'); return r && r[f] != null ? String(r[f]) : null; };
-  for (const [n, f] of [['sig-date', 'date'], ['sig-reason', 'reason'], ['sig-rh', 'range_high'], ['sig-rl', 'range_low'], ['sig-rng', 'range_pts'],
-    ['sig-ls', 'long_stop'], ['sig-lt', 'long_target'], ['sig-ss', 'short_stop'], ['sig-st', 'short_target'], ['sig-risk', 'risk_per_mnq'], ['sig-rule', 'rule']]) txt(n, G(f));
+  for (const [n, f] of [['sig-date', 'date'], ['sig-reason', 'reason'], ['sig-rh', 'range_high'], ['sig-rl', 'range_low'],
+    ['sig-ls', 'long_stop'], ['sig-lt', 'long_target'], ['sig-ss', 'short_stop'], ['sig-st', 'short_target'], ['sig-rule', 'rule']]) txt(n, G(f));
   dash.draw('sig-status', (el) => {
     const r = NQ.first('signal');
     el.textContent = r ? r.status : '—';
-    el.classList.toggle('take', !!r && r.status === 'TAKE');
-    el.classList.toggle('skip', !!r && r.status === 'SKIP');
-    el.classList.toggle('wait', !!r && r.status === 'WAIT');
+    el.classList.toggle('take', !!r && r.status === 'TAKE'); el.classList.toggle('skip', !!r && r.status === 'SKIP'); el.classList.toggle('wait', !!r && r.status === 'WAIT');
   });
-  dash.draw('stats-rows', (tb) => {
-    const s = dash.data('stats');
+  function tableRows(tb, id, cells, filter) {
+    const s = dash.data(id);
     tb.replaceChildren();
     if (s.status !== 'ok') return;
-    for (const r of s.data) {
+    for (const r of s.data.filter(filter || (() => true))) {
       const tr = document.createElement('tr');
-      for (const v of [r.book, r.period, r.days, NQ.usd(+r.net), (+r.sharpe).toFixed(2), NQ.pct(+r.win_rate), (+r.profit_factor).toFixed(2), NQ.usd(+r.max_dd)]) {
-        const td = document.createElement('td'); td.textContent = v; tr.appendChild(td);
-      }
+      for (const v of cells(r)) { const td = document.createElement('td'); td.textContent = v == null ? '—' : v; tr.appendChild(td); }
       tb.appendChild(tr);
     }
-  });
-</script>
-
-<script>
-  // Line charts: equity and drawdown
-  function lineChart(el, field, opts) {
-    NQ.clear(el);
-    const s = dash.data('equity');
-    if (s.status === 'error') { el.textContent = 'Could not load the equity data.'; return; }
-    if (s.status !== 'ok' || !s.data.length) { el.textContent = '—'; return; }
-    const rows = s.data.map((r) => ({ d: NQ.parse(r.date), v: +r[field], r }));
-    const h = opts.h, m = { t: 10, r: 12, b: 26, l: 62 };
-    const svg = NQ.svg(el, h).attr('aria-label', opts.label);
-    const w = +svg.attr('width');
-    const x = d3.scaleUtc().domain(d3.extent(rows, (d) => d.d)).range([m.l, w - m.r]);
-    const y = d3.scaleLinear().domain(d3.extent([0, ...rows.map((d) => d.v)])).nice().range([h - m.b, m.t]);
-    svg.append('g').attr('transform', `translate(0,${h - m.b})`).call(d3.axisBottom(x).ticks(Math.max(2, Math.floor(w / 110))).tickSizeOuter(0)).call((g) => g.select('.domain').style('stroke', 'var(--cds-chart-axis)')).call((g) => g.selectAll('line').style('stroke', 'var(--cds-chart-axis)'));
-    svg.append('g').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickFormat(NQ.usdK).tickSize(-(w - m.l - m.r))).call((g) => g.select('.domain').remove()).call((g) => g.selectAll('line').style('stroke', 'var(--cds-chart-grid)'));
-    svg.append('line').attr('x1', m.l).attr('x2', w - m.r).attr('y1', y(0)).attr('y2', y(0)).style('stroke', 'var(--cds-chart-reference)');
-    if (opts.split) {
-      const eq = s.data.find((r) => r.period === 'Out-of-sample');
-      if (eq) {
-        const sx = x(NQ.parse(eq.date));
-        svg.append('line').attr('x1', sx).attr('x2', sx).attr('y1', m.t).attr('y2', h - m.b).style('stroke', 'var(--cds-chart-reference)').attr('stroke-dasharray', '4 4');
-        svg.append('text').attr('x', sx - 6).attr('y', m.t + 10).attr('text-anchor', 'end').text('In-sample');
-        svg.append('text').attr('x', sx + 6).attr('y', m.t + 10).text('Held-back');
-      }
-    }
-    if (opts.area) svg.append('path').datum(rows).attr('d', d3.area().x((d) => x(d.d)).y0(y(0)).y1((d) => y(d.v))).style('fill', opts.color).style('opacity', 0.25);
-    svg.append('path').datum(rows).attr('d', d3.line().x((d) => x(d.d)).y((d) => y(d.v))).style('fill', 'none').style('stroke', opts.color).style('stroke-width', 2);
-    const tip = NQ.tip(el);
-    const dot = svg.append('circle').attr('r', 4).style('fill', opts.color).style('stroke', 'var(--color-panel)').style('stroke-width', 2).attr('opacity', 0);
-    const bis = d3.bisector((d) => d.d).center;
-    svg.append('rect').attr('x', m.l).attr('y', m.t).attr('width', w - m.l - m.r).attr('height', h - m.t - m.b).style('fill', 'transparent')
-      .on('pointermove', (e) => {
-        const [px, py] = d3.pointer(e); const d = rows[bis(rows, x.invert(px))];
-        dot.attr('cx', x(d.d)).attr('cy', y(d.v)).attr('opacity', 1);
-        tip.textContent = `${NQ.fmtDate(d.d)}: ${opts.name} ${NQ.usd(d.v)} (day ${NQ.usd(+d.r.pnl)})`;
-        NQ.place(el, tip, x(d.d), py);
-      })
-      .on('pointerleave', () => { tip.hidden = true; dot.attr('opacity', 0); });
   }
-  dash.draw('equity', (el) => lineChart(el, 'eq', { h: 300, split: true, area: false, color: dash.colors[0], name: 'equity', label: 'Cumulative P&L of the NQ strategy over time, split into in-sample and held-back periods' }));
-  dash.draw('dd', (el) => lineChart(el, 'dd', { h: 240, area: true, color: 'var(--color-bad)', name: 'drawdown', label: 'Drawdown from the equity peak over time' }));
-</script>
-
-<script>
-  // Bar charts: P&L distribution and payout days
-  function bars(el, id, xf, yf, opts) {
-    NQ.clear(el);
-    const s = dash.data(id);
-    if (s.status === 'error') { el.textContent = 'Could not load this data.'; return; }
-    if (s.status !== 'ok' || !s.data.length) { el.textContent = '—'; return; }
-    const rows = s.data.map((r) => ({ x: +r[xf], y: +r[yf] }));
-    const h = 240, m = { t: 10, r: 10, b: 28, l: 40 };
-    const svg = NQ.svg(el, h).attr('aria-label', opts.label);
-    const w = +svg.attr('width');
-    const x = d3.scaleBand().domain(rows.map((d) => d.x)).range([m.l, w - m.r]).paddingInner(0.12);
-    const y = d3.scaleLinear().domain([0, d3.max(rows, (d) => d.y)]).nice().range([h - m.b, m.t]);
-    const every = Math.ceil(rows.length / Math.max(2, Math.floor((w - m.l) / 55)));
-    svg.append('g').attr('transform', `translate(0,${h - m.b})`).call(d3.axisBottom(x).tickValues(rows.map((d) => d.x).filter((v, i) => i % every === 0)).tickFormat(opts.xfmt).tickSizeOuter(0)).call((g) => g.selectAll('line,.domain').style('stroke', 'var(--cds-chart-axis)'));
-    svg.append('g').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(4).tickSize(-(w - m.l - m.r))).call((g) => g.select('.domain').remove()).call((g) => g.selectAll('line').style('stroke', 'var(--cds-chart-grid)'));
-    const tip = NQ.tip(el);
-    svg.append('g').selectAll('rect').data(rows).join('rect')
-      .attr('x', (d) => x(d.x)).attr('width', x.bandwidth()).attr('y', (d) => y(d.y)).attr('height', (d) => y(0) - y(d.y)).attr('rx', Math.min(2, x.bandwidth() / 2))
-      .style('fill', (d) => opts.color(d))
-      .on('pointermove', (e, d) => { const [px, py] = d3.pointer(e, el); tip.textContent = opts.tip(d); NQ.place(el, tip, px, py); })
-      .on('pointerleave', () => { tip.hidden = true; });
-  }
-  dash.draw('dist', (el) => bars(el, 'pnl_bins', 'bucket', 'days', {
-    label: 'Histogram of daily profit and loss', xfmt: (v) => NQ.usdK(v),
-    color: (d) => (d.x < 0 ? 'var(--color-bad)' : dash.colors[0]),
-    tip: (d) => `${NQ.usd(d.x)} to ${NQ.usd(d.x + 100)}: ${d.y} days`,
-  }));
-  dash.draw('payout', (el) => bars(el, 'payout', 'day', 'accounts', {
-    label: 'Number of funded accounts that became payout eligible on each trading day', xfmt: (v) => 'Day ' + v,
-    color: () => dash.colors[0], tip: (d) => `Day ${d.x}: ${d.y} accounts became eligible`,
+  dash.draw('league-rows', (tb) => tableRows(tb, 'zoo_league', (r) => [r.strategy, r.verdict, (+r.disc_pf).toFixed(2), (+r.test_pf).toFixed(2), (+r.recent_pf).toFixed(2),
+    r.family_median_test_pf == null ? null : (+r.family_median_test_pf).toFixed(2), NQ.usd(+r.test_net), r.test_trades, NQ.usd(+r.test_max_dd)]));
+  dash.draw('v2-ideas-rows', (tb) => tableRows(tb, 'v2_ideas', (r) => [r.idea, r.kept, NQ.usd(+r.disc_net), (+r.disc_pf).toFixed(2), NQ.usd(+r.test_net), (+r.test_pf).toFixed(2)]));
+  dash.draw('lucid-rows', (tb) => tableRows(tb, 'zoo_lucid', (r) => [r.strategy, r.vix_filter, NQ.usd(+r.risk_per_trade), (+r.avg_micros).toFixed(1), NQ.pct(+r.pass), NQ.pct(+r.fail),
+    r.median_days_to_pass, NQ.usd(+r.avg_payout_if_pass), NQ.usd(+r.ev_per_eval)], (r) => r.strategy === 'ORB 9:30 open' || r.strategy === 'ORB 9-11am'));
+  dash.draw('zoo-legend', (el) => NQ.legend(el, NQ.STRATS));
+  dash.draw('lucid-legend', (el) => NQ.legend(el, NQ.STRATS));
+  document.querySelectorAll('.nq #vix-seg button').forEach((b) => b.addEventListener('click', () => {
+    NQ.vix = b.dataset.vix;
+    document.querySelectorAll('.nq #vix-seg button').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+    dash.draw('lucid-ev');
   }));
 </script>
 
 <script>
-  // Monte Carlo fan
-  dash.draw('mc', (el) => {
+  dash.draw('configs', (el) => {
     NQ.clear(el);
-    const s = dash.data('mc');
-    if (s.status === 'error') { el.textContent = 'Could not load the simulation.'; return; }
+    const s = dash.data('zoo_configs');
+    if (s.status === 'error') { el.textContent = 'Could not load the settings.'; return; }
     if (s.status !== 'ok' || !s.data.length) { el.textContent = '—'; return; }
-    const rows = s.data.map((r) => ({ d: +r.day, p5: +r.p5, p25: +r.p25, p50: +r.p50, p75: +r.p75, p95: +r.p95 }));
-    const h = 260, m = { t: 10, r: 12, b: 28, l: 62 };
-    const svg = NQ.svg(el, h).attr('aria-label', 'Monte Carlo percentile bands of one year of cumulative P&L');
+    const rows = s.data.map((r) => ({ s: r.strategy, v: +r.test_pf, picked: r.picked === 'yes', r }));
+    const h = 40 + NQ.STRATS.length * 34, m = { t: 10, r: 16, b: 28, l: 130 };
+    const svg = NQ.svg(el, h).attr('aria-label', 'Profit factor on 2023 to 2026 of every setting tried, by strategy');
     const w = +svg.attr('width');
-    const x = d3.scaleLinear().domain([1, rows.length]).range([m.l, w - m.r]);
-    const y = d3.scaleLinear().domain([Math.min(0, d3.min(rows, (d) => d.p5)), d3.max(rows, (d) => d.p95)]).nice().range([h - m.b, m.t]);
-    svg.append('g').attr('transform', `translate(0,${h - m.b})`).call(d3.axisBottom(x).ticks(5).tickFormat((v) => 'Day ' + v).tickSizeOuter(0)).call((g) => g.selectAll('line,.domain').style('stroke', 'var(--cds-chart-axis)'));
-    svg.append('g').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickFormat(NQ.usdK).tickSize(-(w - m.l - m.r))).call((g) => g.select('.domain').remove()).call((g) => g.selectAll('line').style('stroke', 'var(--cds-chart-grid)'));
-    svg.append('line').attr('x1', m.l).attr('x2', w - m.r).attr('y1', y(0)).attr('y2', y(0)).style('stroke', 'var(--cds-chart-reference)');
-    const band = (lo, hi, op) => svg.append('path').datum(rows).attr('d', d3.area().x((d) => x(d.d)).y0((d) => y(d[lo])).y1((d) => y(d[hi]))).style('fill', dash.colors[0]).style('opacity', op);
-    band('p5', 'p95', 0.15); band('p25', 'p75', 0.3);
-    svg.append('path').datum(rows).attr('d', d3.line().x((d) => x(d.d)).y((d) => y(d.p50))).style('fill', 'none').style('stroke', dash.colors[0]).style('stroke-width', 2);
+    const x = d3.scaleLinear().domain([Math.min(0.5, d3.min(rows, (d) => d.v)), Math.max(1.5, d3.max(rows, (d) => d.v))]).nice().range([m.l, w - m.r]);
+    const y = d3.scaleBand().domain(NQ.STRATS).range([m.t, h - m.b]).padding(0.3);
+    NQ.axisX(svg, x, h, m, 6, d3.format('.1f'));
+    svg.append('g').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).tickSize(0)).call((g) => g.select('.domain').remove());
+    svg.append('line').attr('x1', x(1)).attr('x2', x(1)).attr('y1', m.t).attr('y2', h - m.b).style('stroke', 'var(--cds-chart-reference)').attr('stroke-dasharray', '4 4');
     const tip = NQ.tip(el);
-    svg.append('rect').attr('x', m.l).attr('y', m.t).attr('width', w - m.l - m.r).attr('height', h - m.t - m.b).style('fill', 'transparent')
-      .on('pointermove', (e) => { const [px, py] = d3.pointer(e); const d = rows[Math.max(0, Math.min(rows.length - 1, Math.round(x.invert(px)) - 1))];
-        tip.textContent = `Day ${d.d}: median ${NQ.usd(d.p50)}, 5–95% ${NQ.usd(d.p5)} to ${NQ.usd(d.p95)}`; NQ.place(el, tip, px, py); })
+    const jit = (i) => ((i * 37) % 11) / 11 - 0.5;
+    svg.append('g').selectAll('circle').data(rows).join('circle')
+      .attr('cx', (d) => x(d.v)).attr('cy', (d, i) => y(d.s) + y.bandwidth() / 2 + jit(i) * y.bandwidth() * 0.8)
+      .attr('r', (d) => (d.picked ? 6 : 3.5)).style('fill', (d) => NQ.color(d.s)).style('opacity', (d) => (d.picked ? 1 : 0.6))
+      .style('stroke', (d) => (d.picked ? 'var(--color-fg)' : 'none')).style('stroke-width', 2)
+      .on('pointermove', (e, d) => { const [px, py] = d3.pointer(e, el); tip.textContent = `${d.s} ${d.r.settings}: PF ${d.v.toFixed(2)} unseen, ${(+d.r.disc_pf).toFixed(2)} 2019–22, ${d.r.test_trades} trades`; NQ.place(el, tip, px, py); })
       .on('pointerleave', () => { tip.hidden = true; });
   });
-</script>
 
-<script>
-  // Calendar of the last three months and the size x stop table
-  dash.draw('calendar', (el) => {
+  dash.draw('zoo-equity', (el) => {
     NQ.clear(el);
-    const s = dash.data('equity');
-    if (s.status === 'error') { el.textContent = 'Could not load the daily results.'; return; }
+    const s = dash.data('zoo_equity');
+    if (s.status === 'error') { el.textContent = 'Could not load the equity curves.'; return; }
     if (s.status !== 'ok' || !s.data.length) { el.textContent = '—'; return; }
-    const last = NQ.parse(s.data[s.data.length - 1].date);
-    const start = d3.utcMonth.offset(d3.utcMonth.floor(last), -2);
-    const rows = s.data.map((r) => ({ d: NQ.parse(r.date), pnl: +r.pnl, date: r.date })).filter((r) => r.d >= start);
-    const maxAbs = d3.max(rows, (r) => Math.abs(r.pnl)) || 1;
-    const fmtM = d3.utcFormat('%B %Y');
-    for (const [mk, list] of d3.groups(rows, (r) => fmtM(r.d))) {
-      const head = document.createElement('div'); head.className = 'month';
-      const tot = d3.sum(list, (r) => r.pnl);
-      head.textContent = `${mk}: ${NQ.usd(tot)}`; el.appendChild(head);
-      const g = document.createElement('div'); g.className = 'cal';
-      for (const dn of ['Mon', 'Tue', 'Wed', 'Thu', 'Fri']) { const c = document.createElement('div'); c.className = 'hd'; c.textContent = dn; g.appendChild(c); }
-      const firstDow = (list[0].d.getUTCDay() + 6) % 7;
-      for (let i = 0; i < Math.min(firstDow, 4); i++) g.appendChild(document.createElement('div'));
-      for (const r of list) {
-        const c = document.createElement('div'); c.className = 'cell';
-        c.dataset.source = 'equity'; c.dataset.field = 'pnl'; c.dataset.where = 'date=' + r.date;
-        const a = Math.min(0.85, 0.12 + 0.7 * Math.abs(r.pnl) / maxAbs);
-        if (r.pnl !== 0) c.style.background = `color-mix(in srgb, ${r.pnl > 0 ? dash.colors[0] : 'var(--color-bad)'} ${Math.round(a * 100)}%, transparent)`;
-        const dnum = document.createElement('div'); dnum.className = 'dn'; dnum.textContent = r.d.getUTCDate();
-        const v = document.createElement('div'); v.textContent = r.pnl === 0 ? 'no trade' : NQ.usd(r.pnl);
-        c.append(dnum, v); g.appendChild(c);
-      }
-      el.appendChild(g);
+    const series = d3.groups(s.data.map((r) => ({ s: r.strategy, d: NQ.parse(r.date), v: +r.eq })), (r) => r.s);
+    const all = series.flatMap((g) => g[1]);
+    const h = 320, m = { t: 14, r: 12, b: 26, l: 62 };
+    const svg = NQ.svg(el, h).attr('aria-label', 'Cumulative P&L of seven strategies from 2019 to 2026');
+    const w = +svg.attr('width');
+    const x = d3.scaleUtc().domain(d3.extent(all, (d) => d.d)).range([m.l, w - m.r]);
+    const y = d3.scaleLinear().domain(d3.extent([0, ...all.map((d) => d.v)])).nice().range([h - m.b, m.t]);
+    NQ.axisX(svg, x, h, m, Math.max(2, Math.floor(w / 90)));
+    NQ.axisY(svg, y, w, m, NQ.usdK);
+    svg.append('line').attr('x1', m.l).attr('x2', w - m.r).attr('y1', y(0)).attr('y2', y(0)).style('stroke', 'var(--cds-chart-reference)');
+    const sx = x(NQ.parse('2023-01-01'));
+    svg.append('line').attr('x1', sx).attr('x2', sx).attr('y1', m.t).attr('y2', h - m.b).style('stroke', 'var(--cds-chart-reference)').attr('stroke-dasharray', '4 4');
+    svg.append('text').attr('x', sx + 6).attr('y', m.t + 4).text('Unseen years');
+    for (const [name, pts] of series) {
+      const top = name.startsWith('ORB');
+      svg.append('path').datum(pts).attr('d', d3.line().x((d) => x(d.d)).y((d) => y(d.v))).style('fill', 'none').style('stroke', NQ.color(name)).style('stroke-width', top ? 2.5 : 1.5).style('opacity', top ? 1 : 0.7);
     }
+    const tip = NQ.tip(el);
+    const dates = series[0][1].map((d) => d.d);
+    const bis = d3.bisector((d) => d).center;
+    svg.append('rect').attr('x', m.l).attr('y', m.t).attr('width', w - m.l - m.r).attr('height', h - m.t - m.b).style('fill', 'transparent')
+      .on('pointermove', (e) => { const [px, py] = d3.pointer(e); const i = bis(dates, x.invert(px));
+        const parts = series.map(([n, p]) => [n, p[Math.min(i, p.length - 1)].v]).sort((a, b) => b[1] - a[1]);
+        tip.textContent = `${NQ.fmtDate(dates[i])}: ` + parts.slice(0, 3).map(([n, v]) => `${n} ${NQ.usd(v)}`).join(', ') + ' …';
+        NQ.place(el, tip, x(dates[i]), py); })
+      .on('pointerleave', () => { tip.hidden = true; });
   });
-  dash.draw('surface', (el) => {
+
+  dash.draw('zoo-years', (el) => {
     NQ.clear(el);
-    const s = dash.data('surface');
-    if (s.status === 'error') { el.textContent = 'Could not load the size and stop results.'; return; }
+    const s = dash.data('zoo_years');
+    if (s.status === 'error') { el.textContent = 'Could not load the yearly results.'; return; }
     if (s.status !== 'ok' || !s.data.length) { el.textContent = '—'; return; }
-    const stops = [...new Set(s.data.map((r) => String(r.stop)))];
-    const qtys = [...new Set(s.data.map((r) => +r.qty))].sort((a, b) => a - b);
+    const years = [...new Set(s.data.map((r) => +r.year))].sort();
+    const max = d3.max(s.data, (r) => Math.abs(+r.net)) || 1;
     const t = document.createElement('table'); t.className = 'heat';
-    const hr = document.createElement('tr'); const th0 = document.createElement('th'); th0.textContent = 'MNQ'; hr.appendChild(th0);
-    for (const st of stops) { const th = document.createElement('th'); th.textContent = st === 'none' ? 'No stop' : NQ.usd(+st); hr.appendChild(th); }
+    const hr = document.createElement('tr'); const h0 = document.createElement('th'); h0.textContent = 'Strategy'; hr.appendChild(h0);
+    for (const y of years) { const th = document.createElement('th'); th.textContent = y; hr.appendChild(th); }
     t.appendChild(hr);
-    for (const q of qtys) {
-      const tr = document.createElement('tr'); const td0 = document.createElement('td'); td0.textContent = q; tr.appendChild(td0);
-      for (const st of stops) {
-        const r = s.data.find((x) => +x.qty === q && String(x.stop) === st);
+    for (const st of NQ.STRATS) {
+      const tr = document.createElement('tr'); const td0 = document.createElement('td'); td0.textContent = st; tr.appendChild(td0);
+      for (const y of years) {
+        const r = s.data.find((x) => x.strategy === st && +x.year === y);
         const td = document.createElement('td');
         if (r) {
-          td.dataset.source = 'surface'; td.dataset.field = 'eligible'; td.dataset.where = 'key=' + encodeURIComponent(r.key);
-          td.textContent = NQ.pct(+r.eligible);
-          td.title = `Net ${NQ.usd(+r.net)}, max DD ${NQ.usd(+r.max_dd)}, blown ${NQ.pct(+r.blown)}`;
-          td.style.background = `color-mix(in srgb, ${dash.colors[0]} ${Math.round(+r.eligible * 70)}%, transparent)`;
+          td.dataset.source = 'zoo_years'; td.dataset.field = 'net'; td.dataset.where = 'key=' + encodeURIComponent(r.key);
+          td.textContent = NQ.usdK(+r.net);
+          const a = Math.round(Math.min(1, Math.abs(+r.net) / max) * 65);
+          td.style.background = `color-mix(in srgb, ${+r.net >= 0 ? 'var(--color-ok)' : 'var(--color-bad)'} ${a}%, transparent)`;
         }
         tr.appendChild(td);
       }
       t.appendChild(tr);
     }
     el.appendChild(t);
+  });
+
+  dash.draw('lucid-ev', (el) => {
+    NQ.clear(el);
+    const s = dash.data('zoo_lucid');
+    if (s.status === 'error') { el.textContent = 'Could not load the Lucid simulation.'; return; }
+    if (s.status !== 'ok' || !s.data.length) { el.textContent = '—'; return; }
+    const rows = s.data.filter((r) => r.vix_filter === NQ.vix).map((r) => ({ s: r.strategy, x: +r.risk_per_trade, v: +r.ev_per_eval, r }));
+    const series = d3.groups(rows, (d) => d.s).map(([n, p]) => [n, p.sort((a, b) => a.x - b.x)]);
+    const h = 260, m = { t: 10, r: 12, b: 28, l: 56 };
+    const svg = NQ.svg(el, h).attr('aria-label', 'Expected value per Lucid evaluation by risk per trade, one line per strategy');
+    const w = +svg.attr('width');
+    const x = d3.scaleLinear().domain(d3.extent(rows, (d) => d.x)).range([m.l, w - m.r]);
+    const y = d3.scaleLinear().domain(d3.extent([0, ...rows.map((d) => d.v)])).nice().range([h - m.b, m.t]);
+    NQ.axisX(svg, x, h, m, 5, (v) => '$' + v);
+    NQ.axisY(svg, y, w, m, NQ.usdK);
+    svg.append('line').attr('x1', m.l).attr('x2', w - m.r).attr('y1', y(0)).attr('y2', y(0)).style('stroke', 'var(--cds-chart-reference)');
+    const tip = NQ.tip(el);
+    for (const [n, p] of series) {
+      const top = n.startsWith('ORB');
+      svg.append('path').datum(p).attr('d', d3.line().x((d) => x(d.x)).y((d) => y(d.v))).style('fill', 'none').style('stroke', NQ.color(n)).style('stroke-width', top ? 2.5 : 1.5).style('opacity', top ? 1 : 0.6);
+      svg.append('g').selectAll('circle').data(p).join('circle').attr('cx', (d) => x(d.x)).attr('cy', (d) => y(d.v)).attr('r', top ? 4 : 3).style('fill', NQ.color(n))
+        .on('pointermove', (e, d) => { const [px, py] = d3.pointer(e, el); tip.textContent = `${d.s}, risk $${d.x}: value ${NQ.usd(d.v)} per eval, pass ${NQ.pct(+d.r.pass)}, fail ${NQ.pct(+d.r.fail)}`; NQ.place(el, tip, px, py); })
+        .on('pointerleave', () => { tip.hidden = true; });
+    }
   });
 </script>
