@@ -1,0 +1,5 @@
+key,disc_trades,disc_win_rate,disc_pf,disc_net,disc_avg_risk,test_trades,test_win_rate,test_pf,test_net,test_avg_risk,last12_trades,last12_win_rate,last12_pf,last12_net,last12_avg_risk,corr_with_A_test,A_plus_test_flex25_pass,A_plus_test_flex25_ev,A_only_test_flex25_pass,A_only_test_flex25_ev
+last half hour | signal from yesterday close | stop 0.1 x range,981,0.384,1.051,1121,40,980,0.355,0.744,-8475,59,249,0.386,0.827,-1791,82,0.038,0.359,133,0.748,658
+last half hour | signal from yesterday close | stop 0.2 x range,981,0.478,1.187,4603,80,980,0.432,0.763,-9112,119,249,0.438,0.872,-1502,163,0.028,0.32,49,0.748,658
+last half hour | signal from 9:30 open | stop 0.1 x range,981,0.362,0.973,-623,40,979,0.369,0.775,-7355,59,249,0.386,0.708,-3154,82,0.064,0.567,291,0.748,658
+last half hour | signal from 9:30 open | stop 0.2 x range,981,0.464,1.115,2976,80,979,0.43,0.756,-9437,119,249,0.438,0.733,-3373,163,0.045,0.36,36,0.748,658
