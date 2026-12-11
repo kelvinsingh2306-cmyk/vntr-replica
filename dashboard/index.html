@@ -81,6 +81,19 @@
     </div>
   </section>
 
+  <h1 id="lm-title" style="margin-top:32px">Last month, replayed on a fresh 25K</h1>
+  <p class="lead" id="lm-lead">From November 11 to December 10, the final rules would have taken <b data-draw="lm-trades" data-source="last_month_summary" data-field="trades" data-where="key=summary">—</b> trade and made <b data-draw="lm-net" data-source="last_month_summary" data-field="net" data-where="key=summary">—</b>, leaving the evaluation <b data-draw="lm-left" data-source="last_month_summary" data-field="to_target" data-where="key=summary">—</b> short of the $1,250 target and never near the $1,000 loss line. The 150-point cap skipped most days, because NQ's opening ranges have been huge. The round 4 rule, without the two new skips, would have made <b data-draw="lm-r4" data-source="last_month_summary" data-field="r4_net" data-where="key=summary">—</b>, but with $340 to $890 at risk on each trade.</p>
+  <section class="card full" id="lm-card" data-embeddable>
+    <h2>Day by day, 1 MNQ</h2>
+    <div class="scroll">
+      <table class="text" data-source="last_month" data-row-key="key">
+        <thead><tr><th data-field="date">Day</th><th data-field="trend">Trend</th><th data-field="yesterday">Yesterday</th><th data-field="range_pts">9:30–9:45 range (pts)</th><th data-field="candle">Candle</th><th data-field="decision">Decision</th><th data-field="why">Why</th><th data-field="entry">Entry</th><th data-field="stop">Stop</th><th data-field="target">Target</th><th data-field="result">Result</th><th data-field="pnl">P&amp;L</th><th data-field="balance">Balance</th><th data-field="floor">Max-loss line</th><th data-field="r4_pnl">Round 4 rule</th></tr></thead>
+        <tbody data-draw="lm-rows"></tbody>
+      </table>
+    </div>
+    <p class="note">Databento 1-minute prices; December 10 only to 3:19 pm, which matters only for the round 4 column. November 26 (Thanksgiving) and the November 27 half day had no trade. P&amp;L is after $2.50 of costs. The evaluation passes at a $1,250 balance once no single day is more than 40% of the profit; it fails if the balance touches the max-loss line.</p>
+  </section>
+
   <h1 id="r5-title" style="margin-top:32px">Round 5: making A better</h1>
   <p class="sub">Every change was judged on 2019 to 2022 first, then scored once on 2023 to 2026 and on the last 12 months. 1 MNQ, after costs, with Lucid's daily loss limit applied.</p>
 
@@ -447,6 +460,14 @@
     svg.append('g').selectAll('text').data(rows).join('text').attr('x', (d) => x(d.y) + x.bandwidth() / 2).attr('y', (d) => y(d.v) - 4).attr('text-anchor', 'middle').text((d) => '$' + d.v);
     svg.append('line').attr('x1', m.l).attr('x2', w - m.r).attr('y1', y(300)).attr('y2', y(300)).style('stroke', 'var(--color-bad)').style('stroke-dasharray', '4 3');
   });
+  txt('lm-trades', pick('last_month_summary', 'summary', 'trades', String));
+  txt('lm-net', pick('last_month_summary', 'summary', 'net', NQ.usd));
+  txt('lm-left', pick('last_month_summary', 'summary', 'to_target', NQ.usd));
+  txt('lm-r4', pick('last_month_summary', 'summary', 'r4_net', NQ.usd));
+  const lmPill = (s) => { const p = pill(s === 'TRADE' ? 'TAKE' : s); p.textContent = s; return p; };
+  const lmNum = (v) => (v == null ? '' : d3.format(',.2f')(+v));
+  dash.draw('lm-rows', (tb) => tableRows(tb, 'last_month', (r) => [`${r.weekday} ${r.date.slice(5)}`, r.trend, r.yesterday, (+r.range_pts).toFixed(0), r.candle, lmPill(r.decision), r.why,
+    lmNum(r.entry), lmNum(r.stop), lmNum(r.target), r.result || '', r.decision === 'TRADE' ? NQ.usd(+r.pnl) : '', NQ.usd(+r.balance), NQ.usd(+r.floor), +r.r4_pnl ? NQ.usd(+r.r4_pnl) : '']));
   dash.draw('sig-rows', (tb) => tableRows(tb, 'signal', (r) => [r.strategy, pill(r.status), r.reason, r.levels || '', r.filters]));
   dash.draw('l12-summary-rows', (tb) => tableRows(tb, 'last12_summary', (r) => [r.strategy, NQ.usd(+r.net), r.trades, NQ.pct(+r.win_rate), f2(+r.profit_factor),
     NQ.usd(+r.max_dd), NQ.usd(+r.best_day), NQ.usd(+r.worst_day), r.months_up, f2(+r.test_pf)]));
