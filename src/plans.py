@@ -243,8 +243,9 @@ def main():
                     print(rows[-1]["key"], n, "test:", a["pass"], a["ev"], a["ev_per_fee"], "| last12:", b["pass"], b["ev"], b["ev_per_fee"])
     P = pd.DataFrame(rows)
     P.to_csv(ROOT / "results" / "plans.csv", index=False); MR.to_csv(ROOT / "results" / "plans_markets.csv", index=False)
-    json.dump(P.to_dict("records"), open(OUT / "plans.json", "w"), default=lambda o: o.item() if hasattr(o, "item") else o)
-    json.dump(MR.to_dict("records"), open(OUT / "plans_markets.json", "w"), default=lambda o: o.item() if hasattr(o, "item") else o)
+    clean = lambda df: df.astype(object).where(df.notna(), None).to_dict("records")  # NaN is not valid JSON: write null
+    json.dump(clean(P), open(OUT / "plans.json", "w"), default=lambda o: o.item() if hasattr(o, "item") else o, allow_nan=False)
+    json.dump(clean(MR), open(OUT / "plans_markets.json", "w"), default=lambda o: o.item() if hasattr(o, "item") else o, allow_nan=False)
     return P, MR
 
 
