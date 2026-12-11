@@ -118,10 +118,46 @@ def simulate(bars, trend, wild, ratio, cut):
     return out
 
 
+# backtest context for the weekly review (1 MNQ, $300 cap, last 12 months to Dec 10, 2026; src/round8.py)
+WEEK_CONTEXT = {"A": dict(lo=-247, hi=440, streaks=4), "A7": dict(lo=-458, hi=574, streaks=7)}
+
+
+def weekly(day):
+    """Friday review: this week's paper trades per strategy, compared with what the backtest called a normal week."""
+    led = json.load(open(LEDGER)) if LEDGER.exists() else []
+    mon = (day - pd.Timedelta(days=day.dayofweek)).date()
+    parts = []
+    for key in ("A", "A7"):
+        rows = sorted([x for x in led if x["strategy"] == key], key=lambda x: x["date"])
+        wk = [x for x in rows if mon <= pd.Timestamp(x["date"]).date() <= day.date()]
+        tr = [x for x in wk if x["decision"] == "TRADE"]
+        pnl = sum(x["pnl"] for x in tr); wins = sum(x["pnl"] > 0 for x in tr)
+        streak = 0
+        for x in reversed([x for x in rows if x["decision"] == "TRADE"]):
+            if x["pnl"] < 0:
+                streak += 1
+            else:
+                break
+        c = WEEK_CONTEXT[key]
+        normal = c["lo"] <= pnl <= c["hi"]
+        txt = (f"{key}: {len(tr)} trade{'s' if len(tr) != 1 else ''} ({wins} won), {'+' if pnl >= 0 else '-'}${abs(pnl):,.0f} this week, "
+               f"total {'+' if (rows[-1]['total'] if rows else 0) >= 0 else '-'}${abs(rows[-1]['total'] if rows else 0):,.0f}"
+               + ("" if normal else f" (outside the backtest's usual week of -${-c['lo']} to +${c['hi']})"))
+        if streak >= 3:
+            txt += (f"; {streak} losses in a row: the backtest had about {c['streaks']} streaks like this a year, "
+                    "so check the trades match the rules, then keep going")
+        parts.append(txt)
+    return f"Week of {pd.Timestamp(mon):%b %-d} review (paper, 1 MNQ). " + ". ".join(parts) + "."
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--date"); ap.add_argument("--dry", action="store_true")
+    ap.add_argument("--week", action="store_true", help="print the weekly review from the saved ledger (no download)")
     a = ap.parse_args()
+    if a.week:
+        print(weekly(pd.Timestamp(a.date) if a.date else pd.Timestamp.now(tz="America/New_York").tz_localize(None).normalize()))
+        return
     d1, d5 = yahoo("1m", "7d"), yahoo("5m", "60d")
     day = pd.Timestamp(a.date, tz="America/New_York") if a.date else d1.index.max().normalize()
     bars = rth(d1)
