@@ -56,6 +56,72 @@
   <h1 id="title">NQ research bot</h1>
   <p class="sub">Honest backtests of 10 popular Nasdaq futures day-trading strategies on 8 years of 1-minute data (2019 to 2026), scored on Lucid Trading's 25K Flex rules, plus a daily paper-trading signal. Backtests and paper signals only, not financial advice.</p>
 
+  <h1 id="r7-title" style="margin-top:24px">Round 7: four ideas tested</h1>
+  <p class="lead" id="r7-lead">Round 7 tested four ideas, each picked on 2019 to 2022 and then checked on 2023 to 2026. One is kept. On days when the 9:30 to 9:45 range is too big for the account, A now trades anyway: the stop is cut to the $300 limit (150 points on 1 MNQ) and the target stays at two ranges, instead of skipping the day. That brought trading back to most days and made <b data-draw="r7-net" data-source="r7_range" data-field="net_2023_26" data-where="key=same entry, stop cut to the limit, target 2 ranges">—</b> on 2023 to 2026, against <b data-draw="r7-net0" data-source="r7_range" data-field="net_2023_26" data-where="key=skip the day (current)">—</b> before. On the Lucid 25K it passes fewer evaluations (<b data-draw="r7-pass" data-source="r7_range" data-field="pass_2023_26" data-where="key=same entry, stop cut to the limit, target 2 ranges">—</b> against <b data-draw="r7-pass0" data-source="r7_range" data-field="pass_2023_26" data-where="key=skip the day (current)">—</b>) but the accounts that pass get paid more, so each evaluation was worth more on every Flex, Pro and Daily plan. The catch: of evaluations started in the last 12 months, only <b data-draw="r7-pass12" data-source="r7_range" data-field="pass_last12" data-where="key=same entry, stop cut to the limit, target 2 ranges">—</b> passed with it, because each of the extra trades risks the full $300 and the market has been choppy. News-day filters, order flow and extra markets did not earn a place.</p>
+  <section class="card full" id="r7-range-card" data-embeddable>
+    <h2>Range too big: what to do instead of skipping</h2>
+    <div class="scroll">
+      <table data-source="r7_range" data-row-key="key">
+        <thead><tr><th data-field="version">Version</th><th data-field="picked"></th><th data-field="big_trades_2019_22">Big-range trades 2019–22</th><th data-field="avg_r_big_2019_22">Avg result on those days, 2019–22</th><th data-field="avg_r_big_2023_26">Same, 2023–26</th><th data-field="pf_2023_26">PF 2023–26</th><th data-field="net_2023_26">Net 2023–26</th><th data-field="dd_2023_26">Worst dip</th><th data-field="net_last12">Net, last 12 months</th><th data-field="last_month_trades">Trades, last month</th><th data-field="last_month_net">Net, last month</th><th data-field="pass_2023_26">25K pass</th><th data-field="pass_last12">25K pass, last 12 months</th><th data-field="value_2023_26">25K value per eval</th></tr></thead>
+        <tbody data-draw="r7-range-rows"></tbody>
+      </table>
+    </div>
+    <p class="note">1 MNQ. "Avg result" is per trade on the days the old rule skipped, in units of the amount risked (+0.35 means you made 35% of your risk on average). In 2019 to 2022 NQ was so cheap that $300 never got in the way, so that period was judged with the limit scaled to its daily swings (0.39 of the average daily range, which is what 150 points has been in the last 12 months). The pick was made on 2019 to 2022 only. Last month (Nov 11 to Dec 10) the kept version traded Nov 11 (−$302), Nov 13 (+$812), Nov 17 (+$598) and Dec 3 (+$321): +$1,429, but a fresh 25K would not have passed yet, because the best day ($812) is more than 40% of the profit (the consistency rule).</p>
+  </section>
+  <section class="card full" id="r7-plans-chart-card" data-embeddable>
+    <h2>Value per evaluation, current rule vs round 7 (2023 to 2026)</h2>
+    <div class="legend" data-draw="r7-plans-legend"></div>
+    <div class="chart tall" data-draw="r7-plans-chart" data-source="r7_plans"></div>
+    <p class="note">Average paid out to you per evaluation bought, minus the fee. MNQ, 1 micro per $1,000 of max loss. Round 7 passes fewer evaluations on every plan, but the accounts that pass get paid much more, so it comes out ahead on every Flex, Pro and Daily plan (Direct, which has no evaluation, is about the same). Daily 50K and Flex 50K give the most per dollar of fee.</p>
+  </section>
+  <section class="card full" id="r7-plans-table-card" data-embeddable>
+    <h2>Every plan with round 7</h2>
+    <div class="scroll">
+      <table data-source="r7_plans" data-row-key="key">
+        <thead><tr><th data-field="setup">Setup</th><th data-field="plan">Plan</th><th data-field="contracts">Micros each</th><th data-field="fee">Fee</th><th data-field="t_pass">Pass</th><th data-field="t_days_to_pass">Days to pass</th><th data-field="t_paid_if_pass">Paid if passed</th><th data-field="t_got_paid">Evals that got paid</th><th data-field="t_ev">Value per eval</th><th data-field="t_ev_per_fee">Per $1 of fee</th><th data-field="r_pass">Pass, last 12 months</th><th data-field="r_ev">Value, last 12 months</th></tr></thead>
+        <tbody data-draw="r7-plans-rows"></tbody>
+      </table>
+    </div>
+    <p class="note">2023 to 2026 starts unless marked. Half and double size were also run and did worse, as in round 6. For evaluations started in the last 12 months every setup was close to break-even: the June to October 2026 losing stretch is still inside that window.</p>
+  </section>
+  <section class="card full" id="r7-news-card" data-embeddable>
+    <h2>News days: skip them or not?</h2>
+    <div class="scroll">
+      <table data-source="r7_news" data-row-key="key">
+        <thead><tr><th data-field="filter">Filter</th><th data-field="kept">Passed 2019–22 check</th><th data-field="trades_2019_22">Trades 2019–22</th><th data-field="pf_2019_22">PF 2019–22</th><th data-field="pf_2023_26">PF 2023–26</th><th data-field="pf_last12">PF last 12 months</th><th data-field="net_2023_26">Net 2023–26</th><th data-field="net_last12">Net, last 12 months</th><th data-field="pass_2023_26">25K pass</th></tr></thead>
+        <tbody data-draw="r7-news-rows"></tbody>
+      </table>
+    </div>
+    <p class="note">Real release dates: CPI and jobs report from the BLS archive (including the late-2025 shutdown delays), Fed decision days, and the morning after AAPL, MSFT, NVDA, AMZN, GOOGL, META, TSLA, AVGO or NFLX reported. No skip helped on 2019 to 2022. Big tech earnings mornings were some of the best days for the breakout. Skipping CPI days looked good in the last 12 months but failed the 2019 to 2022 check, so it stays on the watch list.</p>
+  </section>
+  <section class="card full" id="r7-flow-card" data-embeddable>
+    <h2>Order flow: does buying vs selling at the breakout help?</h2>
+    <div class="scroll">
+      <table data-source="r7_flow" data-row-key="key">
+        <thead><tr><th data-field="filter">Only trade when…</th><th data-field="kept">Passed 2019–22 check</th><th data-field="trades_2019_22">Trades 2019–22</th><th data-field="win_2019_22">Win rate 2019–22</th><th data-field="pf_2019_22">PF 2019–22</th><th data-field="pf_2023_26">PF 2023–26</th><th data-field="pf_last12">PF last 12 months</th><th data-field="net_2023_26">Net 2023–26</th><th data-field="net_last12">Net, last 12 months</th><th data-field="pass_2023_26">25K pass</th><th data-field="value_2023_26">25K value per eval</th></tr></thead>
+        <tbody data-draw="r7-flow-rows"></tbody>
+      </table>
+    </div>
+    <p class="note">Every NQ trade in the 10 minutes around all 525 breakouts (2019 to 2026), with who was the aggressor: buyers lifting the offer or sellers hitting the bid (about $17 of Databento data). Large trades on our side passed the 2019 to 2022 check, but on 2023 to 2026 it lowered the profit factor and made less money and less per evaluation, and it would need paid order-flow tools to run live, so it is not used. Most breakout bars already have more buying than selling in the breakout direction, which is why it adds little.</p>
+  </section>
+  <section class="card full" id="r7-markets-card" data-embeddable>
+    <h2>More markets: NQ, S&amp;P (ES) and gold</h2>
+    <div class="scroll">
+      <table data-source="r7_markets" data-row-key="key">
+        <thead><tr><th data-field="market">Market</th><th data-field="included">Passed 2019–22 check</th><th data-field="pf_2019_22">PF 2019–22</th><th data-field="pf_2023_26">PF 2023–26</th><th data-field="pf_last12">PF last 12 months</th><th data-field="net_2023_26">Net 2023–26</th><th data-field="dd_2023_26">Worst dip</th><th data-field="net_last12">Net, last 12 months</th><th data-field="last_month_net">Net, last month</th><th data-field="risk">Avg risk per trade</th></tr></thead>
+        <tbody data-draw="r7-markets-rows"></tbody>
+      </table>
+    </div>
+    <h3>Trading them together</h3>
+    <div class="scroll">
+      <table data-source="r7_combos" data-row-key="key">
+        <thead><tr><th data-field="combo">Markets</th><th data-field="test_net">Net 2023–26</th><th data-field="test_max_dd">Worst dip</th><th data-field="test_losing_months">Losing months</th><th data-field="last12_net">Net, last 12 months</th><th data-field="flex25_test_pass">25K pass</th><th data-field="flex25_test_ev">25K value per eval</th><th data-field="flex25_last12_pass">25K pass, last 12 months</th><th data-field="flex50_test_pass">50K pass</th><th data-field="flex50_test_ev">50K value per eval</th></tr></thead>
+        <tbody data-draw="r7-combos-rows"></tbody>
+      </table>
+    </div>
+    <p class="note">1 contract of each (MNQ $2, MES $5, MGC $10 a point), each trade capped at $300, one $600 daily loss limit for the account. Gold passed the 2019 to 2022 check and its days barely move with NQ's, so NQ plus gold made more and passed more of the recent evaluations, but over 2023 to 2026 it got paid far less per evaluation: two trades a day is a lot for a $1,000 loss limit, and gold had a weak 2023 to 2024. ES lost money in 2019 to 2022 again.</p>
+  </section>
+
   <p class="lead" id="r5-lead">Round 5 answer for the Lucid 25K: trade A on <b>1 micro (MNQ)</b> with two extra skips. Skip the day if the 9:30 to 9:45 candle went against the trend, and skip it if that range is wider than 150 points, because NQ's swings have doubled since 2023 while the account's $1,000 loss limit has not. Win rate stays near half (<b data-draw="r5-wr" data-source="r5_versions" data-field="win_rate_2023_26" data-where="key=cap">—</b> on 2023 to 2026); the edge is that winners are about twice the size of losers. With both skips, <b data-draw="r5-pass" data-source="r5_versions" data-field="lucid_pass_2023_26" data-where="key=cap">—</b> of evaluations passed on 2023 to 2026, and <b data-draw="r5-pass12" data-source="r5_versions" data-field="lucid_pass_last12" data-where="key=cap">—</b> of those started in the last 12 months, against <b data-draw="r5-pass12-old" data-source="r5_versions" data-field="lucid_pass_last12" data-where="key=r4">—</b> without them.</p>
 
   <section class="card full" id="plan-card" data-embeddable>
@@ -529,6 +595,55 @@
       .attr('data-source', 'plans').attr('data-field', 't_ev').attr('data-where', (d) => 'key=' + d.key);
     svg.append('g').selectAll('text').data(rows).join('text').attr('y', (d) => y(d.plan) + y.bandwidth() / 2).attr('dy', '0.35em')
       .attr('x', (d) => x(Math.max(0, d.v)) + 4).text((d) => `${NQ.usd(d.v)} (${d.x.toFixed(1)}x fee)`);
+  });
+  const R7PICK = 'same entry, stop cut to the limit, target 2 ranges', R7CUR = 'skip the day (current)';
+  txt('r7-net', pick('r7_range', R7PICK, 'net_2023_26', NQ.usd)); txt('r7-net0', pick('r7_range', R7CUR, 'net_2023_26', NQ.usd));
+  txt('r7-pass', pick('r7_range', R7PICK, 'pass_2023_26', NQ.pct)); txt('r7-pass0', pick('r7_range', R7CUR, 'pass_2023_26', NQ.pct));
+  txt('r7-pass12', pick('r7_range', R7PICK, 'pass_last12', NQ.pct));
+  const rfmt = (v) => (v == null ? null : (v > 0 ? '+' : '') + (+v).toFixed(2));
+  const pickPill = (p) => { if (!p) return ''; const s = pill('TAKE'); s.textContent = 'kept'; return s; };
+  dash.draw('r7-range-rows', (tb) => tableRows(tb, 'r7_range', (r) => [r.version, pickPill(r.picked), r.every_day ? '—' : r.big_trades_2019_22, r.every_day || r.key === R7CUR ? '—' : rfmt(+r.avg_r_big_2019_22),
+    r.every_day || r.key === R7CUR ? '—' : rfmt(+r.avg_r_big_2023_26), f2(+r.pf_2023_26), NQ.usd(+r.net_2023_26), NQ.usd(+r.dd_2023_26), NQ.usd(+r.net_last12), r.last_month_trades, NQ.usd(+r.last_month_net),
+    NQ.pct(+r.pass_2023_26), NQ.pct(+r.pass_last12), NQ.usd(+r.value_2023_26)]));
+  const r7Std = (r) => r.sizing === 'standard' || r.sizing === '1 each';
+  dash.draw('r7-plans-rows', (tb) => tableRows(tb, 'r7_plans', (r) => [r.setup, r.plan, r.contracts, NQ.usd(+r.fee), NQ.pct(+r.t_pass),
+    r.t_days_to_pass == null || r.t_days_to_pass === '' ? '—' : Math.round(+r.t_days_to_pass), NQ.usd(+r.t_paid_if_pass), NQ.pct(+r.t_got_paid), NQ.usd(+r.t_ev), (+r.t_ev_per_fee).toFixed(1),
+    r.kind === 'Direct' ? '—' : NQ.pct(+r.r_pass), NQ.usd(+r.r_ev)], r7Std));
+  const yn = (v) => (v === 'yes' ? 'yes' : v === 'baseline' ? 'baseline' : 'no');
+  dash.draw('r7-news-rows', (tb) => tableRows(tb, 'r7_news', (r) => [r.filter, yn(r.kept), r.trades_2019_22, f2(+r.pf_2019_22), f2(+r.pf_2023_26), f2(+r.pf_last12),
+    NQ.usd(+r.net_2023_26), NQ.usd(+r.net_last12), NQ.pct(+r.pass_2023_26)]));
+  dash.draw('r7-flow-rows', (tb) => tableRows(tb, 'r7_flow', (r) => [r.filter, r.kept === 'yes' ? 'yes, but not used' : yn(r.kept), r.trades_2019_22, NQ.pct(+r.win_2019_22), f2(+r.pf_2019_22), f2(+r.pf_2023_26), f2(+r.pf_last12),
+    NQ.usd(+r.net_2023_26), NQ.usd(+r.net_last12), NQ.pct(+r.pass_2023_26), NQ.usd(+r.value_2023_26)]));
+  dash.draw('r7-markets-rows', (tb) => tableRows(tb, 'r7_markets', (r) => [r.market, r.included, f2(+r.pf_2019_22), f2(+r.pf_2023_26), f2(+r.pf_last12), NQ.usd(+r.net_2023_26),
+    NQ.usd(+r.dd_2023_26), NQ.usd(+r.net_last12), NQ.usd(+r.last_month_net), NQ.usd(+r.risk)]));
+  dash.draw('r7-combos-rows', (tb) => tableRows(tb, 'r7_combos', (r) => [r.combo, NQ.usd(+r.test_net), NQ.usd(+r.test_max_dd), NQ.pct(+r.test_losing_months), NQ.usd(+r.last12_net),
+    NQ.pct(+r.flex25_test_pass), NQ.usd(+r.flex25_test_ev), NQ.pct(+r.flex25_last12_pass), NQ.pct(+r.flex50_test_pass), NQ.usd(+r.flex50_test_ev)]));
+  NQ.R7SET = [['A as now (skip big-range days)', 'Current rule (skip)', 'var(--color-fg-muted)'], ['A + round 7 (stop cut to the limit)', 'Round 7 (stop cut to the limit)', 'var(--color-ok)']];
+  dash.draw('r7-plans-legend', (el) => NQ.legend(el, NQ.R7SET.map(([, l, c]) => [l, c])));
+  dash.draw('r7-plans-chart', (el) => {
+    NQ.clear(el);
+    const s = dash.data('r7_plans');
+    if (s.status === 'error') { el.textContent = 'Could not load the plan comparison.'; return; }
+    if (s.status !== 'ok' || !s.data.length) { el.textContent = '—'; return; }
+    const sets = NQ.R7SET.map((d) => d[0]);
+    const rows = s.data.filter((r) => r.sizing === 'standard' && sets.includes(r.setup)).map((r) => ({ key: r.key, plan: r.plan, setup: r.setup, v: +r.t_ev, x: +r.t_ev_per_fee }));
+    const best = d3.rollup(rows, (v) => d3.max(v, (d) => d.v), (d) => d.plan);
+    const plans = [...best.keys()].sort((a, b) => best.get(b) - best.get(a));
+    const h = Math.max(260, plans.length * 34 + 40), m = { t: 8, r: 90, b: 24, l: 90 };
+    const svg = NQ.svg(el, h).attr('aria-label', 'Value per evaluation for each Lucid plan, current rule versus round 7');
+    const w = +svg.attr('width');
+    const y = d3.scaleBand().domain(plans).range([m.t, h - m.b]).padding(0.18);
+    const yi = d3.scaleBand().domain(sets).range([0, y.bandwidth()]).padding(0.08);
+    const x = d3.scaleLinear().domain(d3.extent([0, ...rows.map((d) => d.v)])).nice().range([m.l, w - m.r]);
+    svg.append('g').attr('transform', `translate(0,${h - m.b})`).call(d3.axisBottom(x).ticks(5).tickFormat(NQ.usdK).tickSizeOuter(0)).call((g) => g.selectAll('line,.domain').style('stroke', 'var(--cds-chart-axis)'));
+    svg.append('g').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).tickSize(0)).call((g) => g.select('.domain').remove());
+    svg.append('line').attr('x1', x(0)).attr('x2', x(0)).attr('y1', m.t).attr('y2', h - m.b).style('stroke', 'var(--cds-chart-reference)');
+    const col = (k) => NQ.R7SET.find((d) => d[0] === k)[2];
+    svg.append('g').selectAll('rect').data(rows).join('rect').attr('y', (d) => y(d.plan) + yi(d.setup)).attr('height', yi.bandwidth())
+      .attr('x', (d) => Math.min(x(0), x(d.v))).attr('width', (d) => Math.abs(x(d.v) - x(0))).attr('rx', 2).style('fill', (d) => col(d.setup))
+      .attr('data-source', 'r7_plans').attr('data-field', 't_ev').attr('data-where', (d) => 'key=' + d.key);
+    svg.append('g').selectAll('text').data(rows).join('text').attr('y', (d) => y(d.plan) + yi(d.setup) + yi.bandwidth() / 2).attr('dy', '0.35em')
+      .attr('x', (d) => x(Math.max(0, d.v)) + 4).style('font-size', '11px').text((d) => `${NQ.usd(d.v)} (${d.x.toFixed(1)}x)`);
   });
   dash.draw('sig-rows', (tb) => tableRows(tb, 'signal', (r) => [r.strategy, pill(r.status), r.reason, r.levels || '', r.filters]));
   dash.draw('l12-summary-rows', (tb) => tableRows(tb, 'last12_summary', (r) => [r.strategy, NQ.usd(+r.net), r.trades, NQ.pct(+r.win_rate), f2(+r.profit_factor),

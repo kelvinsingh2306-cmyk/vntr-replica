@@ -76,41 +76,48 @@ def main():
                f"{'Fed day; ' if fed else ''}{'yesterday was a wild day (range ' + format(float(ranges.iloc[-1]) / atr, '.1f') + 'x normal): A and C skip today' if wild else 'yesterday normal'}")
     rows = []
 
-    # ---- A: ORB 9:30
-    a = {"key": "A", "strategy": "A: ORB 9:30 (15-min range)", "date": str(today.date()), "filters": filters}
-    first = t[(t.index.hour * 60 + t.index.minute) < 585]  # 9:30-9:44 bars
-    if wild:
-        a.update(status="SKIP", levels="", reason=f"Yesterday was a wild day (its range was {float(ranges.iloc[-1]) / atr:.1f}x normal). A skips the day after a wild day.")
-    elif len(first) < 3:
-        a.update(status="WAIT", levels="", reason="The 9:30-9:45 range is not finished yet.")
-    else:
-        hi, lo = float(first["High"].max()), float(first["Low"].min()); rng = hi - lo
-        ent = hi if trend > 0 else lo
-        drive = float(first["Close"].iloc[-1]) - float(first["Open"].iloc[0])
-        after = t[((t.index.hour * 60 + t.index.minute) >= 585) & ((t.index.hour * 60 + t.index.minute) < 660)]
-        trig = after[(after["Close"] > hi)] if trend > 0 else after[(after["Close"] < lo)]
-        wrong = after[(after["Close"] < lo)] if trend > 0 else after[(after["Close"] > hi)]
-        if rng > A_MAX_RANGE:
-            status, reason = "SKIP", (f"The 9:30-9:45 range is {rng:,.2f} points, wider than {A_MAX_RANGE:.0f}. The stop would be ${rng * MNQ:,.0f} away on 1 MNQ, "
-                                      "too big for the 25K account's $1,000 max loss, so A sits out.")
-        elif drive * trend <= 0:
-            status, reason = "SKIP", (f"The 9:30-9:45 candle was {'red' if drive < 0 else 'flat' if drive == 0 else 'green'}, against the trend "
-                                      f"({'longs' if trend > 0 else 'shorts'} only today), so A sits out.")
-        elif len(wrong) and (not len(trig) or wrong.index[0] < trig.index[0]):
-            status, reason = "SKIP", "Price broke out against the trend first, so no trade today (the backtest takes only the first breakout)."
-        elif len(trig):
-            ts = trig.index[0] + pd.Timedelta(minutes=5)
-            px = float(trig["Close"].iloc[0])
-            status, reason = "TRIGGERED", (f"5-minute close {fmt(px)} beyond the range at {ts:%H:%M} ET. From that entry: stop {fmt(px - trend * rng)}, "
-                                           f"target {fmt(px + trend * 2 * rng)}, or exit at 16:00.")
-        elif now.hour * 60 + now.minute >= 660:
-            status, reason = "NO TRADE", "No breakout in the trend direction before 11:00."
+    # ---- A: ORB 9:30 (as now: skip big ranges) and A7 (round 7: on big ranges cut the stop to the limit)
+    def a_row(key, name, cut):
+        a = {"key": key, "strategy": name, "date": str(today.date()), "filters": filters}
+
+        first = t[(t.index.hour * 60 + t.index.minute) < 585]  # 9:30-9:44 bars
+        if wild:
+            a.update(status="SKIP", levels="", reason=f"Yesterday was a wild day (its range was {float(ranges.iloc[-1]) / atr:.1f}x normal). A skips the day after a wild day.")
+        elif len(first) < 3:
+            a.update(status="WAIT", levels="", reason="The 9:30-9:45 range is not finished yet.")
         else:
-            status, reason = "TAKE", f"Enter on a 5-minute close {'above' if trend > 0 else 'below'} {fmt(ent)} before 11:00 ET."
-        a.update(status=status, reason=reason, range_high=round(hi, 2), range_low=round(lo, 2),
-                 levels=f"Range {fmt(hi)} / {fmt(lo)} ({rng:,.2f} pts) | Entry: 5-min close {'above' if trend > 0 else 'below'} {fmt(ent)} | Stop = entry {'-' if trend > 0 else '+'} {rng:,.2f} pts | Target = entry {'+' if trend > 0 else '-'} {2 * rng:,.2f} pts | Risk ${rng * MNQ:,.0f} per MNQ"
-                 + (" (wider than Lucid's $600 daily limit: that limit will act as the stop)" if rng * MNQ > 600 else ""))
-    rows.append(a)
+            hi, lo = float(first["High"].max()), float(first["Low"].min()); rng = hi - lo
+            ent = hi if trend > 0 else lo
+            drive = float(first["Close"].iloc[-1]) - float(first["Open"].iloc[0])
+            after = t[((t.index.hour * 60 + t.index.minute) >= 585) & ((t.index.hour * 60 + t.index.minute) < 660)]
+            trig = after[(after["Close"] > hi)] if trend > 0 else after[(after["Close"] < lo)]
+            wrong = after[(after["Close"] < lo)] if trend > 0 else after[(after["Close"] > hi)]
+            stop_pts = min(rng, A_MAX_RANGE) if cut else rng
+            if rng > A_MAX_RANGE and not cut:
+                status, reason = "SKIP", (f"The 9:30-9:45 range is {rng:,.2f} points, wider than {A_MAX_RANGE:.0f}. The stop would be ${rng * MNQ:,.0f} away on 1 MNQ, "
+                                          "too big for the 25K account's $1,000 max loss, so A sits out.")
+            elif drive * trend <= 0:
+                status, reason = "SKIP", (f"The 9:30-9:45 candle was {'red' if drive < 0 else 'flat' if drive == 0 else 'green'}, against the trend "
+                                          f"({'longs' if trend > 0 else 'shorts'} only today), so A sits out.")
+            elif len(wrong) and (not len(trig) or wrong.index[0] < trig.index[0]):
+                status, reason = "SKIP", "Price broke out against the trend first, so no trade today (the backtest takes only the first breakout)."
+            elif len(trig):
+                ts = trig.index[0] + pd.Timedelta(minutes=5)
+                px = float(trig["Close"].iloc[0])
+                status, reason = "TRIGGERED", (f"5-minute close {fmt(px)} beyond the range at {ts:%H:%M} ET. From that entry: stop {fmt(px - trend * stop_pts)}, "
+                                               f"target {fmt(px + trend * 2 * rng)}, or exit at 16:00.")
+            elif now.hour * 60 + now.minute >= 660:
+                status, reason = "NO TRADE", "No breakout in the trend direction before 11:00."
+            else:
+                status, reason = "TAKE", f"Enter on a 5-minute close {'above' if trend > 0 else 'below'} {fmt(ent)} before 11:00 ET."
+            a.update(status=status, reason=reason, range_high=round(hi, 2), range_low=round(lo, 2),
+                     levels=f"Range {fmt(hi)} / {fmt(lo)} ({rng:,.2f} pts) | Entry: 5-min close {'above' if trend > 0 else 'below'} {fmt(ent)} | Stop = entry {'-' if trend > 0 else '+'} {stop_pts:,.2f} pts"
+                     + (" (cut to the $300 limit)" if stop_pts < rng else "") + f" | Target = entry {'+' if trend > 0 else '-'} {2 * rng:,.2f} pts | Risk ${stop_pts * MNQ:,.0f} per MNQ"
+                     + (" (wider than Lucid's $600 daily limit: that limit will act as the stop)" if stop_pts * MNQ > 600 else ""))
+
+        return a
+    rows.append(a_row("A", "A: ORB 9:30 (15-min range)", False))
+    rows.append(a_row("A7", "A7: ORB 9:30, round 7 (paper)", True))
 
     # ---- B: ORB 9:00-11:00
     b = {"key": "B", "strategy": "B: ORB 9:00-11:00", "date": str(today.date()), "filters": filters}
