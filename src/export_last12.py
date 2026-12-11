@@ -39,7 +39,9 @@ def main():
     tA = L12.STRATS["A: ORB 9:30 (15-min range)"](D); tB = L12.STRATS["B: ORB 9:00-11:00"](D)
     dA = zoo.daily(D, tA, qty=1)
     dB = zoo.daily(D, tB, qty=1); dB.loc[~(vix15 & nofed), ["pnl", "worst", "side", "qty"]] = 0
-    dC = zoo.daily(D, L12.NOISE(D), qty=1)
+    nz = L12.NOISE(D)
+    dC = zoo.daily(D, nz, qty=1)
+    ntrC = pd.Series(nz[2], index=idx)
     S3 = {"A": dA, "B": dB, "C": dC}
     names = {"A": "A: ORB 9:30 open", "B": "B: ORB 9-11am", "C": "C: Noise-area momentum"}
     trA, trB = tables["A: ORB 9:30 (15-min range)"], tables["B: ORB 9:00-11:00"]
@@ -57,7 +59,8 @@ def main():
                 r[f"{k}_note"] = f"{x.side} {x.entry_time}, {x.reason} {x.exit_time}"
             else:
                 r[f"{k}_note"] = ""
-        r["C_note"] = "traded" if dC.loc[dt, "side"] != 0 else ""
+        n = int(ntrC.loc[dt])
+        r["C_note"] = (f"{n} trade" + ("s" if n > 1 else "")) if dC.loc[dt, "side"] != 0 else ""
         rows.append(r)
     write("last12_daily", rows, f"Each strategy on 1 MNQ, after $1.50 commission and 1 tick slippage each side, with Lucid's $600 daily loss limit enforced inside the day. {start.date()} to {idx.max().date()}. B uses its filters (20-day trend, VIX 15+, no Fed days); A uses the 20-day trend; C uses the 20-day trend.")
 
@@ -70,6 +73,14 @@ def main():
                      "max_dd": round(float((p.cumsum() - p.cumsum().cummax()).min())), "best_day": round(float(p.max())), "worst_day": round(float(p.min())),
                      "months_up": int((m > 0).sum()), "months": int(len(m)),
                      "test_pf": pf(d[d.index > DISC_END]["pnl"]), "test_max_dd": round(float((d[d.index > DISC_END]["pnl"].cumsum() - d[d.index > DISC_END]["pnl"].cumsum().cummax()).min()))})
+    mon = []
+    for k, d in S3.items():
+        x = d[d.index >= start]
+        for mth, g in x.groupby(x.index.to_period("M")):
+            mon.append({"key": f"{k}|{mth}", "strategy": names[k], "month": str(mth), "label": mth.strftime("%b %Y"),
+                        "net": round(float(g["pnl"].sum())), "trades": int((g["side"] != 0).sum())})
+    write("last12_monthly", mon, "Net $ per calendar month on 1 MNQ per strategy, same rules and costs as the daily table. The first and last months are partial.")
+
     write("last12_summary", summ, "Last 12 months on 1 MNQ per strategy. test_pf / test_max_dd: same settings over all of 2023 to Dec 2026.")
 
     fx = pd.DataFrame(out["fixes"])
@@ -89,6 +100,25 @@ def main():
         for per, st in (("Last 12 months", start), ("2023 to 2026", DISC_END)):
             log, tot = L12.lucid_replay(d, st)
             rep.append({"key": f"{lab}|{per}", "strategy": lab, "period": per, **tot})
+    # Lucid 25K evaluation started on every trading day of 2023-2026, 1 MNQ, with and without the wild-day skip
+    prev_rng = np.r_[np.nan, (D["H"][:, 30:].max(1) - D["L"][:, 30:].min(1))[:-1]] / D["atr"]
+    calm = ~(prev_rng > 1.3)
+
+    def skip(d, mask):
+        d = d.copy(); d.loc[~mask, ["pnl", "worst", "side", "qty"]] = 0
+        return d
+    cases = [("A", "A: ORB 9:30 open", "as tested", dA), ("A", "A: ORB 9:30 open", "+ skip the day after a wild day", skip(dA, calm)),
+             ("B", "B: ORB 9-11am", "as tested (trend, VIX 15+, no Fed days)", dB), ("B", "B: ORB 9-11am", "+ skip the day after a wild day", skip(dB, calm)),
+             ("C", "C: Noise-area momentum", "as tested", dC), ("C", "C: Noise-area momentum", "+ skip the day after a wild day", skip(dC, calm)),
+             ("BC", "B + C together", "as tested", combo(dB, dC)), ("AB", "A + B together", "as tested", combo(dA, dB))]
+    lu = []
+    for k, lab, var, d in cases:
+        sc = zoo.lucid_score(d, DISC_END + pd.Timedelta(days=1))
+        lu.append({"key": f"{k}|{'fix' if var.startswith('+') else 'base'}", "strategy": lab, "version": var, "pass": sc["pass"], "fail": sc["fail"],
+                   "median_days_to_pass": sc["median_days_to_pass"], "avg_payout_if_pass": sc["avg_payout_if_pass"], "ev_per_eval": sc["ev_per_eval"]})
+    write("lucid_1mnq", lu, "1 MNQ per strategy. A Lucid 25K Flex evaluation started on every trading day of 2023 to 2026 (about 940 starts each), followed through the funded phase. "
+          "Value per eval = chance of passing x average payouts received - $53.20 fee. 'Day after a wild day' = yesterday's 9:30-16:00 range over 1.3x its 20-day average.")
+
     write("lucid_replay", rep, "1 MNQ per strategy. Back-to-back Lucid 25K Flex accounts: buy an evaluation ($53.20); if it fails, buy another the next day; if it passes, trade the funded account until it is blown, then start again. Paid out = payouts received after the 90% split. One path through history, so luck matters a lot.")
 
 
