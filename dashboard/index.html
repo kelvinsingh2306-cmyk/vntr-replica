@@ -1,0 +1,381 @@
+<meta name="dash-one-writer">
+<meta name="dash-form" content="dashboard">
+<style>
+  .nq { font-family: var(--font-anthropic-sans); color: var(--color-fg); }
+  .nq h1 { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0 0 var(--cds-gap-xs); }
+  .nq h2 { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: 0 0 var(--cds-gap-xs); }
+  .nq .sub { color: var(--color-fg-muted); font-size: var(--cds-font-size-body); margin: 0 0 var(--cds-gap-lg); max-width: 70ch; }
+  .nq .lead { font-size: var(--cds-font-size-body); margin: 0 0 var(--cds-gap-lg); max-width: 75ch; line-height: 1.5; }
+  .nq .card { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); min-width: 0; }
+  .nq .note { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); margin: var(--cds-gap-xs) 0 0; line-height: 1.45; }
+  .nq .grid { display: grid; gap: var(--cds-gap-md); grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); margin-bottom: var(--cds-gap-md); }
+  .nq .grid2 { display: grid; gap: var(--cds-gap-md); grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); margin-bottom: var(--cds-gap-md); }
+  .nq .full { margin-bottom: var(--cds-gap-md); }
+  .nq .kpi-label { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
+  .nq .kpi { font-family: var(--font-anthropic-serif); font-size: var(--cds-font-size-title); font-variant-numeric: tabular-nums; margin-top: var(--cds-gap-xs); }
+  .nq .chart { position: relative; min-height: 240px; }
+  .nq .chart.tall { min-height: 300px; }
+  .nq svg text { font-size: var(--cds-font-size-caption); fill: var(--cds-text-secondary); }
+  .nq .tip { position: absolute; pointer-events: none; background: var(--cds-surface-popover); border: 1px solid var(--cds-border); box-shadow: var(--cds-shadow-popover); border-radius: var(--cds-radius); padding: 6px 8px; font-size: var(--cds-font-size-caption); white-space: nowrap; z-index: 5; font-variant-numeric: tabular-nums; }
+  .nq .sig { display: grid; gap: var(--cds-gap-md); grid-template-columns: minmax(160px, 220px) 1fr; align-items: start; }
+  @media (max-width: 560px) { .nq .sig { grid-template-columns: 1fr; } }
+  .nq .badge { display: inline-block; font-family: var(--font-anthropic-serif); font-size: var(--cds-font-size-title); padding: 2px 14px; border-radius: var(--cds-radius); border: 2px solid currentColor; }
+  .nq .badge.take { color: var(--color-ok); } .nq .badge.skip { color: var(--color-bad); } .nq .badge.wait { color: var(--color-warn); }
+  .nq table { border-collapse: collapse; width: 100%; font-size: var(--cds-font-size-caption); font-variant-numeric: tabular-nums; }
+  .nq th, .nq td { text-align: right; padding: 5px 8px; border-bottom: 1px solid var(--color-border-line); }
+  .nq th:first-child, .nq td:first-child, .nq th:nth-child(2), .nq td:nth-child(2) { text-align: left; }
+  .nq th { color: var(--color-fg-muted); font-weight: var(--cds-font-weight-medium); }
+  .nq .scroll { overflow-x: auto; }
+  .nq .levels { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: var(--cds-gap-sm); margin-top: var(--cds-gap-sm); }
+  .nq .levels div { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+  .nq .levels b { color: var(--color-fg); font-variant-numeric: tabular-nums; font-weight: var(--cds-font-weight-medium); }
+  .nq .cal { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 3px; }
+  .nq .cal .cell { border-radius: 4px; padding: 4px; min-height: 38px; font-size: var(--cds-font-size-caption); font-variant-numeric: tabular-nums; border: 1px solid var(--color-border-line); }
+  .nq .cal .cell .dn { color: var(--color-fg-muted); }
+  .nq .cal .hd { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); text-align: center; }
+  .nq .month { margin: var(--cds-gap-sm) 0 var(--cds-gap-xs); font-weight: var(--cds-font-weight-medium); font-size: var(--cds-font-size-body); }
+  .nq .heat td { text-align: center; }
+  .nq details { margin-top: var(--cds-gap-lg); }
+  .nq summary { cursor: pointer; font-weight: var(--cds-font-weight-medium); }
+  .nq details li { margin: 4px 0; line-height: 1.45; font-size: var(--cds-font-size-body); }
+</style>
+
+<div class="nq" data-read lang="en">
+  <h1 id="title">NQ research bot</h1>
+  <p class="sub">Honest backtest of a Nasdaq futures opening range breakout on 2 MNQ, with Topstep 150K rules, costs and a $1,500 daily stop enforced during the day. Backtest only, not live, not financial advice.</p>
+
+  <p class="lead" id="takeaway">On the held-back period it never saw, the strategy made <b data-draw="oos-net" data-source="stats" data-field="net" data-where="key=NQ only|out_of_sample">—</b> over <b data-draw="oos-days" data-source="stats" data-field="days" data-where="key=NQ only|out_of_sample">—</b> sessions with a profit factor of <b data-draw="oos-pf" data-source="stats" data-field="profit_factor" data-where="key=NQ only|out_of_sample">—</b>. That is a real but modest edge, far below the TikTok post's numbers.</p>
+
+  <section class="card full" id="signal" data-embeddable>
+    <h2>Today's signal</h2>
+    <div class="sig">
+      <div>
+        <div class="kpi-label">Session <span data-draw="sig-date" data-source="signal" data-field="date" data-row="0">—</span></div>
+        <div style="margin-top:8px"><span data-draw="sig-status" class="badge" data-source="signal" data-field="status" data-row="0">—</span></div>
+      </div>
+      <div>
+        <p style="margin:0" data-draw="sig-reason" data-source="signal" data-field="reason" data-row="0">—</p>
+        <div class="levels">
+          <div>Range high <b data-draw="sig-rh" data-source="signal" data-field="range_high" data-row="0">—</b></div>
+          <div>Range low <b data-draw="sig-rl" data-source="signal" data-field="range_low" data-row="0">—</b></div>
+          <div>Range size (points) <b data-draw="sig-rng" data-source="signal" data-field="range_pts" data-row="0">—</b></div>
+          <div>Long stop / target <b data-draw="sig-ls" data-source="signal" data-field="long_stop" data-row="0">—</b> / <b data-draw="sig-lt" data-source="signal" data-field="long_target" data-row="0">—</b></div>
+          <div>Short stop / target <b data-draw="sig-ss" data-source="signal" data-field="short_stop" data-row="0">—</b> / <b data-draw="sig-st" data-source="signal" data-field="short_target" data-row="0">—</b></div>
+          <div>Risk per MNQ ($) <b data-draw="sig-risk" data-source="signal" data-field="risk_per_mnq" data-row="0">—</b></div>
+        </div>
+        <p class="note">Rule: <span data-draw="sig-rule" data-source="signal" data-field="rule" data-row="0">—</span>. Advice only: the bot never places orders.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="grid" id="kpis">
+    <div class="card" id="kpi-net" data-embeddable><div class="kpi-label">Net P&amp;L, all 2.4 years</div><div class="kpi" data-draw="k-net" data-source="stats" data-field="net" data-where="key=NQ only|no_stop">—</div></div>
+    <div class="card" id="kpi-oos" data-embeddable><div class="kpi-label">Net, held-back period</div><div class="kpi" data-draw="k-oos" data-source="stats" data-field="net" data-where="key=NQ only|out_of_sample">—</div></div>
+    <div class="card" id="kpi-sharpe" data-embeddable><div class="kpi-label">Sharpe, held-back</div><div class="kpi" data-draw="k-sharpe" data-source="stats" data-field="sharpe" data-where="key=NQ only|out_of_sample">—</div></div>
+    <div class="card" id="kpi-win" data-embeddable><div class="kpi-label">Winning days, held-back</div><div class="kpi" data-draw="k-win" data-source="stats" data-field="win_rate" data-where="key=NQ only|out_of_sample">—</div></div>
+    <div class="card" id="kpi-dd" data-embeddable><div class="kpi-label">Max drawdown, held-back</div><div class="kpi" data-draw="k-dd" data-source="stats" data-field="max_dd" data-where="key=NQ only|out_of_sample">—</div></div>
+    <div class="card" id="kpi-payout" data-embeddable><div class="kpi-label">Topstep accounts reaching payout</div><div class="kpi" data-draw="k-pay" data-source="payout_summary" data-field="eligible" data-row="0">—</div></div>
+  </div>
+
+  <section class="card full" id="equity-card" data-embeddable>
+    <h2>Equity curve, in-sample vs held-back</h2>
+    <div class="chart tall" data-draw="equity" data-source="equity"></div>
+    <p class="note">Cumulative P&amp;L in $ for 2 MNQ after commissions and slippage. Settings were picked using only the part left of the dashed line.</p>
+  </section>
+
+  <div class="grid2">
+    <section class="card" id="dist-card" data-embeddable>
+      <h2>Daily P&amp;L distribution</h2>
+      <div class="chart" data-draw="dist" data-source="pnl_bins"></div>
+      <p class="note">Number of trading days per $100 bucket. Days with no trade sit at $0.</p>
+    </section>
+    <section class="card" id="dd-card" data-embeddable>
+      <h2>Drawdown from peak</h2>
+      <div class="chart" data-draw="dd" data-source="equity"></div>
+      <p class="note">How far below its best level the account was, in $.</p>
+    </section>
+  </div>
+
+  <section class="card full" id="mc-card" data-embeddable>
+    <h2>Monte Carlo: one year of trading, 10,000 reshuffles</h2>
+    <div class="chart" data-draw="mc" data-source="mc mc_summary"></div>
+    <p class="note">Median year <b data-draw="mc-med" data-source="mc_summary" data-field="median_year" data-row="0">—</b>, losing years <b data-draw="mc-lose" data-source="mc_summary" data-field="losing_years" data-row="0">—</b>, 5th to 95th percentile <b data-draw="mc-p5" data-source="mc_summary" data-field="p5" data-row="0">—</b> to <b data-draw="mc-p95" data-source="mc_summary" data-field="p95" data-row="0">—</b>. Bands show the 5–95% and 25–75% ranges. This reuses the backtest's own days, so it adds no new evidence.</p>
+  </section>
+
+  <div class="grid2">
+    <section class="card" id="payout-card" data-embeddable>
+      <h2>Topstep 150K: days to payout eligibility</h2>
+      <div class="chart" data-draw="payout" data-source="payout"></div>
+      <p class="note">A fresh funded account started on each of <b data-draw="pay-starts" data-source="payout_summary" data-field="starts" data-row="0">—</b> days. Eligible <b data-draw="pay-elig" data-source="payout_summary" data-field="eligible" data-row="0">—</b>, blown first <b data-draw="pay-blown" data-source="payout_summary" data-field="blown" data-row="0">—</b>, median <b data-draw="pay-med" data-source="payout_summary" data-field="median_days" data-row="0">—</b> trading days. Rules: $4,500 trailing max loss, 5 winning days of $150 or more.</p>
+    </section>
+    <section class="card" id="cal-card" data-embeddable>
+      <h2>Last three months, day by day</h2>
+      <div data-draw="calendar" data-source="equity" style="min-height:200px"></div>
+    </section>
+  </div>
+
+  <section class="card full" id="surface-card" data-embeddable>
+    <h2>Size vs daily stop: share of Topstep accounts reaching payout</h2>
+    <div class="scroll" data-draw="surface" data-source="surface" style="min-height:200px"></div>
+    <p class="note">Rows are contracts (MNQ), columns are the daily stop. Bigger size earns more per day but blows more accounts. The daily stop is checked on each hourly bar's worst price, which is cautious.</p>
+  </section>
+
+  <section class="card full" id="stats-card" data-embeddable>
+    <h2>Honest numbers vs the TikTok method</h2>
+    <div class="scroll">
+      <table data-source="stats" data-row-key="key">
+        <thead><tr><th data-field="book">Book</th><th data-field="period">Test</th><th data-field="days">Days</th><th data-field="net">Net $</th><th data-field="sharpe">Sharpe</th><th data-field="win_rate">Win days</th><th data-field="profit_factor">Profit factor</th><th data-field="max_dd">Max DD $</th></tr></thead>
+        <tbody data-draw="stats-rows"></tbody>
+      </table>
+    </div>
+    <p class="note">The TikTok-style row floors each day's closing loss at -$1,500 after the fact, which ignores days that went past the stop and recovered. Adding gold looked fine that way and lost money once the stop was enforced during the day.</p>
+  </section>
+
+  <details id="notes">
+    <summary>How this was tested</summary>
+    <ul>
+      <li>Data: free Yahoo Finance NQ and gold futures hourly bars, July 2024 to December 2026. Hourly bars are coarse; 1-minute data would sharpen every number here.</li>
+      <li>Strategy: 2-hour opening range from 9:00 ET, enter on an hourly close outside it, stop half the range away, target 1x the risk, flat by 16:00 ET.</li>
+      <li>Costs: $1.50 per contract round trip plus 1 tick of slippage per side. If a stop and target fall in the same bar, the stop is assumed hit.</li>
+      <li>Settings were chosen on the first 45% of days only, preferring settings whose neighbours also worked, then scored once on the rest.</li>
+    </ul>
+  </details>
+</div>
+
+<script>
+  window.NQ = {
+    usd: (v) => (v < 0 ? '-' : '') + '$' + d3.format(',.0f')(Math.abs(v)),
+    usdK: (v) => (v < 0 ? '-' : '') + '$' + d3.format('.3~s')(Math.abs(v)).replace('k', 'k'),
+    pct: d3.format('.1%'),
+    parse: d3.utcParse('%Y-%m-%d'),
+    fmtDate: d3.utcFormat('%b %-d, %Y'),
+    row(id, key) { const s = dash.data(id); return s.status === 'ok' ? s.data.find((r) => r.key === key) : null; },
+    first(id) { const s = dash.data(id); return s.status === 'ok' && s.data.length ? s.data[0] : null; },
+    tip(el) { let t = el.querySelector(':scope > .tip'); if (!t) { t = document.createElement('div'); t.className = 'tip'; t.hidden = true; el.appendChild(t); } return t; },
+    place(el, t, x, y) { const w = el.clientWidth; t.hidden = false; const tw = t.offsetWidth; t.style.left = Math.max(0, Math.min(w - tw, x + 12)) + 'px'; t.style.top = Math.max(0, y - 30) + 'px'; },
+    svg(el, h) { const w = el.clientWidth || 600; return d3.select(el).append('svg').attr('width', w).attr('height', h).attr('role', 'img'); },
+    clear(el) { el.replaceChildren(); },
+  };
+  dash.calc('pnl_bins', {
+    title: 'Daily P&L buckets', description: 'Counts trading days in $100 buckets of daily P&L.',
+    inputs: ['equity'],
+    fn: (equity) => {
+      const m = new Map();
+      for (const r of equity) { const b = Math.floor(Number(r.pnl) / 100) * 100; m.set(b, (m.get(b) || 0) + 1); }
+      return [...m.entries()].sort((a, b) => a[0] - b[0]).map(([bucket, days]) => ({ bucket, days }));
+    },
+  });
+</script>
+
+<script>
+  // Text drawings
+  const txt = (name, fn) => dash.draw(name, (el) => { const v = fn(); el.textContent = v == null ? '—' : v; });
+  const S = (key, f) => () => { const r = NQ.row('stats', key); return r ? f(r) : null; };
+  txt('oos-net', S('NQ only|out_of_sample', (r) => NQ.usd(+r.net)));
+  txt('oos-days', S('NQ only|out_of_sample', (r) => r.days));
+  txt('oos-pf', S('NQ only|out_of_sample', (r) => (+r.profit_factor).toFixed(2)));
+  txt('k-net', S('NQ only|no_stop', (r) => NQ.usd(+r.net)));
+  txt('k-oos', S('NQ only|out_of_sample', (r) => NQ.usd(+r.net)));
+  txt('k-sharpe', S('NQ only|out_of_sample', (r) => (+r.sharpe).toFixed(2)));
+  txt('k-win', S('NQ only|out_of_sample', (r) => NQ.pct(+r.win_rate)));
+  txt('k-dd', S('NQ only|out_of_sample', (r) => NQ.usd(+r.max_dd)));
+  const P = (f) => () => { const r = NQ.first('payout_summary'); return r ? f(r) : null; };
+  txt('k-pay', P((r) => NQ.pct(+r.eligible)));
+  txt('pay-starts', P((r) => r.starts));
+  txt('pay-elig', P((r) => NQ.pct(+r.eligible)));
+  txt('pay-blown', P((r) => NQ.pct(+r.blown)));
+  txt('pay-med', P((r) => r.median_days));
+  const M = (f) => () => { const r = NQ.first('mc_summary'); return r ? f(r) : null; };
+  txt('mc-med', M((r) => NQ.usd(+r.median_year)));
+  txt('mc-lose', M((r) => NQ.pct(+r.losing_years)));
+  txt('mc-p5', M((r) => NQ.usd(+r.p5)));
+  txt('mc-p95', M((r) => NQ.usd(+r.p95)));
+  const G = (f) => () => { const r = NQ.first('signal'); return r && r[f] != null ? String(r[f]) : null; };
+  for (const [n, f] of [['sig-date', 'date'], ['sig-reason', 'reason'], ['sig-rh', 'range_high'], ['sig-rl', 'range_low'], ['sig-rng', 'range_pts'],
+    ['sig-ls', 'long_stop'], ['sig-lt', 'long_target'], ['sig-ss', 'short_stop'], ['sig-st', 'short_target'], ['sig-risk', 'risk_per_mnq'], ['sig-rule', 'rule']]) txt(n, G(f));
+  dash.draw('sig-status', (el) => {
+    const r = NQ.first('signal');
+    el.textContent = r ? r.status : '—';
+    el.classList.toggle('take', !!r && r.status === 'TAKE');
+    el.classList.toggle('skip', !!r && r.status === 'SKIP');
+    el.classList.toggle('wait', !!r && r.status === 'WAIT');
+  });
+  dash.draw('stats-rows', (tb) => {
+    const s = dash.data('stats');
+    tb.replaceChildren();
+    if (s.status !== 'ok') return;
+    for (const r of s.data) {
+      const tr = document.createElement('tr');
+      for (const v of [r.book, r.period, r.days, NQ.usd(+r.net), (+r.sharpe).toFixed(2), NQ.pct(+r.win_rate), (+r.profit_factor).toFixed(2), NQ.usd(+r.max_dd)]) {
+        const td = document.createElement('td'); td.textContent = v; tr.appendChild(td);
+      }
+      tb.appendChild(tr);
+    }
+  });
+</script>
+
+<script>
+  // Line charts: equity and drawdown
+  function lineChart(el, field, opts) {
+    NQ.clear(el);
+    const s = dash.data('equity');
+    if (s.status === 'error') { el.textContent = 'Could not load the equity data.'; return; }
+    if (s.status !== 'ok' || !s.data.length) { el.textContent = '—'; return; }
+    const rows = s.data.map((r) => ({ d: NQ.parse(r.date), v: +r[field], r }));
+    const h = opts.h, m = { t: 10, r: 12, b: 26, l: 62 };
+    const svg = NQ.svg(el, h).attr('aria-label', opts.label);
+    const w = +svg.attr('width');
+    const x = d3.scaleUtc().domain(d3.extent(rows, (d) => d.d)).range([m.l, w - m.r]);
+    const y = d3.scaleLinear().domain(d3.extent([0, ...rows.map((d) => d.v)])).nice().range([h - m.b, m.t]);
+    svg.append('g').attr('transform', `translate(0,${h - m.b})`).call(d3.axisBottom(x).ticks(Math.max(2, Math.floor(w / 110))).tickSizeOuter(0)).call((g) => g.select('.domain').style('stroke', 'var(--cds-chart-axis)')).call((g) => g.selectAll('line').style('stroke', 'var(--cds-chart-axis)'));
+    svg.append('g').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickFormat(NQ.usdK).tickSize(-(w - m.l - m.r))).call((g) => g.select('.domain').remove()).call((g) => g.selectAll('line').style('stroke', 'var(--cds-chart-grid)'));
+    svg.append('line').attr('x1', m.l).attr('x2', w - m.r).attr('y1', y(0)).attr('y2', y(0)).style('stroke', 'var(--cds-chart-reference)');
+    if (opts.split) {
+      const eq = s.data.find((r) => r.period === 'Out-of-sample');
+      if (eq) {
+        const sx = x(NQ.parse(eq.date));
+        svg.append('line').attr('x1', sx).attr('x2', sx).attr('y1', m.t).attr('y2', h - m.b).style('stroke', 'var(--cds-chart-reference)').attr('stroke-dasharray', '4 4');
+        svg.append('text').attr('x', sx - 6).attr('y', m.t + 10).attr('text-anchor', 'end').text('In-sample');
+        svg.append('text').attr('x', sx + 6).attr('y', m.t + 10).text('Held-back');
+      }
+    }
+    if (opts.area) svg.append('path').datum(rows).attr('d', d3.area().x((d) => x(d.d)).y0(y(0)).y1((d) => y(d.v))).style('fill', opts.color).style('opacity', 0.25);
+    svg.append('path').datum(rows).attr('d', d3.line().x((d) => x(d.d)).y((d) => y(d.v))).style('fill', 'none').style('stroke', opts.color).style('stroke-width', 2);
+    const tip = NQ.tip(el);
+    const dot = svg.append('circle').attr('r', 4).style('fill', opts.color).style('stroke', 'var(--color-panel)').style('stroke-width', 2).attr('opacity', 0);
+    const bis = d3.bisector((d) => d.d).center;
+    svg.append('rect').attr('x', m.l).attr('y', m.t).attr('width', w - m.l - m.r).attr('height', h - m.t - m.b).style('fill', 'transparent')
+      .on('pointermove', (e) => {
+        const [px, py] = d3.pointer(e); const d = rows[bis(rows, x.invert(px))];
+        dot.attr('cx', x(d.d)).attr('cy', y(d.v)).attr('opacity', 1);
+        tip.textContent = `${NQ.fmtDate(d.d)}: ${opts.name} ${NQ.usd(d.v)} (day ${NQ.usd(+d.r.pnl)})`;
+        NQ.place(el, tip, x(d.d), py);
+      })
+      .on('pointerleave', () => { tip.hidden = true; dot.attr('opacity', 0); });
+  }
+  dash.draw('equity', (el) => lineChart(el, 'eq', { h: 300, split: true, area: false, color: dash.colors[0], name: 'equity', label: 'Cumulative P&L of the NQ strategy over time, split into in-sample and held-back periods' }));
+  dash.draw('dd', (el) => lineChart(el, 'dd', { h: 240, area: true, color: 'var(--color-bad)', name: 'drawdown', label: 'Drawdown from the equity peak over time' }));
+</script>
+
+<script>
+  // Bar charts: P&L distribution and payout days
+  function bars(el, id, xf, yf, opts) {
+    NQ.clear(el);
+    const s = dash.data(id);
+    if (s.status === 'error') { el.textContent = 'Could not load this data.'; return; }
+    if (s.status !== 'ok' || !s.data.length) { el.textContent = '—'; return; }
+    const rows = s.data.map((r) => ({ x: +r[xf], y: +r[yf] }));
+    const h = 240, m = { t: 10, r: 10, b: 28, l: 40 };
+    const svg = NQ.svg(el, h).attr('aria-label', opts.label);
+    const w = +svg.attr('width');
+    const x = d3.scaleBand().domain(rows.map((d) => d.x)).range([m.l, w - m.r]).paddingInner(0.12);
+    const y = d3.scaleLinear().domain([0, d3.max(rows, (d) => d.y)]).nice().range([h - m.b, m.t]);
+    const every = Math.ceil(rows.length / Math.max(2, Math.floor((w - m.l) / 55)));
+    svg.append('g').attr('transform', `translate(0,${h - m.b})`).call(d3.axisBottom(x).tickValues(rows.map((d) => d.x).filter((v, i) => i % every === 0)).tickFormat(opts.xfmt).tickSizeOuter(0)).call((g) => g.selectAll('line,.domain').style('stroke', 'var(--cds-chart-axis)'));
+    svg.append('g').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(4).tickSize(-(w - m.l - m.r))).call((g) => g.select('.domain').remove()).call((g) => g.selectAll('line').style('stroke', 'var(--cds-chart-grid)'));
+    const tip = NQ.tip(el);
+    svg.append('g').selectAll('rect').data(rows).join('rect')
+      .attr('x', (d) => x(d.x)).attr('width', x.bandwidth()).attr('y', (d) => y(d.y)).attr('height', (d) => y(0) - y(d.y)).attr('rx', Math.min(2, x.bandwidth() / 2))
+      .style('fill', (d) => opts.color(d))
+      .on('pointermove', (e, d) => { const [px, py] = d3.pointer(e, el); tip.textContent = opts.tip(d); NQ.place(el, tip, px, py); })
+      .on('pointerleave', () => { tip.hidden = true; });
+  }
+  dash.draw('dist', (el) => bars(el, 'pnl_bins', 'bucket', 'days', {
+    label: 'Histogram of daily profit and loss', xfmt: (v) => NQ.usdK(v),
+    color: (d) => (d.x < 0 ? 'var(--color-bad)' : dash.colors[0]),
+    tip: (d) => `${NQ.usd(d.x)} to ${NQ.usd(d.x + 100)}: ${d.y} days`,
+  }));
+  dash.draw('payout', (el) => bars(el, 'payout', 'day', 'accounts', {
+    label: 'Number of funded accounts that became payout eligible on each trading day', xfmt: (v) => 'Day ' + v,
+    color: () => dash.colors[0], tip: (d) => `Day ${d.x}: ${d.y} accounts became eligible`,
+  }));
+</script>
+
+<script>
+  // Monte Carlo fan
+  dash.draw('mc', (el) => {
+    NQ.clear(el);
+    const s = dash.data('mc');
+    if (s.status === 'error') { el.textContent = 'Could not load the simulation.'; return; }
+    if (s.status !== 'ok' || !s.data.length) { el.textContent = '—'; return; }
+    const rows = s.data.map((r) => ({ d: +r.day, p5: +r.p5, p25: +r.p25, p50: +r.p50, p75: +r.p75, p95: +r.p95 }));
+    const h = 260, m = { t: 10, r: 12, b: 28, l: 62 };
+    const svg = NQ.svg(el, h).attr('aria-label', 'Monte Carlo percentile bands of one year of cumulative P&L');
+    const w = +svg.attr('width');
+    const x = d3.scaleLinear().domain([1, rows.length]).range([m.l, w - m.r]);
+    const y = d3.scaleLinear().domain([Math.min(0, d3.min(rows, (d) => d.p5)), d3.max(rows, (d) => d.p95)]).nice().range([h - m.b, m.t]);
+    svg.append('g').attr('transform', `translate(0,${h - m.b})`).call(d3.axisBottom(x).ticks(5).tickFormat((v) => 'Day ' + v).tickSizeOuter(0)).call((g) => g.selectAll('line,.domain').style('stroke', 'var(--cds-chart-axis)'));
+    svg.append('g').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickFormat(NQ.usdK).tickSize(-(w - m.l - m.r))).call((g) => g.select('.domain').remove()).call((g) => g.selectAll('line').style('stroke', 'var(--cds-chart-grid)'));
+    svg.append('line').attr('x1', m.l).attr('x2', w - m.r).attr('y1', y(0)).attr('y2', y(0)).style('stroke', 'var(--cds-chart-reference)');
+    const band = (lo, hi, op) => svg.append('path').datum(rows).attr('d', d3.area().x((d) => x(d.d)).y0((d) => y(d[lo])).y1((d) => y(d[hi]))).style('fill', dash.colors[0]).style('opacity', op);
+    band('p5', 'p95', 0.15); band('p25', 'p75', 0.3);
+    svg.append('path').datum(rows).attr('d', d3.line().x((d) => x(d.d)).y((d) => y(d.p50))).style('fill', 'none').style('stroke', dash.colors[0]).style('stroke-width', 2);
+    const tip = NQ.tip(el);
+    svg.append('rect').attr('x', m.l).attr('y', m.t).attr('width', w - m.l - m.r).attr('height', h - m.t - m.b).style('fill', 'transparent')
+      .on('pointermove', (e) => { const [px, py] = d3.pointer(e); const d = rows[Math.max(0, Math.min(rows.length - 1, Math.round(x.invert(px)) - 1))];
+        tip.textContent = `Day ${d.d}: median ${NQ.usd(d.p50)}, 5–95% ${NQ.usd(d.p5)} to ${NQ.usd(d.p95)}`; NQ.place(el, tip, px, py); })
+      .on('pointerleave', () => { tip.hidden = true; });
+  });
+</script>
+
+<script>
+  // Calendar of the last three months and the size x stop table
+  dash.draw('calendar', (el) => {
+    NQ.clear(el);
+    const s = dash.data('equity');
+    if (s.status === 'error') { el.textContent = 'Could not load the daily results.'; return; }
+    if (s.status !== 'ok' || !s.data.length) { el.textContent = '—'; return; }
+    const last = NQ.parse(s.data[s.data.length - 1].date);
+    const start = d3.utcMonth.offset(d3.utcMonth.floor(last), -2);
+    const rows = s.data.map((r) => ({ d: NQ.parse(r.date), pnl: +r.pnl, date: r.date })).filter((r) => r.d >= start);
+    const maxAbs = d3.max(rows, (r) => Math.abs(r.pnl)) || 1;
+    const fmtM = d3.utcFormat('%B %Y');
+    for (const [mk, list] of d3.groups(rows, (r) => fmtM(r.d))) {
+      const head = document.createElement('div'); head.className = 'month';
+      const tot = d3.sum(list, (r) => r.pnl);
+      head.textContent = `${mk}: ${NQ.usd(tot)}`; el.appendChild(head);
+      const g = document.createElement('div'); g.className = 'cal';
+      for (const dn of ['Mon', 'Tue', 'Wed', 'Thu', 'Fri']) { const c = document.createElement('div'); c.className = 'hd'; c.textContent = dn; g.appendChild(c); }
+      const firstDow = (list[0].d.getUTCDay() + 6) % 7;
+      for (let i = 0; i < Math.min(firstDow, 4); i++) g.appendChild(document.createElement('div'));
+      for (const r of list) {
+        const c = document.createElement('div'); c.className = 'cell';
+        c.dataset.source = 'equity'; c.dataset.field = 'pnl'; c.dataset.where = 'date=' + r.date;
+        const a = Math.min(0.85, 0.12 + 0.7 * Math.abs(r.pnl) / maxAbs);
+        if (r.pnl !== 0) c.style.background = `color-mix(in srgb, ${r.pnl > 0 ? dash.colors[0] : 'var(--color-bad)'} ${Math.round(a * 100)}%, transparent)`;
+        const dnum = document.createElement('div'); dnum.className = 'dn'; dnum.textContent = r.d.getUTCDate();
+        const v = document.createElement('div'); v.textContent = r.pnl === 0 ? 'no trade' : NQ.usd(r.pnl);
+        c.append(dnum, v); g.appendChild(c);
+      }
+      el.appendChild(g);
+    }
+  });
+  dash.draw('surface', (el) => {
+    NQ.clear(el);
+    const s = dash.data('surface');
+    if (s.status === 'error') { el.textContent = 'Could not load the size and stop results.'; return; }
+    if (s.status !== 'ok' || !s.data.length) { el.textContent = '—'; return; }
+    const stops = [...new Set(s.data.map((r) => String(r.stop)))];
+    const qtys = [...new Set(s.data.map((r) => +r.qty))].sort((a, b) => a - b);
+    const t = document.createElement('table'); t.className = 'heat';
+    const hr = document.createElement('tr'); const th0 = document.createElement('th'); th0.textContent = 'MNQ'; hr.appendChild(th0);
+    for (const st of stops) { const th = document.createElement('th'); th.textContent = st === 'none' ? 'No stop' : NQ.usd(+st); hr.appendChild(th); }
+    t.appendChild(hr);
+    for (const q of qtys) {
+      const tr = document.createElement('tr'); const td0 = document.createElement('td'); td0.textContent = q; tr.appendChild(td0);
+      for (const st of stops) {
+        const r = s.data.find((x) => +x.qty === q && String(x.stop) === st);
+        const td = document.createElement('td');
+        if (r) {
+          td.dataset.source = 'surface'; td.dataset.field = 'eligible'; td.dataset.where = 'key=' + encodeURIComponent(r.key);
+          td.textContent = NQ.pct(+r.eligible);
+          td.title = `Net ${NQ.usd(+r.net)}, max DD ${NQ.usd(+r.max_dd)}, blown ${NQ.pct(+r.blown)}`;
+          td.style.background = `color-mix(in srgb, ${dash.colors[0]} ${Math.round(+r.eligible * 70)}%, transparent)`;
+        }
+        tr.appendChild(td);
+      }
+      t.appendChild(tr);
+    }
+    el.appendChild(t);
+  });
+</script>

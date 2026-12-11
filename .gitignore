@@ -1,0 +1,5 @@
+data/
+__pycache__/
+results/daily_*.csv
+results/dashboard/
+results/dashboard_data.json
