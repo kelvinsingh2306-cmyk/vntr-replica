@@ -1,0 +1,1433 @@
+{
+ "window": [
+  "2025-12-10",
+  "2026-12-09"
+ ],
+ "A: ORB 9:30 (15-min range)": {
+  "diagnosis": [
+   {
+    "factor": "weekday",
+    "bucket": "Fri",
+    "disc_trades": 92,
+    "disc_avg_R": 0.351,
+    "test_trades": 88,
+    "test_avg_R": 0.191
+   },
+   {
+    "factor": "weekday",
+    "bucket": "Mon",
+    "disc_trades": 89,
+    "disc_avg_R": 0.276,
+    "test_trades": 81,
+    "test_avg_R": 0.115
+   },
+   {
+    "factor": "weekday",
+    "bucket": "Thu",
+    "disc_trades": 92,
+    "disc_avg_R": 0.008,
+    "test_trades": 92,
+    "test_avg_R": 0.26
+   },
+   {
+    "factor": "weekday",
+    "bucket": "Tue",
+    "disc_trades": 103,
+    "disc_avg_R": 0.087,
+    "test_trades": 94,
+    "test_avg_R": 0.198
+   },
+   {
+    "factor": "weekday",
+    "bucket": "Wed",
+    "disc_trades": 100,
+    "disc_avg_R": 0.132,
+    "test_trades": 89,
+    "test_avg_R": 0.105
+   },
+   {
+    "factor": "news_830",
+    "bucket": "8:30 news day",
+    "disc_trades": 66,
+    "disc_avg_R": 0.137,
+    "test_trades": 72,
+    "test_avg_R": 0.253
+   },
+   {
+    "factor": "news_830",
+    "bucket": "normal day",
+    "disc_trades": 410,
+    "disc_avg_R": 0.173,
+    "test_trades": 372,
+    "test_avg_R": 0.161
+   },
+   {
+    "factor": "fed_day",
+    "bucket": "Fed day",
+    "disc_trades": 19,
+    "disc_avg_R": 0.043,
+    "test_trades": 15,
+    "test_avg_R": -0.038
+   },
+   {
+    "factor": "fed_day",
+    "bucket": "normal day",
+    "disc_trades": 457,
+    "disc_avg_R": 0.173,
+    "test_trades": 429,
+    "test_avg_R": 0.183
+   },
+   {
+    "factor": "vix",
+    "bucket": "<15",
+    "disc_trades": 70,
+    "disc_avg_R": 0.123,
+    "test_trades": 114,
+    "test_avg_R": 0.15
+   },
+   {
+    "factor": "vix",
+    "bucket": "15-20",
+    "disc_trades": 136,
+    "disc_avg_R": 0.303,
+    "test_trades": 258,
+    "test_avg_R": 0.136
+   },
+   {
+    "factor": "vix",
+    "bucket": "20-25",
+    "disc_trades": 119,
+    "disc_avg_R": 0.043,
+    "test_trades": 54,
+    "test_avg_R": 0.242
+   },
+   {
+    "factor": "vix",
+    "bucket": "25+",
+    "disc_trades": 151,
+    "disc_avg_R": 0.165,
+    "test_trades": 18,
+    "test_avg_R": 0.708
+   },
+   {
+    "factor": "range_atr",
+    "bucket": "tiny",
+    "disc_trades": 5,
+    "disc_avg_R": -0.4,
+    "test_trades": 13,
+    "test_avg_R": 0.28
+   },
+   {
+    "factor": "range_atr",
+    "bucket": "small",
+    "disc_trades": 102,
+    "disc_avg_R": 0.286,
+    "test_trades": 114,
+    "test_avg_R": 0.146
+   },
+   {
+    "factor": "range_atr",
+    "bucket": "medium",
+    "disc_trades": 228,
+    "disc_avg_R": 0.11,
+    "test_trades": 209,
+    "test_avg_R": 0.208
+   },
+   {
+    "factor": "range_atr",
+    "bucket": "large",
+    "disc_trades": 109,
+    "disc_avg_R": 0.248,
+    "test_trades": 93,
+    "test_avg_R": 0.082
+   },
+   {
+    "factor": "range_atr",
+    "bucket": "huge",
+    "disc_trades": 32,
+    "disc_avg_R": 0.013,
+    "test_trades": 15,
+    "test_avg_R": 0.442
+   },
+   {
+    "factor": "prev_range_atr",
+    "bucket": "quiet day before",
+    "disc_trades": 116,
+    "disc_avg_R": 0.271,
+    "test_trades": 104,
+    "test_avg_R": 0.13
+   },
+   {
+    "factor": "prev_range_atr",
+    "bucket": "normal",
+    "disc_trades": 157,
+    "disc_avg_R": 0.185,
+    "test_trades": 145,
+    "test_avg_R": 0.106
+   },
+   {
+    "factor": "prev_range_atr",
+    "bucket": "busy",
+    "disc_trades": 105,
+    "disc_avg_R": 0.181,
+    "test_trades": 114,
+    "test_avg_R": 0.44
+   },
+   {
+    "factor": "prev_range_atr",
+    "bucket": "wild day before",
+    "disc_trades": 98,
+    "disc_avg_R": 0.003,
+    "test_trades": 81,
+    "test_avg_R": -0.013
+   },
+   {
+    "factor": "trend_strength",
+    "bucket": "weak trend",
+    "disc_trades": 50,
+    "disc_avg_R": 0.655,
+    "test_trades": 78,
+    "test_avg_R": 0.11
+   },
+   {
+    "factor": "trend_strength",
+    "bucket": "moderate",
+    "disc_trades": 80,
+    "disc_avg_R": 0.197,
+    "test_trades": 77,
+    "test_avg_R": -0.077
+   },
+   {
+    "factor": "trend_strength",
+    "bucket": "strong",
+    "disc_trades": 142,
+    "disc_avg_R": 0.24,
+    "test_trades": 133,
+    "test_avg_R": 0.245
+   },
+   {
+    "factor": "trend_strength",
+    "bucket": "very strong",
+    "disc_trades": 204,
+    "disc_avg_R": -0.013,
+    "test_trades": 156,
+    "test_avg_R": 0.274
+   },
+   {
+    "factor": "gap_atr",
+    "bucket": "gapped against trade",
+    "disc_trades": 116,
+    "disc_avg_R": 0.081,
+    "test_trades": 115,
+    "test_avg_R": 0.045
+   },
+   {
+    "factor": "gap_atr",
+    "bucket": "small gap",
+    "disc_trades": 222,
+    "disc_avg_R": 0.148,
+    "test_trades": 216,
+    "test_avg_R": 0.187
+   },
+   {
+    "factor": "gap_atr",
+    "bucket": "gapped with trade",
+    "disc_trades": 138,
+    "disc_avg_R": 0.272,
+    "test_trades": 113,
+    "test_avg_R": 0.286
+   },
+   {
+    "factor": "entry_time",
+    "bucket": "10:00",
+    "disc_trades": 42,
+    "disc_avg_R": 0.196,
+    "test_trades": 54,
+    "test_avg_R": 0.341
+   },
+   {
+    "factor": "entry_time",
+    "bucket": "10:05",
+    "disc_trades": 53,
+    "disc_avg_R": -0.089,
+    "test_trades": 43,
+    "test_avg_R": 0.104
+   },
+   {
+    "factor": "entry_time",
+    "bucket": "10:10",
+    "disc_trades": 25,
+    "disc_avg_R": -0.269,
+    "test_trades": 32,
+    "test_avg_R": 0.275
+   },
+   {
+    "factor": "entry_time",
+    "bucket": "10:15",
+    "disc_trades": 20,
+    "disc_avg_R": 0.047,
+    "test_trades": 22,
+    "test_avg_R": 0.581
+   },
+   {
+    "factor": "entry_time",
+    "bucket": "10:20",
+    "disc_trades": 16,
+    "disc_avg_R": 0.241,
+    "test_trades": 14,
+    "test_avg_R": -0.297
+   },
+   {
+    "factor": "entry_time",
+    "bucket": "10:25",
+    "disc_trades": 15,
+    "disc_avg_R": 0.489,
+    "test_trades": 13,
+    "test_avg_R": 0.016
+   },
+   {
+    "factor": "entry_time",
+    "bucket": "10:30",
+    "disc_trades": 15,
+    "disc_avg_R": 0.171,
+    "test_trades": 8,
+    "test_avg_R": -0.151
+   },
+   {
+    "factor": "entry_time",
+    "bucket": "10:35",
+    "disc_trades": 6,
+    "disc_avg_R": -0.329,
+    "test_trades": 5,
+    "test_avg_R": 0.721
+   },
+   {
+    "factor": "entry_time",
+    "bucket": "10:40",
+    "disc_trades": 4,
+    "disc_avg_R": 0.562,
+    "test_trades": 7,
+    "test_avg_R": 0.2
+   },
+   {
+    "factor": "entry_time",
+    "bucket": "10:45",
+    "disc_trades": 5,
+    "disc_avg_R": 0.335,
+    "test_trades": 5,
+    "test_avg_R": -0.079
+   },
+   {
+    "factor": "entry_time",
+    "bucket": "10:50",
+    "disc_trades": 11,
+    "disc_avg_R": -0.345,
+    "test_trades": 2,
+    "test_avg_R": -0.142
+   },
+   {
+    "factor": "entry_time",
+    "bucket": "10:55",
+    "disc_trades": 6,
+    "disc_avg_R": 0.497,
+    "test_trades": 1,
+    "test_avg_R": -1.0
+   },
+   {
+    "factor": "entry_time",
+    "bucket": "11:00",
+    "disc_trades": 3,
+    "disc_avg_R": 0.476,
+    "test_trades": 1,
+    "test_avg_R": 0.339
+   },
+   {
+    "factor": "entry_time",
+    "bucket": "9:50",
+    "disc_trades": 156,
+    "disc_avg_R": 0.383,
+    "test_trades": 150,
+    "test_avg_R": 0.065
+   },
+   {
+    "factor": "entry_time",
+    "bucket": "9:55",
+    "disc_trades": 99,
+    "disc_avg_R": 0.061,
+    "test_trades": 87,
+    "test_avg_R": 0.291
+   },
+   {
+    "factor": "reason",
+    "bucket": "stop",
+    "disc_trades": 220,
+    "disc_avg_R": -1.0,
+    "test_trades": 208,
+    "test_avg_R": -1.0
+   },
+   {
+    "factor": "reason",
+    "bucket": "target",
+    "disc_trades": 100,
+    "disc_avg_R": 2.0,
+    "test_trades": 99,
+    "test_avg_R": 2.0
+   },
+   {
+    "factor": "reason",
+    "bucket": "time",
+    "disc_trades": 156,
+    "disc_avg_R": 0.64,
+    "test_trades": 137,
+    "test_avg_R": 0.642
+   }
+  ],
+  "stopped_after_1R": 0.126,
+  "stopped_after_half_R": 0.369,
+  "lucid_log": [
+   {
+    "phase": "evaluation",
+    "start": "2025-12-10",
+    "end": "2026-03-11",
+    "result": "fail",
+    "days": 61,
+    "pnl": -1000,
+    "paid_out": 0
+   },
+   {
+    "phase": "evaluation",
+    "start": "2026-03-12",
+    "end": "2026-04-15",
+    "result": "pass",
+    "days": 24,
+    "pnl": 1534,
+    "paid_out": 0
+   },
+   {
+    "phase": "funded",
+    "start": "2026-04-16",
+    "end": "2026-09-02",
+    "result": "blown",
+    "days": 97,
+    "pnl": -388,
+    "paid_out": 0,
+    "payouts": 0
+   },
+   {
+    "phase": "evaluation",
+    "start": "2026-09-03",
+    "end": "2026-12-09",
+    "result": "open",
+    "days": 67,
+    "pnl": 16,
+    "paid_out": 0
+   }
+  ]
+ },
+ "B: ORB 9:00-11:00": {
+  "diagnosis": [
+   {
+    "factor": "weekday",
+    "bucket": "Fri",
+    "disc_trades": 69,
+    "disc_avg_R": 0.235,
+    "test_trades": 62,
+    "test_avg_R": 0.082
+   },
+   {
+    "factor": "weekday",
+    "bucket": "Mon",
+    "disc_trades": 73,
+    "disc_avg_R": 0.279,
+    "test_trades": 66,
+    "test_avg_R": 0.044
+   },
+   {
+    "factor": "weekday",
+    "bucket": "Thu",
+    "disc_trades": 64,
+    "disc_avg_R": 0.253,
+    "test_trades": 74,
+    "test_avg_R": 0.021
+   },
+   {
+    "factor": "weekday",
+    "bucket": "Tue",
+    "disc_trades": 72,
+    "disc_avg_R": -0.008,
+    "test_trades": 69,
+    "test_avg_R": 0.023
+   },
+   {
+    "factor": "weekday",
+    "bucket": "Wed",
+    "disc_trades": 79,
+    "disc_avg_R": -0.048,
+    "test_trades": 70,
+    "test_avg_R": 0.128
+   },
+   {
+    "factor": "news_830",
+    "bucket": "8:30 news day",
+    "disc_trades": 50,
+    "disc_avg_R": 0.183,
+    "test_trades": 56,
+    "test_avg_R": -0.017
+   },
+   {
+    "factor": "news_830",
+    "bucket": "normal day",
+    "disc_trades": 307,
+    "disc_avg_R": 0.128,
+    "test_trades": 285,
+    "test_avg_R": 0.074
+   },
+   {
+    "factor": "fed_day",
+    "bucket": "Fed day",
+    "disc_trades": 13,
+    "disc_avg_R": -0.144,
+    "test_trades": 9,
+    "test_avg_R": -0.117
+   },
+   {
+    "factor": "fed_day",
+    "bucket": "normal day",
+    "disc_trades": 344,
+    "disc_avg_R": 0.146,
+    "test_trades": 332,
+    "test_avg_R": 0.064
+   },
+   {
+    "factor": "vix",
+    "bucket": "<15",
+    "disc_trades": 61,
+    "disc_avg_R": -0.051,
+    "test_trades": 100,
+    "test_avg_R": -0.034
+   },
+   {
+    "factor": "vix",
+    "bucket": "15-20",
+    "disc_trades": 93,
+    "disc_avg_R": 0.176,
+    "test_trades": 185,
+    "test_avg_R": 0.112
+   },
+   {
+    "factor": "vix",
+    "bucket": "20-25",
+    "disc_trades": 83,
+    "disc_avg_R": 0.222,
+    "test_trades": 37,
+    "test_avg_R": -0.087
+   },
+   {
+    "factor": "vix",
+    "bucket": "25+",
+    "disc_trades": 120,
+    "disc_avg_R": 0.139,
+    "test_trades": 19,
+    "test_avg_R": 0.321
+   },
+   {
+    "factor": "range_atr",
+    "bucket": "small",
+    "disc_trades": 1,
+    "disc_avg_R": 1.0,
+    "test_trades": 3,
+    "test_avg_R": -0.716
+   },
+   {
+    "factor": "range_atr",
+    "bucket": "medium",
+    "disc_trades": 41,
+    "disc_avg_R": 0.125,
+    "test_trades": 50,
+    "test_avg_R": 0.086
+   },
+   {
+    "factor": "range_atr",
+    "bucket": "large",
+    "disc_trades": 135,
+    "disc_avg_R": 0.067,
+    "test_trades": 117,
+    "test_avg_R": 0.022
+   },
+   {
+    "factor": "range_atr",
+    "bucket": "huge",
+    "disc_trades": 180,
+    "disc_avg_R": 0.185,
+    "test_trades": 171,
+    "test_avg_R": 0.09
+   },
+   {
+    "factor": "prev_range_atr",
+    "bucket": "quiet day before",
+    "disc_trades": 80,
+    "disc_avg_R": 0.158,
+    "test_trades": 84,
+    "test_avg_R": 0.059
+   },
+   {
+    "factor": "prev_range_atr",
+    "bucket": "normal",
+    "disc_trades": 116,
+    "disc_avg_R": 0.126,
+    "test_trades": 113,
+    "test_avg_R": 0.082
+   },
+   {
+    "factor": "prev_range_atr",
+    "bucket": "busy",
+    "disc_trades": 93,
+    "disc_avg_R": 0.192,
+    "test_trades": 85,
+    "test_avg_R": 0.108
+   },
+   {
+    "factor": "prev_range_atr",
+    "bucket": "wild day before",
+    "disc_trades": 68,
+    "disc_avg_R": 0.049,
+    "test_trades": 59,
+    "test_avg_R": -0.057
+   },
+   {
+    "factor": "trend_strength",
+    "bucket": "weak trend",
+    "disc_trades": 47,
+    "disc_avg_R": 0.257,
+    "test_trades": 55,
+    "test_avg_R": -0.085
+   },
+   {
+    "factor": "trend_strength",
+    "bucket": "moderate",
+    "disc_trades": 47,
+    "disc_avg_R": 0.215,
+    "test_trades": 49,
+    "test_avg_R": 0.118
+   },
+   {
+    "factor": "trend_strength",
+    "bucket": "strong",
+    "disc_trades": 112,
+    "disc_avg_R": 0.074,
+    "test_trades": 109,
+    "test_avg_R": -0.0
+   },
+   {
+    "factor": "trend_strength",
+    "bucket": "very strong",
+    "disc_trades": 151,
+    "disc_avg_R": 0.119,
+    "test_trades": 128,
+    "test_avg_R": 0.148
+   },
+   {
+    "factor": "gap_atr",
+    "bucket": "gapped against trade",
+    "disc_trades": 83,
+    "disc_avg_R": 0.183,
+    "test_trades": 79,
+    "test_avg_R": -0.03
+   },
+   {
+    "factor": "gap_atr",
+    "bucket": "small gap",
+    "disc_trades": 171,
+    "disc_avg_R": 0.143,
+    "test_trades": 175,
+    "test_avg_R": 0.019
+   },
+   {
+    "factor": "gap_atr",
+    "bucket": "gapped with trade",
+    "disc_trades": 103,
+    "disc_avg_R": 0.085,
+    "test_trades": 87,
+    "test_avg_R": 0.219
+   },
+   {
+    "factor": "entry_time",
+    "bucket": "12:00",
+    "disc_trades": 169,
+    "disc_avg_R": 0.129,
+    "test_trades": 182,
+    "test_avg_R": 0.099
+   },
+   {
+    "factor": "entry_time",
+    "bucket": "13:00",
+    "disc_trades": 84,
+    "disc_avg_R": 0.222,
+    "test_trades": 70,
+    "test_avg_R": 0.048
+   },
+   {
+    "factor": "entry_time",
+    "bucket": "14:00",
+    "disc_trades": 47,
+    "disc_avg_R": 0.031,
+    "test_trades": 55,
+    "test_avg_R": -0.113
+   },
+   {
+    "factor": "entry_time",
+    "bucket": "15:00",
+    "disc_trades": 57,
+    "disc_avg_R": 0.115,
+    "test_trades": 34,
+    "test_avg_R": 0.148
+   },
+   {
+    "factor": "reason",
+    "bucket": "daily loss limit",
+    "disc_trades": 1,
+    "disc_avg_R": -1.0,
+    "test_trades": 0,
+    "test_avg_R": null
+   },
+   {
+    "factor": "reason",
+    "bucket": "stop",
+    "disc_trades": 94,
+    "disc_avg_R": -1.0,
+    "test_trades": 93,
+    "test_avg_R": -1.0
+   },
+   {
+    "factor": "reason",
+    "bucket": "target",
+    "disc_trades": 123,
+    "disc_avg_R": 1.0,
+    "test_trades": 103,
+    "test_avg_R": 1.0
+   },
+   {
+    "factor": "reason",
+    "bucket": "time",
+    "disc_trades": 139,
+    "disc_avg_R": 0.147,
+    "test_trades": 145,
+    "test_avg_R": 0.07
+   }
+  ],
+  "stopped_after_1R": 0.0,
+  "stopped_after_half_R": 0.23,
+  "lucid_log": [
+   {
+    "phase": "evaluation",
+    "start": "2025-12-10",
+    "end": "2026-12-09",
+    "result": "open",
+    "days": 249,
+    "pnl": 869,
+    "paid_out": 0
+   }
+  ]
+ },
+ "last12": {
+  "A: ORB 9:30 (15-min range)": {
+   "net": -138,
+   "days_traded": 39,
+   "win_days": 17,
+   "loss_days": 22,
+   "best_day": 442,
+   "worst_day": -250,
+   "max_dd": -1242,
+   "months_up": 4,
+   "months": 13
+  },
+  "B: ORB 9:00-11:00": {
+   "net": 869,
+   "days_traded": 30,
+   "win_days": 18,
+   "loss_days": 12,
+   "best_day": 243,
+   "worst_day": -229,
+   "max_dd": -464,
+   "months_up": 5,
+   "months": 13
+  },
+  "C: Noise-area momentum (3 micros)": {
+   "net": 7296,
+   "days_traded": 44,
+   "win_days": 18,
+   "loss_days": 26,
+   "best_day": 4738,
+   "worst_day": -602,
+   "max_dd": -5336,
+   "months_up": 5,
+   "months": 13
+  }
+ },
+ "C: Noise-area momentum (3 micros)": {
+  "lucid_log": [
+   {
+    "phase": "evaluation",
+    "start": "2025-12-10",
+    "end": "2026-01-09",
+    "result": "fail",
+    "days": 20,
+    "pnl": -948,
+    "paid_out": 0
+   },
+   {
+    "phase": "evaluation",
+    "start": "2026-01-12",
+    "end": "2026-02-12",
+    "result": "fail",
+    "days": 23,
+    "pnl": -1000,
+    "paid_out": 0
+   },
+   {
+    "phase": "evaluation",
+    "start": "2026-02-13",
+    "end": "2026-03-30",
+    "result": "fail",
+    "days": 31,
+    "pnl": 227,
+    "paid_out": 0
+   },
+   {
+    "phase": "evaluation",
+    "start": "2026-03-31",
+    "end": "2026-05-05",
+    "result": "fail",
+    "days": 25,
+    "pnl": -891,
+    "paid_out": 0
+   },
+   {
+    "phase": "evaluation",
+    "start": "2026-05-06",
+    "end": "2026-05-14",
+    "result": "fail",
+    "days": 7,
+    "pnl": 928,
+    "paid_out": 0
+   },
+   {
+    "phase": "evaluation",
+    "start": "2026-05-15",
+    "end": "2026-06-09",
+    "result": "fail",
+    "days": 17,
+    "pnl": 45,
+    "paid_out": 0
+   },
+   {
+    "phase": "evaluation",
+    "start": "2026-06-10",
+    "end": "2026-06-30",
+    "result": "fail",
+    "days": 14,
+    "pnl": -369,
+    "paid_out": 0
+   },
+   {
+    "phase": "evaluation",
+    "start": "2026-07-01",
+    "end": "2026-07-24",
+    "result": "fail",
+    "days": 17,
+    "pnl": -1000,
+    "paid_out": 0
+   },
+   {
+    "phase": "evaluation",
+    "start": "2026-07-27",
+    "end": "2026-07-28",
+    "result": "fail",
+    "days": 2,
+    "pnl": -1000,
+    "paid_out": 0
+   },
+   {
+    "phase": "evaluation",
+    "start": "2026-07-29",
+    "end": "2026-11-20",
+    "result": "pass",
+    "days": 82,
+    "pnl": 12632,
+    "paid_out": 0
+   },
+   {
+    "phase": "funded",
+    "start": "2026-11-23",
+    "end": "2026-12-09",
+    "result": "open",
+    "days": 11,
+    "pnl": 0,
+    "paid_out": 0,
+    "payouts": 0
+   }
+  ]
+ },
+ "replay_12m": [
+  {
+   "strategy": "A: ORB 9:30 (15-min range)",
+   "size": "risk $150/trade",
+   "evals_bought": 1,
+   "passed": 0,
+   "fees": 53,
+   "paid_out": 0,
+   "net": -53
+  },
+  {
+   "strategy": "A: ORB 9:30 (15-min range)",
+   "size": "risk $200/trade",
+   "evals_bought": 1,
+   "passed": 1,
+   "fees": 53,
+   "paid_out": 0,
+   "net": -53
+  },
+  {
+   "strategy": "A: ORB 9:30 (15-min range)",
+   "size": "risk $250/trade",
+   "evals_bought": 3,
+   "passed": 1,
+   "fees": 160,
+   "paid_out": 0,
+   "net": -160
+  },
+  {
+   "strategy": "A: ORB 9:30 (15-min range)",
+   "size": "risk $300/trade",
+   "evals_bought": 5,
+   "passed": 1,
+   "fees": 266,
+   "paid_out": 1377,
+   "net": 1111
+  },
+  {
+   "strategy": "A: ORB 9:30 (15-min range)",
+   "size": "risk $350/trade",
+   "evals_bought": 6,
+   "passed": 1,
+   "fees": 319,
+   "paid_out": 1636,
+   "net": 1317
+  },
+  {
+   "strategy": "B: ORB 9:00-11:00",
+   "size": "risk $150/trade",
+   "evals_bought": 1,
+   "passed": 0,
+   "fees": 53,
+   "paid_out": 0,
+   "net": -53
+  },
+  {
+   "strategy": "B: ORB 9:00-11:00",
+   "size": "risk $200/trade",
+   "evals_bought": 1,
+   "passed": 0,
+   "fees": 53,
+   "paid_out": 0,
+   "net": -53
+  },
+  {
+   "strategy": "B: ORB 9:00-11:00",
+   "size": "risk $250/trade",
+   "evals_bought": 1,
+   "passed": 0,
+   "fees": 53,
+   "paid_out": 0,
+   "net": -53
+  },
+  {
+   "strategy": "B: ORB 9:00-11:00",
+   "size": "risk $300/trade",
+   "evals_bought": 2,
+   "passed": 1,
+   "fees": 106,
+   "paid_out": 0,
+   "net": -106
+  },
+  {
+   "strategy": "B: ORB 9:00-11:00",
+   "size": "risk $350/trade",
+   "evals_bought": 1,
+   "passed": 1,
+   "fees": 53,
+   "paid_out": 451,
+   "net": 398
+  },
+  {
+   "strategy": "C: Noise-area momentum",
+   "size": "2 micros",
+   "evals_bought": 6,
+   "passed": 1,
+   "fees": 319,
+   "paid_out": 0,
+   "net": -319
+  },
+  {
+   "strategy": "C: Noise-area momentum",
+   "size": "3 micros",
+   "evals_bought": 10,
+   "passed": 1,
+   "fees": 532,
+   "paid_out": 0,
+   "net": -532
+  },
+  {
+   "strategy": "C: Noise-area momentum",
+   "size": "4 micros",
+   "evals_bought": 13,
+   "passed": 0,
+   "fees": 692,
+   "paid_out": 0,
+   "net": -692
+  }
+ ],
+ "replay_2023_2026": [
+  {
+   "strategy": "A: ORB 9:30 (15-min range)",
+   "size": "risk $200/trade",
+   "evals_bought": 5,
+   "passed": 4,
+   "fees": 266,
+   "paid_out": 2199,
+   "net": 1933
+  },
+  {
+   "strategy": "A: ORB 9:30 (15-min range)",
+   "size": "risk $250/trade",
+   "evals_bought": 8,
+   "passed": 5,
+   "fees": 426,
+   "paid_out": 3569,
+   "net": 3144
+  },
+  {
+   "strategy": "A: ORB 9:30 (15-min range)",
+   "size": "risk $300/trade",
+   "evals_bought": 17,
+   "passed": 6,
+   "fees": 904,
+   "paid_out": 6171,
+   "net": 5266
+  },
+  {
+   "strategy": "B: ORB 9:00-11:00",
+   "size": "risk $200/trade",
+   "evals_bought": 4,
+   "passed": 1,
+   "fees": 213,
+   "paid_out": 460,
+   "net": 247
+  },
+  {
+   "strategy": "B: ORB 9:00-11:00",
+   "size": "risk $250/trade",
+   "evals_bought": 7,
+   "passed": 1,
+   "fees": 372,
+   "paid_out": 1132,
+   "net": 760
+  },
+  {
+   "strategy": "B: ORB 9:00-11:00",
+   "size": "risk $300/trade",
+   "evals_bought": 11,
+   "passed": 2,
+   "fees": 585,
+   "paid_out": 1209,
+   "net": 623
+  },
+  {
+   "strategy": "C: Noise-area momentum",
+   "size": "2 micros",
+   "evals_bought": 15,
+   "passed": 3,
+   "fees": 798,
+   "paid_out": 1292,
+   "net": 494
+  },
+  {
+   "strategy": "C: Noise-area momentum",
+   "size": "3 micros",
+   "evals_bought": 19,
+   "passed": 3,
+   "fees": 1011,
+   "paid_out": 3600,
+   "net": 2589
+  },
+  {
+   "strategy": "C: Noise-area momentum",
+   "size": "4 micros",
+   "evals_bought": 27,
+   "passed": 2,
+   "fees": 1436,
+   "paid_out": 1800,
+   "net": 364
+  }
+ ],
+ "fixes": [
+  {
+   "strategy": "A: ORB 9:30 (15-min range)",
+   "fix": "no fix",
+   "disc_pf": 1.24,
+   "disc_net": 7835,
+   "disc_trades": 476,
+   "disc_max_dd": -2864,
+   "test_pf": 1.36,
+   "test_net": 14244,
+   "test_trades": 444,
+   "test_max_dd": -3582,
+   "last12_pf": 1.28,
+   "last12_net": 4050,
+   "last12_trades": 103,
+   "last12_max_dd": -3582,
+   "kept_on_2019_22": false
+  },
+  {
+   "strategy": "A: ORB 9:30 (15-min range)",
+   "fix": "skip Fed days",
+   "disc_pf": 1.24,
+   "disc_net": 7712,
+   "disc_trades": 457,
+   "disc_max_dd": -2845,
+   "test_pf": 1.36,
+   "test_net": 13841,
+   "test_trades": 429,
+   "test_max_dd": -4217,
+   "last12_pf": 1.21,
+   "last12_net": 3042,
+   "last12_trades": 99,
+   "last12_max_dd": -4217,
+   "kept_on_2019_22": false
+  },
+  {
+   "strategy": "A: ORB 9:30 (15-min range)",
+   "fix": "only when VIX is 15+",
+   "disc_pf": 1.24,
+   "disc_net": 7417,
+   "disc_trades": 406,
+   "disc_max_dd": -2883,
+   "test_pf": 1.37,
+   "test_net": 12177,
+   "test_trades": 330,
+   "test_max_dd": -3862,
+   "last12_pf": 1.29,
+   "last12_net": 3971,
+   "last12_trades": 94,
+   "last12_max_dd": -3862,
+   "kept_on_2019_22": false
+  },
+  {
+   "strategy": "A: ORB 9:30 (15-min range)",
+   "fix": "skip the day after a wild day (range > 1.2x normal)",
+   "disc_pf": 1.45,
+   "disc_net": 9434,
+   "disc_trades": 351,
+   "disc_max_dd": -2290,
+   "test_pf": 1.3,
+   "test_net": 8690,
+   "test_trades": 333,
+   "test_max_dd": -4300,
+   "last12_pf": 1.01,
+   "last12_net": 109,
+   "last12_trades": 79,
+   "last12_max_dd": -4300,
+   "kept_on_2019_22": true
+  },
+  {
+   "strategy": "A: ORB 9:30 (15-min range)",
+   "fix": "skip the day after a wild day (range > 1.3x normal)",
+   "disc_pf": 1.45,
+   "disc_net": 10389,
+   "disc_trades": 378,
+   "disc_max_dd": -1914,
+   "test_pf": 1.49,
+   "test_net": 14835,
+   "test_trades": 363,
+   "test_max_dd": -3179,
+   "last12_pf": 1.41,
+   "last12_net": 4746,
+   "last12_trades": 87,
+   "last12_max_dd": -3179,
+   "kept_on_2019_22": true
+  },
+  {
+   "strategy": "A: ORB 9:30 (15-min range)",
+   "fix": "skip the day after a wild day (range > 1.5x normal)",
+   "disc_pf": 1.43,
+   "disc_net": 10890,
+   "disc_trades": 409,
+   "disc_max_dd": -1359,
+   "test_pf": 1.45,
+   "test_net": 15240,
+   "test_trades": 399,
+   "test_max_dd": -3331,
+   "last12_pf": 1.38,
+   "last12_net": 4583,
+   "last12_trades": 92,
+   "last12_max_dd": -3331,
+   "kept_on_2019_22": true
+  },
+  {
+   "strategy": "A: ORB 9:30 (15-min range)",
+   "fix": "skip Fed days + VIX 15+ + day after wild day (1.3x)",
+   "disc_pf": 1.45,
+   "disc_net": 9436,
+   "disc_trades": 303,
+   "disc_max_dd": -1774,
+   "test_pf": 1.57,
+   "test_net": 12999,
+   "test_trades": 250,
+   "test_max_dd": -3438,
+   "last12_pf": 1.38,
+   "last12_net": 3945,
+   "last12_trades": 76,
+   "last12_max_dd": -3438,
+   "kept_on_2019_22": true
+  },
+  {
+   "strategy": "B: ORB 9:00-11:00",
+   "fix": "no fix",
+   "disc_pf": 1.46,
+   "disc_net": 6369,
+   "disc_trades": 357,
+   "disc_max_dd": -891,
+   "test_pf": 1.27,
+   "test_net": 5067,
+   "test_trades": 341,
+   "test_max_dd": -1940,
+   "last12_pf": 1.9,
+   "last12_net": 4308,
+   "last12_trades": 69,
+   "last12_max_dd": -1096,
+   "kept_on_2019_22": false
+  },
+  {
+   "strategy": "B: ORB 9:00-11:00",
+   "fix": "skip Fed days",
+   "disc_pf": 1.49,
+   "disc_net": 6500,
+   "disc_trades": 344,
+   "disc_max_dd": -852,
+   "test_pf": 1.27,
+   "test_net": 5104,
+   "test_trades": 332,
+   "test_max_dd": -1994,
+   "last12_pf": 1.94,
+   "last12_net": 4314,
+   "last12_trades": 66,
+   "last12_max_dd": -1096,
+   "kept_on_2019_22": true
+  },
+  {
+   "strategy": "B: ORB 9:00-11:00",
+   "fix": "only when VIX is 15+",
+   "disc_pf": 1.51,
+   "disc_net": 6588,
+   "disc_trades": 296,
+   "disc_max_dd": -865,
+   "test_pf": 1.41,
+   "test_net": 5786,
+   "test_trades": 241,
+   "test_max_dd": -1976,
+   "last12_pf": 1.98,
+   "last12_net": 4284,
+   "last12_trades": 62,
+   "last12_max_dd": -1096,
+   "kept_on_2019_22": true
+  },
+  {
+   "strategy": "B: ORB 9:00-11:00",
+   "fix": "skip the day after a wild day (range > 1.2x normal)",
+   "disc_pf": 1.51,
+   "disc_net": 4744,
+   "disc_trades": 262,
+   "disc_max_dd": -706,
+   "test_pf": 1.36,
+   "test_net": 4596,
+   "test_trades": 256,
+   "test_max_dd": -1956,
+   "last12_pf": 2.11,
+   "last12_net": 3298,
+   "last12_trades": 49,
+   "last12_max_dd": -870,
+   "kept_on_2019_22": false
+  },
+  {
+   "strategy": "B: ORB 9:00-11:00",
+   "fix": "skip the day after a wild day (range > 1.3x normal)",
+   "disc_pf": 1.55,
+   "disc_net": 5550,
+   "disc_trades": 289,
+   "disc_max_dd": -788,
+   "test_pf": 1.35,
+   "test_net": 4928,
+   "test_trades": 282,
+   "test_max_dd": -2398,
+   "last12_pf": 2.28,
+   "last12_net": 4008,
+   "last12_trades": 56,
+   "last12_max_dd": -764,
+   "kept_on_2019_22": true
+  },
+  {
+   "strategy": "B: ORB 9:00-11:00",
+   "fix": "skip the day after a wild day (range > 1.5x normal)",
+   "disc_pf": 1.55,
+   "disc_net": 6126,
+   "disc_trades": 311,
+   "disc_max_dd": -748,
+   "test_pf": 1.2,
+   "test_net": 3408,
+   "test_trades": 311,
+   "test_max_dd": -2806,
+   "last12_pf": 1.77,
+   "last12_net": 3098,
+   "last12_trades": 61,
+   "last12_max_dd": -859,
+   "kept_on_2019_22": true
+  },
+  {
+   "strategy": "B: ORB 9:00-11:00",
+   "fix": "skip Fed days + VIX 15+ + day after wild day (1.3x)",
+   "disc_pf": 1.62,
+   "disc_net": 5626,
+   "disc_trades": 231,
+   "disc_max_dd": -680,
+   "test_pf": 1.43,
+   "test_net": 4456,
+   "test_trades": 191,
+   "test_max_dd": -2243,
+   "last12_pf": 2.42,
+   "last12_net": 3812,
+   "last12_trades": 48,
+   "last12_max_dd": -764,
+   "kept_on_2019_22": true
+  },
+  {
+   "strategy": "C: Noise-area momentum",
+   "fix": "no fix",
+   "disc_pf": 1.42,
+   "disc_net": 3979,
+   "disc_trades": 191,
+   "disc_max_dd": -1050,
+   "test_pf": 1.7,
+   "test_net": 7728,
+   "test_trades": 197,
+   "test_max_dd": -2651,
+   "last12_pf": 1.77,
+   "last12_net": 3113,
+   "last12_trades": 44,
+   "last12_max_dd": -2264,
+   "kept_on_2019_22": false
+  },
+  {
+   "strategy": "C: Noise-area momentum",
+   "fix": "skip Fed days",
+   "disc_pf": 1.52,
+   "disc_net": 4552,
+   "disc_trades": 184,
+   "disc_max_dd": -928,
+   "test_pf": 1.7,
+   "test_net": 7610,
+   "test_trades": 192,
+   "test_max_dd": -2652,
+   "last12_pf": 1.73,
+   "last12_net": 2950,
+   "last12_trades": 43,
+   "last12_max_dd": -2266,
+   "kept_on_2019_22": true
+  },
+  {
+   "strategy": "C: Noise-area momentum",
+   "fix": "only when VIX is 15+",
+   "disc_pf": 1.43,
+   "disc_net": 3870,
+   "disc_trades": 167,
+   "disc_max_dd": -1048,
+   "test_pf": 1.64,
+   "test_net": 5894,
+   "test_trades": 140,
+   "test_max_dd": -2673,
+   "last12_pf": 1.57,
+   "last12_net": 2266,
+   "last12_trades": 40,
+   "last12_max_dd": -2264,
+   "kept_on_2019_22": true
+  },
+  {
+   "strategy": "C: Noise-area momentum",
+   "fix": "skip the day after a wild day (range > 1.2x normal)",
+   "disc_pf": 1.87,
+   "disc_net": 4112,
+   "disc_trades": 126,
+   "disc_max_dd": -572,
+   "test_pf": 1.78,
+   "test_net": 5032,
+   "test_trades": 135,
+   "test_max_dd": -1655,
+   "last12_pf": 1.2,
+   "last12_net": 500,
+   "last12_trades": 28,
+   "last12_max_dd": -1655,
+   "kept_on_2019_22": true
+  },
+  {
+   "strategy": "C: Noise-area momentum",
+   "fix": "skip the day after a wild day (range > 1.3x normal)",
+   "disc_pf": 1.79,
+   "disc_net": 4398,
+   "disc_trades": 142,
+   "disc_max_dd": -572,
+   "test_pf": 2.13,
+   "test_net": 8136,
+   "test_trades": 156,
+   "test_max_dd": -1578,
+   "last12_pf": 1.88,
+   "last12_net": 2469,
+   "last12_trades": 35,
+   "last12_max_dd": -1578,
+   "kept_on_2019_22": true
+  },
+  {
+   "strategy": "C: Noise-area momentum",
+   "fix": "skip the day after a wild day (range > 1.5x normal)",
+   "disc_pf": 1.71,
+   "disc_net": 4536,
+   "disc_trades": 154,
+   "disc_max_dd": -572,
+   "test_pf": 1.84,
+   "test_net": 7551,
+   "test_trades": 176,
+   "test_max_dd": -2004,
+   "last12_pf": 1.52,
+   "last12_net": 1794,
+   "last12_trades": 38,
+   "last12_max_dd": -2004,
+   "kept_on_2019_22": true
+  },
+  {
+   "strategy": "C: Noise-area momentum",
+   "fix": "skip Fed days + VIX 15+ + day after wild day (1.3x)",
+   "disc_pf": 1.93,
+   "disc_net": 4642,
+   "disc_trades": 117,
+   "disc_max_dd": -572,
+   "test_pf": 2.13,
+   "test_net": 6168,
+   "test_trades": 105,
+   "test_max_dd": -1608,
+   "last12_pf": 1.51,
+   "last12_net": 1422,
+   "last12_trades": 31,
+   "last12_max_dd": -1608,
+   "kept_on_2019_22": true
+  }
+ ],
+ "note_fixes": "The day-after-a-wild-day pattern was spotted in a table that showed both periods, so it is not fully blind; it held at 1.2x, 1.3x and 1.5x."
+}
