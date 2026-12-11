@@ -1,0 +1,27 @@
+key,structure,filter,kept_on_2019_22,disc_trades,disc_win_rate,disc_pf,disc_net,disc_avg_win,disc_avg_loss,disc_max_dd,test_trades,test_win_rate,test_pf,test_net,test_avg_win,test_avg_loss,test_max_dd,last12_trades,last12_win_rate,last12_pf,last12_net,last12_avg_win,last12_avg_loss,last12_max_dd
+current rule|no extra filter,current rule,no extra filter,baseline,378,0.505,1.452,10389,175,-123,-1914,363,0.49,1.489,14835,254,-164,-3179,87,0.483,1.412,4746,387,-256,-3179
+current rule|range not tiny (> 0.1x daily range),current rule,range not tiny (> 0.1x daily range),no,378,0.505,1.452,10389,175,-123,-1914,363,0.49,1.489,14835,254,-164,-3179,87,0.483,1.412,4746,387,-256,-3179
+current rule|range not huge (< 0.4x daily range),current rule,range not huge (< 0.4x daily range),no,293,0.485,1.354,6070,163,-113,-1856,289,0.488,1.425,9776,232,-155,-2610,63,0.492,1.439,3588,379,-255,-2610
+current rule|range between 0.1x and 0.4x,current rule,range between 0.1x and 0.4x,no,293,0.485,1.354,6070,163,-113,-1856,289,0.488,1.425,9776,232,-155,-2610,63,0.492,1.439,3588,379,-255,-2610
+current rule|breakout by 10:15,current rule,breakout by 10:15,no,312,0.484,1.374,7562,184,-125,-1635,320,0.478,1.535,14586,273,-163,-2481,79,0.481,1.488,5049,405,-252,-2481
+current rule|breakout by 10:30,current rule,breakout by 10:30,no,348,0.5,1.442,9518,179,-124,-1739,347,0.481,1.495,14581,264,-164,-2824,85,0.482,1.454,5059,395,-253,-2824
+current rule|breakout bar volume above the opening bars',current rule,breakout bar volume above the opening bars',no,38,0.342,0.629,-1167,152,-126,-1205,65,0.4,1.173,981,256,-146,-1380,13,0.385,1.262,454,438,-217,-586
+current rule|first 15 minutes moved with the trade,current rule,first 15 minutes moved with the trade,yes,273,0.52,1.517,8468,175,-125,-1659,252,0.496,1.645,13302,271,-162,-2538,60,0.467,1.539,4158,424,-241,-2538
+current rule|opened with a gap in the trade's direction,current rule,opened with a gap in the trade's direction,no,169,0.527,1.543,5271,168,-121,-799,143,0.531,1.777,8798,265,-169,-2274,37,0.568,1.608,2750,346,-282,-2118
+current rule|no big gap against the trade,current rule,no big gap against the trade,no,295,0.512,1.481,8292,169,-120,-762,270,0.504,1.58,12160,244,-156,-2394,59,0.542,1.595,4260,357,-265,-2394
+current rule|breakout also beyond the overnight high/low,current rule,breakout also beyond the overnight high/low,no,179,0.52,1.397,4449,168,-130,-1285,156,0.538,1.944,10359,254,-152,-1332,29,0.655,2.741,4718,391,-271,-1332
+current rule|VIX 15 or higher,current rule,VIX 15 or higher,yes,316,0.513,1.48,10294,196,-139,-1914,263,0.494,1.569,13513,287,-179,-3179,80,0.5,1.463,4954,391,-267,-3179
+current rule|VIX below 30,current rule,VIX below 30,no,341,0.501,1.445,8833,168,-117,-1914,359,0.49,1.46,13720,248,-163,-3179,86,0.477,1.356,4094,381,-256,-3179
+2019-22 pick|no extra filter,2019-22 pick,no extra filter,baseline,321,0.405,1.51,8759,199,-90,-2602,313,0.387,1.42,9829,275,-122,-4336,73,0.37,1.07,692,394,-216,-4336
+2019-22 pick|range not tiny (> 0.1x daily range),2019-22 pick,range not tiny (> 0.1x daily range),no,321,0.405,1.51,8759,199,-90,-2602,313,0.387,1.42,9829,275,-122,-4336,73,0.37,1.07,692,394,-216,-4336
+2019-22 pick|range not huge (< 0.4x daily range),2019-22 pick,range not huge (< 0.4x daily range),no,253,0.375,1.5,6169,195,-78,-1274,255,0.376,1.393,7084,262,-113,-3682,54,0.333,0.949,-382,392,-206,-3682
+2019-22 pick|range between 0.1x and 0.4x,2019-22 pick,range between 0.1x and 0.4x,no,253,0.375,1.5,6169,195,-78,-1274,255,0.376,1.393,7084,262,-113,-3682,54,0.333,0.949,-382,392,-206,-3682
+2019-22 pick|breakout by 10:15,2019-22 pick,breakout by 10:15,no,218,0.381,1.528,6364,222,-89,-1666,225,0.373,1.49,8230,298,-119,-3356,55,0.345,1.178,1254,436,-195,-3356
+2019-22 pick|breakout by 10:30,2019-22 pick,breakout by 10:30,yes,256,0.398,1.683,9182,222,-87,-1644,265,0.366,1.44,8822,297,-119,-3328,67,0.373,1.161,1432,412,-211,-3328
+2019-22 pick|breakout bar volume above the opening bars',2019-22 pick,breakout bar volume above the opening bars',no,6,0.167,0.82,-80,362,-88,-440,26,0.346,1.907,1984,464,-129,-685,3,0.667,2.249,598,538,-478,-478
+2019-22 pick|first 15 minutes moved with the trade,2019-22 pick,first 15 minutes moved with the trade,no,228,0.417,1.515,6248,193,-91,-1347,218,0.404,1.625,9696,286,-119,-3582,50,0.4,1.176,1170,391,-222,-3582
+2019-22 pick|opened with a gap in the trade's direction,2019-22 pick,opened with a gap in the trade's direction,no,136,0.426,1.414,2952,174,-91,-1420,118,0.449,1.718,6355,287,-136,-2016,31,0.452,1.464,1806,407,-229,-2016
+2019-22 pick|no big gap against the trade,2019-22 pick,no big gap against the trade,no,246,0.415,1.513,6652,192,-90,-1612,231,0.42,1.616,9877,267,-120,-3350,50,0.44,1.299,1918,379,-229,-3350
+2019-22 pick|breakout also beyond the overnight high/low,2019-22 pick,breakout also beyond the overnight high/low,no,114,0.474,1.332,2235,166,-112,-1166,99,0.515,2.201,7408,266,-129,-952,20,0.65,4.075,4030,411,-187,-871
+2019-22 pick|VIX 15 or higher,2019-22 pick,VIX 15 or higher,yes,264,0.402,1.532,8546,232,-102,-2650,228,0.395,1.481,8893,304,-134,-3882,68,0.382,1.105,986,399,-224,-3882
+2019-22 pick|VIX below 30,2019-22 pick,VIX below 30,no,289,0.412,1.495,7278,185,-87,-2166,309,0.388,1.429,9828,273,-121,-4336,72,0.361,1.022,217,391,-216,-4336

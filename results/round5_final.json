@@ -1,0 +1,141 @@
+{
+ "versions": [
+  {
+   "key": "r4",
+   "version": "Round 4 rule: A + wild-day skip",
+   "pf_2019_22": 1.452,
+   "pf_2023_26": 1.489,
+   "pf_last12": 1.412,
+   "win_rate_2023_26": 0.49,
+   "win_rate_last12": 0.483,
+   "trades_last12": 87,
+   "net_last12": 4746,
+   "worst_dip_last12": -3179,
+   "losing_streak_last12": 5,
+   "median_risk_last12": 265,
+   "lucid_pass_2023_26": 0.644,
+   "lucid_days_2023_26": 68.0,
+   "lucid_value_2023_26": 727,
+   "lucid_pass_last12": 0.228,
+   "lucid_value_last12": 88
+  },
+  {
+   "key": "candle",
+   "version": "+ 9:30-9:45 candle must agree with the trend",
+   "pf_2019_22": 1.517,
+   "pf_2023_26": 1.645,
+   "pf_last12": 1.539,
+   "win_rate_2023_26": 0.496,
+   "win_rate_last12": 0.467,
+   "trades_last12": 60,
+   "net_last12": 4158,
+   "worst_dip_last12": -2538,
+   "losing_streak_last12": 5,
+   "median_risk_last12": 266,
+   "lucid_pass_2023_26": 0.677,
+   "lucid_days_2023_26": 75.0,
+   "lucid_value_2023_26": 963,
+   "lucid_pass_last12": 0.238,
+   "lucid_value_last12": -20
+  },
+  {
+   "key": "cap",
+   "version": "+ skip if the range is over 150 points (pick for Lucid 25K)",
+   "pf_2019_22": 1.618,
+   "pf_2023_26": 1.554,
+   "pf_last12": 1.373,
+   "win_rate_2023_26": 0.498,
+   "win_rate_last12": 0.459,
+   "trades_last12": 37,
+   "net_last12": 1611,
+   "worst_dip_last12": -1666,
+   "losing_streak_last12": 6,
+   "median_risk_last12": 248,
+   "lucid_pass_2023_26": 0.738,
+   "lucid_days_2023_26": 74.5,
+   "lucid_value_2023_26": 610,
+   "lucid_pass_last12": 0.529,
+   "lucid_value_last12": 39
+  }
+ ],
+ "sizing": [
+  {
+   "key": "1 micro",
+   "size": "1 micro",
+   "value_2019_22": 392,
+   "pass_2023_26": 0.738,
+   "value_2023_26": 610,
+   "pass_last12": 0.529,
+   "value_last12": 39
+  },
+  {
+   "key": "2 micros",
+   "size": "2 micros",
+   "value_2019_22": 102,
+   "pass_2023_26": 0.44,
+   "value_2023_26": 401,
+   "pass_last12": 0.439,
+   "value_last12": 123
+  },
+  {
+   "key": "3 micros",
+   "size": "3 micros",
+   "value_2019_22": 125,
+   "pass_2023_26": 0.198,
+   "value_2023_26": 133,
+   "pass_last12": 0.058,
+   "value_last12": -53
+  },
+  {
+   "key": "risk $250 a trade",
+   "size": "risk $250 a trade",
+   "value_2019_22": 159,
+   "pass_2023_26": 0.595,
+   "value_2023_26": 677,
+   "pass_last12": 0.0,
+   "value_last12": -53
+  }
+ ],
+ "risk_by_year": [
+  {
+   "key": "2019",
+   "year": "2019",
+   "median_risk": 51
+  },
+  {
+   "key": "2020",
+   "year": "2020",
+   "median_risk": 101
+  },
+  {
+   "key": "2021",
+   "year": "2021",
+   "median_risk": 121
+  },
+  {
+   "key": "2022",
+   "year": "2022",
+   "median_risk": 202
+  },
+  {
+   "key": "2023",
+   "year": "2023",
+   "median_risk": 125
+  },
+  {
+   "key": "2024",
+   "year": "2024",
+   "median_risk": 132
+  },
+  {
+   "key": "2025",
+   "year": "2025",
+   "median_risk": 180
+  },
+  {
+   "key": "2026",
+   "year": "2026",
+   "median_risk": 262
+  }
+ ]
+}

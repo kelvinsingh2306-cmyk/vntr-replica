@@ -3,7 +3,9 @@
   A  ORB 9:30: 15-minute range 9:30-9:45 ET; a 5-minute close outside it (9:50-11:00), only in
      the direction of the 20-day trend; stop one range-width from the entry; target 2x that;
      otherwise exit 16:00. Skip the day after a wild day (yesterday's range > 1.3x its 20-day
-     average).
+     average). Round 5: also skip unless the 9:30-9:45 candle itself moved with the trend
+     (green for longs, red for shorts), and skip if the range is wider than 150 points
+     (stop more than $300 away on 1 MNQ: too big for Lucid 25K's $1,000 max loss).
   B  ORB 9:00-11:00: an hourly close (12:00-15:00) outside the 9:00-11:00 range, only with the
      20-day trend and only if yesterday's VIX closed at 15+; stop half the range away; target
      1x risk; otherwise exit 16:00. Skip Fed days.
@@ -16,6 +18,8 @@ Writes results/dashboard/signal.json ({rows, meta}). Run any time after 9:50 ET.
 """
 import json
 import sys
+
+A_MAX_RANGE = 150.0  # points; 150 x $2 = $300 risk on 1 MNQ (round 5 cap for Lucid 25K)
 from pathlib import Path
 
 import numpy as np
@@ -82,10 +86,17 @@ def main():
     else:
         hi, lo = float(first["High"].max()), float(first["Low"].min()); rng = hi - lo
         ent = hi if trend > 0 else lo
+        drive = float(first["Close"].iloc[-1]) - float(first["Open"].iloc[0])
         after = t[((t.index.hour * 60 + t.index.minute) >= 585) & ((t.index.hour * 60 + t.index.minute) < 660)]
         trig = after[(after["Close"] > hi)] if trend > 0 else after[(after["Close"] < lo)]
         wrong = after[(after["Close"] < lo)] if trend > 0 else after[(after["Close"] > hi)]
-        if len(wrong) and (not len(trig) or wrong.index[0] < trig.index[0]):
+        if rng > A_MAX_RANGE:
+            status, reason = "SKIP", (f"The 9:30-9:45 range is {rng:,.2f} points, wider than {A_MAX_RANGE:.0f}. The stop would be ${rng * MNQ:,.0f} away on 1 MNQ, "
+                                      "too big for the 25K account's $1,000 max loss, so A sits out.")
+        elif drive * trend <= 0:
+            status, reason = "SKIP", (f"The 9:30-9:45 candle was {'red' if drive < 0 else 'flat' if drive == 0 else 'green'}, against the trend "
+                                      f"({'longs' if trend > 0 else 'shorts'} only today), so A sits out.")
+        elif len(wrong) and (not len(trig) or wrong.index[0] < trig.index[0]):
             status, reason = "SKIP", "Price broke out against the trend first, so no trade today (the backtest takes only the first breakout)."
         elif len(trig):
             ts = trig.index[0] + pd.Timedelta(minutes=5)

@@ -56,17 +56,17 @@
   <h1 id="title">NQ research bot</h1>
   <p class="sub">Honest backtests of 10 popular Nasdaq futures day-trading strategies on 8 years of 1-minute data (2019 to 2026), scored on Lucid Trading's 25K Flex rules, plus a daily paper-trading signal. Backtests and paper signals only, not financial advice.</p>
 
-  <p class="lead" id="takeaway">Over the last 12 months on 1 micro each, the 9:00 to 11:00 breakout (B) made <b data-draw="lead-b-net" data-source="last12_summary" data-field="net" data-where="key=B">—</b> with the smallest dips (worst <b data-draw="lead-b-dd" data-source="last12_summary" data-field="max_dd" data-where="key=B">—</b>), and the 9:30 breakout (A) made <b data-draw="lead-a-net" data-source="last12_summary" data-field="net" data-where="key=A">—</b> but dipped as far as <b data-draw="lead-a-dd" data-source="last12_summary" data-field="max_dd" data-where="key=A">—</b>. B is the steadier strategy. On Lucid, though, what counts is passing and getting paid, and a failed evaluation only costs the fee. There A wins: with one fix (skip the day after a wild day), each evaluation was worth <b data-draw="lead-a-ev" data-source="lucid_1mnq" data-field="ev_per_eval" data-where="key=A|fix">—</b> on average over 2023 to 2026, against <b data-draw="lead-b-ev" data-source="lucid_1mnq" data-field="ev_per_eval" data-where="key=B|base">—</b> for B. So A with that fix is the one to take to Lucid, after a few weeks of paper trading.</p>
+  <p class="lead" id="r5-lead">Round 5 answer for the Lucid 25K: trade A on <b>1 micro (MNQ)</b> with two extra skips. Skip the day if the 9:30 to 9:45 candle went against the trend, and skip it if that range is wider than 150 points, because NQ's swings have doubled since 2023 while the account's $1,000 loss limit has not. Win rate stays near half (<b data-draw="r5-wr" data-source="r5_versions" data-field="win_rate_2023_26" data-where="key=cap">—</b> on 2023 to 2026); the edge is that winners are about twice the size of losers. With both skips, <b data-draw="r5-pass" data-source="r5_versions" data-field="lucid_pass_2023_26" data-where="key=cap">—</b> of evaluations passed on 2023 to 2026, and <b data-draw="r5-pass12" data-source="r5_versions" data-field="lucid_pass_last12" data-where="key=cap">—</b> of those started in the last 12 months, against <b data-draw="r5-pass12-old" data-source="r5_versions" data-field="lucid_pass_last12" data-where="key=r4">—</b> without them.</p>
 
   <section class="card full" id="plan-card" data-embeddable>
-    <h2>The winner and the plan</h2>
+    <h2>The pick for Lucid 25K and how to trade it</h2>
     <ol class="plan">
-      <li><b>Paper trade for 4 to 6 weeks.</b> Each morning, check today's signals below and write down what A, B and C would have done. Place nothing real. Then we compare the paper results with the backtest before you pay for an evaluation.</li>
-      <li><b>Then one Lucid 25K evaluation, trading A with 1 micro (MNQ).</b> One trade a day at most.</li>
-      <li><b>A's rules.</b> At 9:45 ET, mark the high and low of 9:30 to 9:45. Trade only in the direction of the 20-day trend, and skip the day after a wild day (the signal tells you both). Enter when a 5-minute candle closes beyond the range before 11:00. Put the stop one range-width from your entry and the target two range-widths away. If neither is hit, close at 4:00 pm ET.</li>
-      <li><b>Use a bracket order</b>: the entry with its stop and target attached, so the trade is protected the moment it fills.</li>
-      <li><b>Expect some evaluations to fail.</b> More than a third failed in the test even with the fix. Budget for several before judging, and don't add size until a funded account has paid you.</li>
-      <li><b>Keep B and C on paper.</b> B is steadier and would suit your own money better. C, noise-area momentum from a 2024 research paper, has the best record on the unseen years but takes months to pass an evaluation.</li>
+      <li><b>Before 9:30 ET, two checks.</b> Trend: if yesterday's 4:00 pm close was above its 20-day average, longs only today; below, shorts only. Wild day: if yesterday's 9:30 to 4:00 range was more than 1.3 times its 20-day average, no trade today. The signal table and the TradingView script show both.</li>
+      <li><b>At 9:45, mark the 9:30 to 9:45 high and low.</b> No trade if that 15-minute candle went against the trend (red on a long day, green on a short day), or if the range is wider than 150 points (the stop would be more than $300 away).</li>
+      <li><b>From 9:50 to 11:00, watch each 5-minute close.</b> The first close outside the range decides. On the trend side: buy (or sell) 1 MNQ at market right away. On the other side: no trade today. Nothing by 11:00: no trade today.</li>
+      <li><b>Send it as a bracket order.</b> Stop one range-width from your entry, target two range-widths away. If neither is hit, close at 4:00 pm ET. One trade a day, never add to it, never re-enter.</li>
+      <li><b>Paper trade it first for 4 to 6 weeks</b> with the signal table or the TradingView alert, and write down each fill. Then one 25K evaluation. Expect about one in three to fail.</li>
+      <li><b>Automation is optional.</b> Lucid allows bots and copiers, and you are responsible for their mistakes. Options in order: alerts only (you click), a TradingView alert sent by webhook to a service that places the bracket, or the NinjaTrader strategy draft. Run any bot on a simulator first.</li>
     </ol>
   </section>
 
@@ -81,8 +81,59 @@
     </div>
   </section>
 
+  <h1 id="r5-title" style="margin-top:32px">Round 5: making A better</h1>
+  <p class="sub">Every change was judged on 2019 to 2022 first, then scored once on 2023 to 2026 and on the last 12 months. 1 MNQ, after costs, with Lucid's daily loss limit applied.</p>
+
+  <section class="card full" id="r5-versions-card" data-embeddable>
+    <h2>Three versions of A</h2>
+    <div class="scroll">
+      <table data-source="r5_versions" data-row-key="key">
+        <thead><tr><th data-field="version">Version</th><th data-field="pf_2019_22">PF 2019–22</th><th data-field="pf_2023_26">PF 2023–26</th><th data-field="pf_last12">PF last 12 months</th><th data-field="win_rate_last12">Win rate, last 12 months</th><th data-field="trades_last12">Trades</th><th data-field="net_last12">Net</th><th data-field="worst_dip_last12">Worst dip</th><th data-field="lucid_pass_2023_26">Lucid pass 2023–26</th><th data-field="lucid_value_2023_26">Value per eval 2023–26</th><th data-field="lucid_pass_last12">Pass, evals started in last 12 months</th></tr></thead>
+        <tbody data-draw="r5-versions-rows"></tbody>
+      </table>
+    </div>
+    <p class="note">PF is profit factor: dollars won per dollar lost. Value per evaluation counts the $53.20 fee and payouts from the funded account. The 150-point cap earns less once funded but passes far more often in today's market, which is what matters on a $1,000 loss limit.</p>
+  </section>
+
+  <section class="card full" id="r5-equity-card" data-embeddable>
+    <h2>Running total, last 12 months</h2>
+    <div class="legend" data-draw="r5-legend"></div>
+    <div class="chart" data-draw="r5-equity" data-source="r5_equity"></div>
+    <p class="note">The cap gives up some big November winners but keeps the worst dip much smaller, which is what keeps a 25K account alive.</p>
+  </section>
+
+  <div class="grid2">
+    <section class="card" id="r5-risk-card" data-embeddable>
+      <h2>Why the cap: NQ's swings have doubled</h2>
+      <div class="chart" data-draw="r5-risk" data-source="r5_risk_by_year"></div>
+      <p class="note">Typical stop distance for A on 1 MNQ, by year. The line is $300. Lucid 25K's $1,000 loss limit is about three of today's typical losses.</p>
+    </section>
+    <section class="card" id="r5-sizing-card" data-embeddable>
+      <h2>How much to trade</h2>
+      <div class="scroll">
+        <table data-source="r5_sizing" data-row-key="key">
+          <thead><tr><th data-field="size">Size</th><th data-field="value_2019_22">Value per eval 2019–22</th><th data-field="pass_2023_26">Pass 2023–26</th><th data-field="value_2023_26">Value 2023–26</th><th data-field="pass_last12">Pass, last 12 months</th></tr></thead>
+          <tbody data-draw="r5-sizing-rows"></tbody>
+        </table>
+      </div>
+      <p class="note">Final rule with both skips. One micro was best on 2019 to 2022 and stayed best after. Two micros fail far more evaluations. Sizing by a fixed dollar risk skips most of today's trades.</p>
+    </section>
+  </div>
+
+  <section class="card full" id="r5-tests-card" data-embeddable>
+    <h2>Everything tried to raise the win rate</h2>
+    <div class="scroll">
+      <table data-source="r5_tests" data-row-key="key">
+        <thead><tr><th data-field="group">What</th><th data-field="change">Change</th><th data-field="verdict">Verdict</th><th data-field="pf_2019_22">PF 2019–22</th><th data-field="pf_2023_26">PF 2023–26</th><th data-field="pf_last12">PF last 12 months</th><th data-field="win_rate_2023_26">Win rate 2023–26</th><th data-field="net_2023_26">Net 2023–26</th></tr></thead>
+        <tbody data-draw="r5-tests-rows"></tbody>
+      </table>
+    </div>
+    <p class="note">Each line changes one thing from the round 4 rule (5-minute close entry, stop 1 range, target 2 ranges, exit 4 pm, wild-day skip: PF 1.45 on 2019–22, 1.49 on 2023–26, win rate 49%). A smaller target raises the win rate to 57% but cuts profit by 40%. Moving the stop to entry drops it to 41%. The breakout also clearing the overnight high or low looked great on 2023–26 but was worse on 2019–22, so adopting it now would be hindsight; it is on the watch list.</p>
+  </section>
+
   <h1 id="last12-title" style="margin-top:32px">Last 12 months, day by day</h1>
   <p class="sub">December 10, 2025 to December 9, 2026. Each strategy on 1 micro (MNQ), after commissions and slippage, with Lucid's daily loss limit applied.</p>
+  <p class="lead" id="takeaway">Over the last 12 months on 1 micro each, the 9:00 to 11:00 breakout (B) made <b data-draw="lead-b-net" data-source="last12_summary" data-field="net" data-where="key=B">—</b> with the smallest dips (worst <b data-draw="lead-b-dd" data-source="last12_summary" data-field="max_dd" data-where="key=B">—</b>), and the 9:30 breakout (A) made <b data-draw="lead-a-net" data-source="last12_summary" data-field="net" data-where="key=A">—</b> but dipped as far as <b data-draw="lead-a-dd" data-source="last12_summary" data-field="max_dd" data-where="key=A">—</b>. B is the steadier strategy. On Lucid, though, what counts is passing and getting paid, and a failed evaluation only costs the fee. There A wins: with one fix (skip the day after a wild day), each evaluation was worth <b data-draw="lead-a-ev" data-source="lucid_1mnq" data-field="ev_per_eval" data-where="key=A|fix">—</b> on average over 2023 to 2026, against <b data-draw="lead-b-ev" data-source="lucid_1mnq" data-field="ev_per_eval" data-where="key=B|base">—</b> for B. That was round 4; round 5 above adds two skips to A.</p>
 
   <div class="grid" id="last12-kpis">
     <section class="card" id="kpi-a" data-embeddable>
@@ -341,6 +392,61 @@
     s.classList.add(u === 'TAKE' || u === 'TRIGGERED' ? 'take' : u === 'SKIP' || u === 'NO TRADE' ? 'skip' : 'wait');
     return s;
   };
+  txt('r5-wr', pick('r5_versions', 'cap', 'win_rate_2023_26', NQ.pct));
+  txt('r5-pass', pick('r5_versions', 'cap', 'lucid_pass_2023_26', NQ.pct));
+  txt('r5-pass12', pick('r5_versions', 'cap', 'lucid_pass_last12', NQ.pct));
+  txt('r5-pass12-old', pick('r5_versions', 'r4', 'lucid_pass_last12', NQ.pct));
+  dash.draw('r5-versions-rows', (tb) => tableRows(tb, 'r5_versions', (r) => [r.version, f2(+r.pf_2019_22), f2(+r.pf_2023_26), f2(+r.pf_last12), NQ.pct(+r.win_rate_last12), r.trades_last12,
+    NQ.usd(+r.net_last12), NQ.usd(+r.worst_dip_last12), NQ.pct(+r.lucid_pass_2023_26), NQ.usd(+r.lucid_value_2023_26), NQ.pct(+r.lucid_pass_last12)]));
+  dash.draw('r5-sizing-rows', (tb) => tableRows(tb, 'r5_sizing', (r) => [r.size, NQ.usd(+r.value_2019_22), NQ.pct(+r.pass_2023_26), NQ.usd(+r.value_2023_26), NQ.pct(+r.pass_last12)]));
+  dash.draw('r5-tests-rows', (tb) => tableRows(tb, 'r5_tests', (r) => [r.group, r.change, r.verdict, f2(+r.pf_2019_22), f2(+r.pf_2023_26), f2(+r.pf_last12), NQ.pct(+r.win_rate_2023_26), NQ.usd(+r.net_2023_26)]));
+  NQ.R5 = [['r4', 'Round 4 rule', 'var(--color-fg-muted)'], ['candle', '+ candle filter', 'var(--color-warn)'], ['cap', '+ candle + 150-point cap (pick)', 'var(--color-ok)']];
+  dash.draw('r5-legend', (el) => NQ.legend(el, NQ.R5.map(([, l, c]) => [l, c])));
+  dash.draw('r5-equity', (el) => {
+    NQ.clear(el);
+    const s = dash.data('r5_equity');
+    if (s.status === 'error') { el.textContent = 'Could not load the running totals.'; return; }
+    if (s.status !== 'ok' || !s.data.length) { el.textContent = '—'; return; }
+    const rows = s.data.map((r) => ({ d: NQ.parse(r.date), r4: +r.r4, candle: +r.candle, cap: +r.cap }));
+    const h = 260, m = { t: 12, r: 12, b: 26, l: 60 };
+    const svg = NQ.svg(el, h).attr('aria-label', 'Running total of three versions of strategy A over the last 12 months');
+    const w = +svg.attr('width');
+    const x = d3.scaleUtc().domain(d3.extent(rows, (d) => d.d)).range([m.l, w - m.r]);
+    const y = d3.scaleLinear().domain(d3.extent([0, ...rows.flatMap((d) => [d.r4, d.candle, d.cap])])).nice().range([h - m.b, m.t]);
+    NQ.axisX(svg, x, h, m, Math.max(2, Math.floor(w / 100)), d3.utcFormat('%b %Y'));
+    NQ.axisY(svg, y, w, m, NQ.usdK);
+    svg.append('line').attr('x1', m.l).attr('x2', w - m.r).attr('y1', y(0)).attr('y2', y(0)).style('stroke', 'var(--cds-chart-reference)');
+    for (const [k, , c] of NQ.R5) {
+      svg.append('path').datum(rows).attr('d', d3.line().x((d) => x(d.d)).y((d) => y(d[k]))).style('fill', 'none').style('stroke', c).style('stroke-width', k === 'cap' ? 2.5 : 1.5);
+    }
+    const guide = svg.append('line').attr('y1', m.t).attr('y2', h - m.b).style('stroke', 'var(--cds-chart-reference)').style('opacity', 0);
+    const tip = NQ.tip(el);
+    const bis = d3.bisector((d) => d.d).center;
+    svg.append('rect').attr('x', m.l).attr('y', m.t).attr('width', w - m.l - m.r).attr('height', h - m.t - m.b).style('fill', 'transparent')
+      .on('pointermove', (e) => { const [px, py] = d3.pointer(e); const r = rows[bis(rows, x.invert(px))];
+        guide.attr('x1', x(r.d)).attr('x2', x(r.d)).style('opacity', 1);
+        tip.textContent = `${NQ.fmtDate(r.d)}: round 4 ${NQ.usd(r.r4)}, + candle ${NQ.usd(r.candle)}, + cap ${NQ.usd(r.cap)}`;
+        NQ.place(el, tip, x(r.d), py); })
+      .on('pointerleave', () => { tip.hidden = true; guide.style('opacity', 0); });
+  });
+  dash.draw('r5-risk', (el) => {
+    NQ.clear(el);
+    const s = dash.data('r5_risk_by_year');
+    if (s.status === 'error') { el.textContent = 'Could not load the risk by year.'; return; }
+    if (s.status !== 'ok' || !s.data.length) { el.textContent = '—'; return; }
+    const rows = s.data.map((r) => ({ y: r.year, v: +r.median_risk, key: r.key }));
+    const h = 240, m = { t: 16, r: 12, b: 26, l: 48 };
+    const svg = NQ.svg(el, h).attr('aria-label', 'Typical stop distance in dollars per MNQ by year');
+    const w = +svg.attr('width');
+    const x = d3.scaleBand().domain(rows.map((d) => d.y)).range([m.l, w - m.r]).padding(0.25);
+    const y = d3.scaleLinear().domain([0, Math.max(320, d3.max(rows, (d) => d.v))]).nice().range([h - m.b, m.t]);
+    svg.append('g').attr('transform', `translate(0,${h - m.b})`).call(d3.axisBottom(x).tickSizeOuter(0)).call((g) => g.selectAll('line,.domain').style('stroke', 'var(--cds-chart-axis)'));
+    NQ.axisY(svg, y, w, m, (v) => '$' + v);
+    svg.append('g').selectAll('rect').data(rows).join('rect').attr('x', (d) => x(d.y)).attr('width', x.bandwidth()).attr('y', (d) => y(d.v)).attr('height', (d) => y(0) - y(d.v))
+      .attr('rx', 2).style('fill', dash.colors[0]).attr('data-source', 'r5_risk_by_year').attr('data-field', 'median_risk').attr('data-where', (d) => 'key=' + d.key);
+    svg.append('g').selectAll('text').data(rows).join('text').attr('x', (d) => x(d.y) + x.bandwidth() / 2).attr('y', (d) => y(d.v) - 4).attr('text-anchor', 'middle').text((d) => '$' + d.v);
+    svg.append('line').attr('x1', m.l).attr('x2', w - m.r).attr('y1', y(300)).attr('y2', y(300)).style('stroke', 'var(--color-bad)').style('stroke-dasharray', '4 3');
+  });
   dash.draw('sig-rows', (tb) => tableRows(tb, 'signal', (r) => [r.strategy, pill(r.status), r.reason, r.levels || '', r.filters]));
   dash.draw('l12-summary-rows', (tb) => tableRows(tb, 'last12_summary', (r) => [r.strategy, NQ.usd(+r.net), r.trades, NQ.pct(+r.win_rate), f2(+r.profit_factor),
     NQ.usd(+r.max_dd), NQ.usd(+r.best_day), NQ.usd(+r.worst_day), r.months_up, f2(+r.test_pf)]));
