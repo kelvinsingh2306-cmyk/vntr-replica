@@ -14,7 +14,7 @@
   .nq .kpi-label { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
   .nq .kpi { font-family: var(--font-anthropic-serif); font-size: var(--cds-font-size-title); font-variant-numeric: tabular-nums; margin-top: var(--cds-gap-xs); }
   .nq .chart { position: relative; min-height: 240px; }
-  .nq .chart.tall { min-height: 300px; }
+  .nq .chart.tall { min-height: 320px; }
   .nq svg text { font-size: var(--cds-font-size-caption); fill: var(--cds-text-secondary); }
   .nq .tip { position: absolute; pointer-events: none; background: var(--cds-surface-popover); border: 1px solid var(--cds-border); box-shadow: var(--cds-shadow-popover); border-radius: var(--cds-radius); padding: 6px 8px; font-size: var(--cds-font-size-caption); white-space: nowrap; z-index: 5; font-variant-numeric: tabular-nums; }
   .nq .sig { display: grid; gap: var(--cds-gap-md); grid-template-columns: minmax(160px, 220px) 1fr; align-items: start; }
@@ -29,115 +29,422 @@
   .nq .levels { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: var(--cds-gap-sm); margin-top: var(--cds-gap-sm); }
   .nq .levels div { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
   .nq .levels b { color: var(--color-fg); font-variant-numeric: tabular-nums; font-weight: var(--cds-font-weight-medium); }
-  .nq .cal { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 3px; }
-  .nq .cal .cell { border-radius: 4px; padding: 4px; min-height: 38px; font-size: var(--cds-font-size-caption); font-variant-numeric: tabular-nums; border: 1px solid var(--color-border-line); }
-  .nq .cal .cell .dn { color: var(--color-fg-muted); }
-  .nq .cal .hd { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); text-align: center; }
-  .nq .month { margin: var(--cds-gap-sm) 0 var(--cds-gap-xs); font-weight: var(--cds-font-weight-medium); font-size: var(--cds-font-size-body); }
   .nq .heat td { text-align: center; }
+  .nq .legend { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin: 4px 0 8px; }
+  .nq .legend span::before { content: ''; display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 5px; background: var(--sw, currentColor); vertical-align: -1px; }
+  .nq .rules { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: var(--cds-gap-sm); }
+  .nq .rules div { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+  .nq .rules b { display: block; color: var(--color-fg); font-size: var(--cds-font-size-body); font-weight: var(--cds-font-weight-medium); }
   .nq details { margin-top: var(--cds-gap-lg); }
   .nq summary { cursor: pointer; font-weight: var(--cds-font-weight-medium); }
   .nq details li { margin: 4px 0; line-height: 1.45; font-size: var(--cds-font-size-body); }
+  .nq .seg { display: inline-flex; gap: 4px; margin: 0 0 8px; flex-wrap: wrap; }
+  .nq .seg button { font: inherit; font-size: var(--cds-font-size-caption); padding: 3px 10px; border-radius: var(--cds-radius); border: 1px solid var(--color-border-line); background: transparent; color: var(--color-fg); cursor: pointer; }
+  .nq .seg button[aria-pressed="true"] { background: var(--color-fg); color: var(--color-panel); }
+  .nq .pill { display: inline-block; padding: 1px 8px; border-radius: var(--cds-radius); border: 1.5px solid currentColor; font-weight: var(--cds-font-weight-medium); white-space: nowrap; }
+  .nq .pill.take { color: var(--color-ok); } .nq .pill.skip { color: var(--color-bad); } .nq .pill.wait { color: var(--color-warn); }
+  .nq table.text th, .nq table.text td { text-align: left; vertical-align: top; }
+  .nq table.num2 th:nth-child(2), .nq table.num2 td:nth-child(2) { text-align: right; }
+  .nq table.log th:nth-child(odd), .nq table.log td:nth-child(odd) { text-align: left; }
+  .nq table.log th:nth-child(even), .nq table.log td:nth-child(even) { text-align: right; }
+  .nq .plan li, .nq .finds li { margin: 6px 0; line-height: 1.5; font-size: var(--cds-font-size-body); }
+  .nq .plan, .nq .finds { padding-left: 20px; margin: 8px 0 0; }
+  .nq .card h3 { font-size: var(--cds-font-size-body); font-weight: var(--cds-font-weight-medium); margin: var(--cds-gap-md) 0 0; }
 </style>
 
 <div class="nq" data-read lang="en">
   <h1 id="title">NQ research bot</h1>
-  <p class="sub">Honest backtest of a Nasdaq futures opening range breakout on 2 MNQ, with Topstep 150K rules, costs and a $1,500 daily stop enforced during the day. Backtest only, not live, not financial advice.</p>
-
-  <p class="lead" id="takeaway">On the held-back period it never saw, the strategy made <b data-draw="oos-net" data-source="stats" data-field="net" data-where="key=NQ only|out_of_sample">—</b> over <b data-draw="oos-days" data-source="stats" data-field="days" data-where="key=NQ only|out_of_sample">—</b> sessions with a profit factor of <b data-draw="oos-pf" data-source="stats" data-field="profit_factor" data-where="key=NQ only|out_of_sample">—</b>. That is a real but modest edge, far below the TikTok post's numbers.</p>
+  <p class="sub">Honest backtests of 10 popular Nasdaq futures day-trading strategies on 8 years of 1-minute data (2019 to 2026), scored on Lucid Trading's 25K Flex rules, plus a daily paper-trading signal. Backtests and paper signals only, not financial advice.</p>
 
   <section class="card full" id="signal" data-embeddable>
-    <h2>Today's signal</h2>
-    <div class="sig">
-      <div>
-        <div class="kpi-label">Session <span data-draw="sig-date" data-source="signal" data-field="date" data-row="0">—</span></div>
-        <div style="margin-top:8px"><span data-draw="sig-status" class="badge" data-source="signal" data-field="status" data-row="0">—</span></div>
-      </div>
-      <div>
-        <p style="margin:0" data-draw="sig-reason" data-source="signal" data-field="reason" data-row="0">—</p>
-        <div class="levels">
-          <div>Range high <b data-draw="sig-rh" data-source="signal" data-field="range_high" data-row="0">—</b></div>
-          <div>Range low <b data-draw="sig-rl" data-source="signal" data-field="range_low" data-row="0">—</b></div>
-          <div>Range size (points) <b data-draw="sig-rng" data-source="signal" data-field="range_pts" data-row="0">—</b></div>
-          <div>Long stop / target <b data-draw="sig-ls" data-source="signal" data-field="long_stop" data-row="0">—</b> / <b data-draw="sig-lt" data-source="signal" data-field="long_target" data-row="0">—</b></div>
-          <div>Short stop / target <b data-draw="sig-ss" data-source="signal" data-field="short_stop" data-row="0">—</b> / <b data-draw="sig-st" data-source="signal" data-field="short_target" data-row="0">—</b></div>
-          <div>Risk per MNQ ($) <b data-draw="sig-risk" data-source="signal" data-field="risk_per_mnq" data-row="0">—</b></div>
-        </div>
-        <p class="note">Rule: <span data-draw="sig-rule" data-source="signal" data-field="rule" data-row="0">—</span>. Advice only: the bot never places orders.</p>
-      </div>
-    </div>
-  </section>
-
-  <div class="grid" id="kpis">
-    <div class="card" id="kpi-net" data-embeddable><div class="kpi-label">Net P&amp;L, all 2.4 years</div><div class="kpi" data-draw="k-net" data-source="stats" data-field="net" data-where="key=NQ only|no_stop">—</div></div>
-    <div class="card" id="kpi-oos" data-embeddable><div class="kpi-label">Net, held-back period</div><div class="kpi" data-draw="k-oos" data-source="stats" data-field="net" data-where="key=NQ only|out_of_sample">—</div></div>
-    <div class="card" id="kpi-sharpe" data-embeddable><div class="kpi-label">Sharpe, held-back</div><div class="kpi" data-draw="k-sharpe" data-source="stats" data-field="sharpe" data-where="key=NQ only|out_of_sample">—</div></div>
-    <div class="card" id="kpi-win" data-embeddable><div class="kpi-label">Winning days, held-back</div><div class="kpi" data-draw="k-win" data-source="stats" data-field="win_rate" data-where="key=NQ only|out_of_sample">—</div></div>
-    <div class="card" id="kpi-dd" data-embeddable><div class="kpi-label">Max drawdown, held-back</div><div class="kpi" data-draw="k-dd" data-source="stats" data-field="max_dd" data-where="key=NQ only|out_of_sample">—</div></div>
-    <div class="card" id="kpi-payout" data-embeddable><div class="kpi-label">Topstep accounts reaching payout</div><div class="kpi" data-draw="k-pay" data-source="payout_summary" data-field="eligible" data-row="0">—</div></div>
-  </div>
-
-  <section class="card full" id="equity-card" data-embeddable>
-    <h2>Equity curve, in-sample vs held-back</h2>
-    <div class="chart tall" data-draw="equity" data-source="equity"></div>
-    <p class="note">Cumulative P&amp;L in $ for 2 MNQ after commissions and slippage. Settings were picked using only the part left of the dashed line.</p>
-  </section>
-
-  <div class="grid2">
-    <section class="card" id="dist-card" data-embeddable>
-      <h2>Daily P&amp;L distribution</h2>
-      <div class="chart" data-draw="dist" data-source="pnl_bins"></div>
-      <p class="note">Number of trading days per $100 bucket. Days with no trade sit at $0.</p>
-    </section>
-    <section class="card" id="dd-card" data-embeddable>
-      <h2>Drawdown from peak</h2>
-      <div class="chart" data-draw="dd" data-source="equity"></div>
-      <p class="note">How far below its best level the account was, in $.</p>
-    </section>
-  </div>
-
-  <section class="card full" id="mc-card" data-embeddable>
-    <h2>Monte Carlo: one year of trading, 10,000 reshuffles</h2>
-    <div class="chart" data-draw="mc" data-source="mc mc_summary"></div>
-    <p class="note">Median year <b data-draw="mc-med" data-source="mc_summary" data-field="median_year" data-row="0">—</b>, losing years <b data-draw="mc-lose" data-source="mc_summary" data-field="losing_years" data-row="0">—</b>, 5th to 95th percentile <b data-draw="mc-p5" data-source="mc_summary" data-field="p5" data-row="0">—</b> to <b data-draw="mc-p95" data-source="mc_summary" data-field="p95" data-row="0">—</b>. Bands show the 5–95% and 25–75% ranges. This reuses the backtest's own days, so it adds no new evidence.</p>
-  </section>
-
-  <div class="grid2">
-    <section class="card" id="payout-card" data-embeddable>
-      <h2>Topstep 150K: days to payout eligibility</h2>
-      <div class="chart" data-draw="payout" data-source="payout"></div>
-      <p class="note">A fresh funded account started on each of <b data-draw="pay-starts" data-source="payout_summary" data-field="starts" data-row="0">—</b> days. Eligible <b data-draw="pay-elig" data-source="payout_summary" data-field="eligible" data-row="0">—</b>, blown first <b data-draw="pay-blown" data-source="payout_summary" data-field="blown" data-row="0">—</b>, median <b data-draw="pay-med" data-source="payout_summary" data-field="median_days" data-row="0">—</b> trading days. Rules: $4,500 trailing max loss, 5 winning days of $150 or more.</p>
-    </section>
-    <section class="card" id="cal-card" data-embeddable>
-      <h2>Last three months, day by day</h2>
-      <div data-draw="calendar" data-source="equity" style="min-height:200px"></div>
-    </section>
-  </div>
-
-  <section class="card full" id="surface-card" data-embeddable>
-    <h2>Size vs daily stop: share of Topstep accounts reaching payout</h2>
-    <div class="scroll" data-draw="surface" data-source="surface" style="min-height:200px"></div>
-    <p class="note">Rows are contracts (MNQ), columns are the daily stop. Bigger size earns more per day but blows more accounts. The daily stop is checked on each hourly bar's worst price, which is cautious.</p>
-  </section>
-
-  <section class="card full" id="stats-card" data-embeddable>
-    <h2>Honest numbers vs the TikTok method</h2>
-    <div class="scroll">
-      <table data-source="stats" data-row-key="key">
-        <thead><tr><th data-field="book">Book</th><th data-field="period">Test</th><th data-field="days">Days</th><th data-field="net">Net $</th><th data-field="sharpe">Sharpe</th><th data-field="win_rate">Win days</th><th data-field="profit_factor">Profit factor</th><th data-field="max_dd">Max DD $</th></tr></thead>
-        <tbody data-draw="stats-rows"></tbody>
+    <h2>Today's signals (paper trading)</h2>
+    <p class="note">Session <span data-draw="sig-date" data-source="signal" data-field="date" data-row="0">—</span>. Updated on weekdays at about 9:58 and 11:07 am ET from 10-minute-delayed prices. A7 is the round 7 version of A (on big-range days the stop is cut to 150 points instead of skipping); both are paper traded side by side. Advice only: nothing is ever placed for you.</p>
+    <div class="scroll" style="margin-top:8px">
+      <table class="text" data-source="signal" data-row-key="key">
+        <thead><tr><th data-field="strategy">Strategy</th><th data-field="status">Status</th><th data-field="reason">What to do</th><th data-field="levels">Levels</th><th data-field="filters">Today's filters</th></tr></thead>
+        <tbody data-draw="sig-rows"></tbody>
       </table>
     </div>
-    <p class="note">The TikTok-style row floors each day's closing loss at -$1,500 after the fact, which ignores days that went past the stop and recovered. Adding gold looked fine that way and lost money once the stop was enforced during the day.</p>
+  </section>
+  <section class="card full" id="ledger" data-embeddable>
+    <h2>Paper ledger: A vs A7</h2>
+    <p class="note">Filled in after each weekday close (about 4:20 pm ET): what each version would have done on 1 MNQ, with the same rules and fills as the backtest. Started Friday, December 11. Running totals: A <b data-draw="led-a" data-source="paper_ledger">—</b>, A7 <b data-draw="led-a7" data-source="paper_ledger">—</b>.</p>
+    <div class="scroll" style="margin-top:8px">
+      <table class="text" data-source="paper_ledger" data-row-key="key">
+        <thead><tr><th data-field="date">Date</th><th data-field="strategy">Version</th><th data-field="decision">Decision</th><th data-field="why">Why</th><th data-field="side">Side</th><th data-field="entry">Entry</th><th data-field="stop">Stop</th><th data-field="target">Target</th><th data-field="exit">Exit</th><th data-field="result">Result</th><th data-field="pnl">P&amp;L</th><th data-field="total">Running total</th></tr></thead>
+        <tbody data-draw="led-rows"></tbody>
+      </table>
+    </div>
   </section>
 
+  <h1 id="r7-title" style="margin-top:24px">Round 7: four ideas tested</h1>
+  <p class="lead" id="r7-lead">Round 7 tested four ideas, each picked on 2019 to 2022 and then checked on 2023 to 2026. One is kept. On days when the 9:30 to 9:45 range is too big for the account, A now trades anyway: the stop is cut to the $300 limit (150 points on 1 MNQ) and the target stays at two ranges, instead of skipping the day. That brought trading back to most days and made <b data-draw="r7-net" data-source="r7_range" data-field="net_2023_26" data-where="key=same entry, stop cut to the limit, target 2 ranges">—</b> on 2023 to 2026, against <b data-draw="r7-net0" data-source="r7_range" data-field="net_2023_26" data-where="key=skip the day (current)">—</b> before. On the Lucid 25K it passes fewer evaluations (<b data-draw="r7-pass" data-source="r7_range" data-field="pass_2023_26" data-where="key=same entry, stop cut to the limit, target 2 ranges">—</b> against <b data-draw="r7-pass0" data-source="r7_range" data-field="pass_2023_26" data-where="key=skip the day (current)">—</b>) but the accounts that pass get paid more, so each evaluation was worth more on every Flex, Pro and Daily plan. The catch: of evaluations started in the last 12 months, only <b data-draw="r7-pass12" data-source="r7_range" data-field="pass_last12" data-where="key=same entry, stop cut to the limit, target 2 ranges">—</b> passed with it, because each of the extra trades risks the full $300 and the market has been choppy. News-day filters, order flow and extra markets did not earn a place.</p>
+  <section class="card full" id="r7-range-card" data-embeddable>
+    <h2>Range too big: what to do instead of skipping</h2>
+    <div class="scroll">
+      <table data-source="r7_range" data-row-key="key">
+        <thead><tr><th data-field="version">Version</th><th data-field="picked"></th><th data-field="big_trades_2019_22">Big-range trades 2019–22</th><th data-field="avg_r_big_2019_22">Avg result on those days, 2019–22</th><th data-field="avg_r_big_2023_26">Same, 2023–26</th><th data-field="pf_2023_26">PF 2023–26</th><th data-field="net_2023_26">Net 2023–26</th><th data-field="dd_2023_26">Worst dip</th><th data-field="net_last12">Net, last 12 months</th><th data-field="last_month_trades">Trades, last month</th><th data-field="last_month_net">Net, last month</th><th data-field="pass_2023_26">25K pass</th><th data-field="pass_last12">25K pass, last 12 months</th><th data-field="value_2023_26">25K value per eval</th></tr></thead>
+        <tbody data-draw="r7-range-rows"></tbody>
+      </table>
+    </div>
+    <p class="note">1 MNQ. "Avg result" is per trade on the days the old rule skipped, in units of the amount risked (+0.35 means you made 35% of your risk on average). In 2019 to 2022 NQ was so cheap that $300 never got in the way, so that period was judged with the limit scaled to its daily swings (0.39 of the average daily range, which is what 150 points has been in the last 12 months). The pick was made on 2019 to 2022 only. Last month (Nov 11 to Dec 10) the kept version traded Nov 11 (−$302), Nov 13 (+$812), Nov 17 (+$598) and Dec 3 (+$321): +$1,429, but a fresh 25K would not have passed yet, because the best day ($812) is more than 40% of the profit (the consistency rule).</p>
+  </section>
+  <section class="card full" id="r7-plans-chart-card" data-embeddable>
+    <h2>Value per evaluation, current rule vs round 7 (2023 to 2026)</h2>
+    <div class="legend" data-draw="r7-plans-legend"></div>
+    <div class="chart tall" data-draw="r7-plans-chart" data-source="r7_plans"></div>
+    <p class="note">Average paid out to you per evaluation bought, minus the fee. MNQ, 1 micro per $1,000 of max loss. Round 7 passes fewer evaluations on every plan, but the accounts that pass get paid much more, so it comes out ahead on every Flex, Pro and Daily plan (Direct, which has no evaluation, is about the same). Daily 50K and Flex 50K give the most per dollar of fee.</p>
+  </section>
+  <section class="card full" id="r7-plans-table-card" data-embeddable>
+    <h2>Every plan with round 7</h2>
+    <div class="scroll">
+      <table data-source="r7_plans" data-row-key="key">
+        <thead><tr><th data-field="setup">Setup</th><th data-field="plan">Plan</th><th data-field="contracts">Micros each</th><th data-field="fee">Fee</th><th data-field="t_pass">Pass</th><th data-field="t_days_to_pass">Days to pass</th><th data-field="t_paid_if_pass">Paid if passed</th><th data-field="t_got_paid">Evals that got paid</th><th data-field="t_ev">Value per eval</th><th data-field="t_ev_per_fee">Per $1 of fee</th><th data-field="r_pass">Pass, last 12 months</th><th data-field="r_ev">Value, last 12 months</th></tr></thead>
+        <tbody data-draw="r7-plans-rows"></tbody>
+      </table>
+    </div>
+    <p class="note">2023 to 2026 starts unless marked. Half and double size were also run and did worse, as in round 6. For evaluations started in the last 12 months every setup was close to break-even: the June to October 2026 losing stretch is still inside that window.</p>
+  </section>
+  <section class="card full" id="r7-news-card" data-embeddable>
+    <h2>News days: skip them or not?</h2>
+    <div class="scroll">
+      <table data-source="r7_news" data-row-key="key">
+        <thead><tr><th data-field="filter">Filter</th><th data-field="kept">Passed 2019–22 check</th><th data-field="trades_2019_22">Trades 2019–22</th><th data-field="pf_2019_22">PF 2019–22</th><th data-field="pf_2023_26">PF 2023–26</th><th data-field="pf_last12">PF last 12 months</th><th data-field="net_2023_26">Net 2023–26</th><th data-field="net_last12">Net, last 12 months</th><th data-field="pass_2023_26">25K pass</th></tr></thead>
+        <tbody data-draw="r7-news-rows"></tbody>
+      </table>
+    </div>
+    <p class="note">Real release dates: CPI and jobs report from the BLS archive (including the late-2025 shutdown delays), Fed decision days, and the morning after AAPL, MSFT, NVDA, AMZN, GOOGL, META, TSLA, AVGO or NFLX reported. No skip helped on 2019 to 2022. Big tech earnings mornings were some of the best days for the breakout. Skipping CPI days looked good in the last 12 months but failed the 2019 to 2022 check, so it stays on the watch list.</p>
+  </section>
+  <section class="card full" id="r7-flow-card" data-embeddable>
+    <h2>Order flow: does buying vs selling at the breakout help?</h2>
+    <div class="scroll">
+      <table data-source="r7_flow" data-row-key="key">
+        <thead><tr><th data-field="filter">Only trade when…</th><th data-field="kept">Passed 2019–22 check</th><th data-field="trades_2019_22">Trades 2019–22</th><th data-field="win_2019_22">Win rate 2019–22</th><th data-field="pf_2019_22">PF 2019–22</th><th data-field="pf_2023_26">PF 2023–26</th><th data-field="pf_last12">PF last 12 months</th><th data-field="net_2023_26">Net 2023–26</th><th data-field="net_last12">Net, last 12 months</th><th data-field="pass_2023_26">25K pass</th><th data-field="value_2023_26">25K value per eval</th></tr></thead>
+        <tbody data-draw="r7-flow-rows"></tbody>
+      </table>
+    </div>
+    <p class="note">Every NQ trade in the 10 minutes around all 525 breakouts (2019 to 2026), with who was the aggressor: buyers lifting the offer or sellers hitting the bid (about $17 of Databento data). Large trades on our side passed the 2019 to 2022 check, but on 2023 to 2026 it lowered the profit factor and made less money and less per evaluation, and it would need paid order-flow tools to run live, so it is not used. Most breakout bars already have more buying than selling in the breakout direction, which is why it adds little.</p>
+  </section>
+  <section class="card full" id="r7-markets-card" data-embeddable>
+    <h2>More markets: NQ, S&amp;P (ES) and gold</h2>
+    <div class="scroll">
+      <table data-source="r7_markets" data-row-key="key">
+        <thead><tr><th data-field="market">Market</th><th data-field="included">Passed 2019–22 check</th><th data-field="pf_2019_22">PF 2019–22</th><th data-field="pf_2023_26">PF 2023–26</th><th data-field="pf_last12">PF last 12 months</th><th data-field="net_2023_26">Net 2023–26</th><th data-field="dd_2023_26">Worst dip</th><th data-field="net_last12">Net, last 12 months</th><th data-field="last_month_net">Net, last month</th><th data-field="risk">Avg risk per trade</th></tr></thead>
+        <tbody data-draw="r7-markets-rows"></tbody>
+      </table>
+    </div>
+    <h3>Trading them together</h3>
+    <div class="scroll">
+      <table data-source="r7_combos" data-row-key="key">
+        <thead><tr><th data-field="combo">Markets</th><th data-field="test_net">Net 2023–26</th><th data-field="test_max_dd">Worst dip</th><th data-field="test_losing_months">Losing months</th><th data-field="last12_net">Net, last 12 months</th><th data-field="flex25_test_pass">25K pass</th><th data-field="flex25_test_ev">25K value per eval</th><th data-field="flex25_last12_pass">25K pass, last 12 months</th><th data-field="flex50_test_pass">50K pass</th><th data-field="flex50_test_ev">50K value per eval</th></tr></thead>
+        <tbody data-draw="r7-combos-rows"></tbody>
+      </table>
+    </div>
+    <p class="note">1 contract of each (MNQ $2, MES $5, MGC $10 a point), each trade capped at $300, one $600 daily loss limit for the account. Gold passed the 2019 to 2022 check and its days barely move with NQ's, so NQ plus gold made more and passed more of the recent evaluations, but over 2023 to 2026 it got paid far less per evaluation: two trades a day is a lot for a $1,000 loss limit, and gold had a weak 2023 to 2024. ES lost money in 2019 to 2022 again.</p>
+  </section>
+
+  <p class="lead" id="r5-lead">Round 5 answer for the Lucid 25K: trade A on <b>1 micro (MNQ)</b> with two extra skips. Skip the day if the 9:30 to 9:45 candle went against the trend, and skip it if that range is wider than 150 points, because NQ's swings have doubled since 2023 while the account's $1,000 loss limit has not. Win rate stays near half (<b data-draw="r5-wr" data-source="r5_versions" data-field="win_rate_2023_26" data-where="key=cap">—</b> on 2023 to 2026); the edge is that winners are about twice the size of losers. With both skips, <b data-draw="r5-pass" data-source="r5_versions" data-field="lucid_pass_2023_26" data-where="key=cap">—</b> of evaluations passed on 2023 to 2026, and <b data-draw="r5-pass12" data-source="r5_versions" data-field="lucid_pass_last12" data-where="key=cap">—</b> of those started in the last 12 months, against <b data-draw="r5-pass12-old" data-source="r5_versions" data-field="lucid_pass_last12" data-where="key=r4">—</b> without them.</p>
+
+  <section class="card full" id="plan-card" data-embeddable>
+    <h2>The pick for Lucid 25K and how to trade it</h2>
+    <ol class="plan">
+      <li><b>Before 9:30 ET, two checks.</b> Trend: if yesterday's 4:00 pm close was above its 20-day average, longs only today; below, shorts only. Wild day: if yesterday's 9:30 to 4:00 range was more than 1.3 times its 20-day average, no trade today. The signal table and the TradingView script show both.</li>
+      <li><b>At 9:45, mark the 9:30 to 9:45 high and low.</b> No trade if that 15-minute candle went against the trend (red on a long day, green on a short day), or if the range is wider than 150 points (the stop would be more than $300 away).</li>
+      <li><b>From 9:50 to 11:00, watch each 5-minute close.</b> The first close outside the range decides. On the trend side: buy (or sell) 1 MNQ at market right away. On the other side: no trade today. Nothing by 11:00: no trade today.</li>
+      <li><b>Send it as a bracket order.</b> Stop one range-width from your entry, target two range-widths away. If neither is hit, close at 4:00 pm ET. One trade a day, never add to it, never re-enter.</li>
+      <li><b>Paper trade it first for 4 to 6 weeks</b> with the signal table or the TradingView alert, and write down each fill. Then one 25K evaluation. Expect about one in three to fail.</li>
+      <li><b>Automation is optional.</b> Lucid allows bots and copiers, and you are responsible for their mistakes. Options in order: alerts only (you click), a TradingView alert sent by webhook to a service that places the bracket, or the NinjaTrader strategy draft. Run any bot on a simulator first.</li>
+    </ol>
+  </section>
+
+
+  <h1 id="plans-title" style="margin-top:32px">Which Lucid account</h1>
+  <p class="lead" id="plans-lead">Every Lucid plan was simulated with strategy A on MNQ, sized at 1 contract per $1,000 of max loss, from an evaluation started on every trading day of 2023 to 2026, then up to a year funded under that plan's payout rules. Flex 50K with 2 micros was the best value: each $88.90 evaluation was worth <b data-draw="pl-50" data-source="plans" data-field="t_ev" data-where="key=MNQ|Flex|50|standard">—</b> on average, <b data-draw="pl-50x" data-source="plans" data-field="t_ev_per_fee" data-where="key=MNQ|Flex|50|standard">—</b> times its fee, with <b data-draw="pl-50p" data-source="plans" data-field="t_pass" data-where="key=MNQ|Flex|50|standard">—</b> passing. Flex 150K was worth the most in dollars (<b data-draw="pl-150" data-source="plans" data-field="t_ev" data-where="key=MNQ|Flex|150|standard">—</b>) but costs $226 and takes about seven months to pass. Pro holds back a payout buffer and Direct costs too much, so both trail. Half or double the size did worse on every plan.</p>
+  <section class="card full" id="plans-chart-card" data-embeddable>
+    <h2>Value per evaluation, 2023 to 2026</h2>
+    <div class="legend" data-draw="pl-legend"></div>
+    <div class="chart tall" data-draw="pl-chart" data-source="plans"></div>
+    <p class="note">Average paid out to you per evaluation bought, minus the fee. MNQ, 1 micro per $1,000 of max loss, skipping trades that risk more than 30% of max loss.</p>
+  </section>
+  <section class="card full" id="plans-table-card" data-embeddable>
+    <h2>Every plan, side by side</h2>
+    <div class="scroll">
+      <table data-source="plans" data-row-key="key">
+        <thead><tr><th data-field="plan">Plan</th><th data-field="contracts">Micros</th><th data-field="fee">Fee</th><th data-field="t_pass">Pass</th><th data-field="t_fail">Fail</th><th data-field="t_days_to_pass">Days to pass</th><th data-field="t_paid_if_pass">Paid if passed</th><th data-field="t_got_paid">Evals that got paid</th><th data-field="t_blown_before_payout">Funded, blown before a payout</th><th data-field="t_ev">Value per eval</th><th data-field="t_ev_per_fee">Value per $1 of fee</th><th data-field="r_pass">Pass, last 12 months</th></tr></thead>
+        <tbody data-draw="pl-rows"></tbody>
+      </table>
+    </div>
+    <p class="note">2023 to 2026 starts unless marked. Direct has no evaluation, so it always "passes". In the last 12 months about half of evaluations passed on every plan, and the accounts that passed then hit the losing stretch from June to October 2026, so almost none were paid before the data ends. Assumed rules: max loss trails the end-of-day high and locks at start + $100; Flex pays 50% of profit up to $1,000/$2,000/$2,500/$3,000 after 5 days of $100/$150/$200/$250+; Pro pays only above start + max loss + $100, with a 35% consistency rule; Daily pays anything above that buffer daily but trails intraday when funded; Direct needs a profit goal per payout and a 20% consistency rule.</p>
+  </section>
+  <section class="card full" id="mes-card" data-embeddable>
+    <h2>Nasdaq (MNQ) or S&amp;P 500 (MES)?</h2>
+    <div class="scroll">
+      <table data-source="plans_markets" data-row-key="key">
+        <thead><tr><th data-field="market">Market</th><th data-field="version">Rules</th><th data-field="disc_pf">PF 2019–22</th><th data-field="test_pf">PF 2023–26</th><th data-field="last12_pf">PF last 12 months</th><th data-field="last12_trades">Trades, last 12 months</th><th data-field="last12_net">Net, last 12 months</th><th data-field="last12_max_dd">Worst dip</th><th data-field="median_risk_last12">Typical risk per trade</th></tr></thead>
+        <tbody data-draw="mes-rows"></tbody>
+      </table>
+    </div>
+    <p class="note">1 contract. MES uses ES prices ($5 a point). The same rules lost money on the S&amp;P in 2019 to 2022 and only worked from 2023, so MES is not a proven replacement, even though its last 12 months were smooth and it traded 6 times in the last month against once for MNQ.</p>
+  </section>
+
+  <h1 id="lm-title" style="margin-top:32px">Last month, replayed on a fresh 25K</h1>
+  <p class="lead" id="lm-lead">From November 11 to December 10, the final rules would have taken <b data-draw="lm-trades" data-source="last_month_summary" data-field="trades" data-where="key=summary">—</b> trade and made <b data-draw="lm-net" data-source="last_month_summary" data-field="net" data-where="key=summary">—</b>, leaving the evaluation <b data-draw="lm-left" data-source="last_month_summary" data-field="to_target" data-where="key=summary">—</b> short of the $1,250 target and never near the $1,000 loss line. The 150-point cap skipped most days, because NQ's opening ranges have been huge. The round 4 rule, without the two new skips, would have made <b data-draw="lm-r4" data-source="last_month_summary" data-field="r4_net" data-where="key=summary">—</b>, but with $300 to $890 at risk on each trade.</p>
+  <section class="card full" id="lm-card" data-embeddable>
+    <h2>Day by day, 1 MNQ</h2>
+    <div class="scroll">
+      <table class="text" data-source="last_month" data-row-key="key">
+        <thead><tr><th data-field="date">Day</th><th data-field="trend">Trend</th><th data-field="yesterday">Yesterday</th><th data-field="range_pts">9:30–9:45 range (pts)</th><th data-field="candle">Candle</th><th data-field="decision">Decision</th><th data-field="why">Why</th><th data-field="entry">Entry</th><th data-field="stop">Stop</th><th data-field="target">Target</th><th data-field="result">Result</th><th data-field="pnl">P&amp;L</th><th data-field="balance">Balance</th><th data-field="floor">Max-loss line</th><th data-field="r4_pnl">Round 4 rule</th></tr></thead>
+        <tbody data-draw="lm-rows"></tbody>
+      </table>
+    </div>
+    <p class="note">Databento 1-minute prices; December 10 only to 3:19 pm, which matters only for the round 4 column. November 26 (Thanksgiving) and the November 27 half day had no trade. P&amp;L is after $2.50 of costs. The evaluation passes at a $1,250 balance once no single day is more than 40% of the profit; it fails if the balance touches the max-loss line.</p>
+  </section>
+
+  <h1 id="r5-title" style="margin-top:32px">Round 5: making A better</h1>
+  <p class="sub">Every change was judged on 2019 to 2022 first, then scored once on 2023 to 2026 and on the last 12 months. 1 MNQ, after costs, with Lucid's daily loss limit applied.</p>
+
+  <section class="card full" id="r5-versions-card" data-embeddable>
+    <h2>Three versions of A</h2>
+    <div class="scroll">
+      <table data-source="r5_versions" data-row-key="key">
+        <thead><tr><th data-field="version">Version</th><th data-field="pf_2019_22">PF 2019–22</th><th data-field="pf_2023_26">PF 2023–26</th><th data-field="pf_last12">PF last 12 months</th><th data-field="win_rate_last12">Win rate, last 12 months</th><th data-field="trades_last12">Trades</th><th data-field="net_last12">Net</th><th data-field="worst_dip_last12">Worst dip</th><th data-field="lucid_pass_2023_26">Lucid pass 2023–26</th><th data-field="lucid_value_2023_26">Value per eval 2023–26</th><th data-field="lucid_pass_last12">Pass, evals started in last 12 months</th></tr></thead>
+        <tbody data-draw="r5-versions-rows"></tbody>
+      </table>
+    </div>
+    <p class="note">PF is profit factor: dollars won per dollar lost. Value per evaluation counts the $53.20 fee and payouts from the funded account. The 150-point cap earns less once funded but passes far more often in today's market, which is what matters on a $1,000 loss limit.</p>
+  </section>
+
+  <section class="card full" id="r5-equity-card" data-embeddable>
+    <h2>Running total, last 12 months</h2>
+    <div class="legend" data-draw="r5-legend"></div>
+    <div class="chart" data-draw="r5-equity" data-source="r5_equity"></div>
+    <p class="note">The cap gives up some big November winners but keeps the worst dip much smaller, which is what keeps a 25K account alive.</p>
+  </section>
+
+  <div class="grid2">
+    <section class="card" id="r5-risk-card" data-embeddable>
+      <h2>Why the cap: NQ's swings have doubled</h2>
+      <div class="chart" data-draw="r5-risk" data-source="r5_risk_by_year"></div>
+      <p class="note">Typical stop distance for A on 1 MNQ, by year. The line is $300. Lucid 25K's $1,000 loss limit is about three of today's typical losses.</p>
+    </section>
+    <section class="card" id="r5-sizing-card" data-embeddable>
+      <h2>How much to trade</h2>
+      <div class="scroll">
+        <table data-source="r5_sizing" data-row-key="key">
+          <thead><tr><th data-field="size">Size</th><th data-field="value_2019_22">Value per eval 2019–22</th><th data-field="pass_2023_26">Pass 2023–26</th><th data-field="value_2023_26">Value 2023–26</th><th data-field="pass_last12">Pass, last 12 months</th></tr></thead>
+          <tbody data-draw="r5-sizing-rows"></tbody>
+        </table>
+      </div>
+      <p class="note">Final rule with both skips. One micro was best on 2019 to 2022 and stayed best after. Two micros fail far more evaluations. Sizing by a fixed dollar risk skips most of today's trades.</p>
+    </section>
+  </div>
+
+  <section class="card full" id="r5-tests-card" data-embeddable>
+    <h2>Everything tried to raise the win rate</h2>
+    <div class="scroll">
+      <table data-source="r5_tests" data-row-key="key">
+        <thead><tr><th data-field="group">What</th><th data-field="change">Change</th><th data-field="verdict">Verdict</th><th data-field="pf_2019_22">PF 2019–22</th><th data-field="pf_2023_26">PF 2023–26</th><th data-field="pf_last12">PF last 12 months</th><th data-field="win_rate_2023_26">Win rate 2023–26</th><th data-field="net_2023_26">Net 2023–26</th></tr></thead>
+        <tbody data-draw="r5-tests-rows"></tbody>
+      </table>
+    </div>
+    <p class="note">Each line changes one thing from the round 4 rule (5-minute close entry, stop 1 range, target 2 ranges, exit 4 pm, wild-day skip: PF 1.45 on 2019–22, 1.49 on 2023–26, win rate 49%). A smaller target raises the win rate to 57% but cuts profit by 40%. Moving the stop to entry drops it to 41%. The breakout also clearing the overnight high or low looked great on 2023–26 but was worse on 2019–22, so adopting it now would be hindsight; it is on the watch list.</p>
+  </section>
+
+  <h1 id="last12-title" style="margin-top:32px">Last 12 months, day by day</h1>
+  <p class="sub">December 10, 2025 to December 9, 2026. Each strategy on 1 micro (MNQ), after commissions and slippage, with Lucid's daily loss limit applied.</p>
+  <p class="lead" id="takeaway">Over the last 12 months on 1 micro each, the 9:00 to 11:00 breakout (B) made <b data-draw="lead-b-net" data-source="last12_summary" data-field="net" data-where="key=B">—</b> with the smallest dips (worst <b data-draw="lead-b-dd" data-source="last12_summary" data-field="max_dd" data-where="key=B">—</b>), and the 9:30 breakout (A) made <b data-draw="lead-a-net" data-source="last12_summary" data-field="net" data-where="key=A">—</b> but dipped as far as <b data-draw="lead-a-dd" data-source="last12_summary" data-field="max_dd" data-where="key=A">—</b>. B is the steadier strategy. On Lucid, though, what counts is passing and getting paid, and a failed evaluation only costs the fee. There A wins: with one fix (skip the day after a wild day), each evaluation was worth <b data-draw="lead-a-ev" data-source="lucid_1mnq" data-field="ev_per_eval" data-where="key=A|fix">—</b> on average over 2023 to 2026, against <b data-draw="lead-b-ev" data-source="lucid_1mnq" data-field="ev_per_eval" data-where="key=B|base">—</b> for B. That was round 4; round 5 above adds two skips to A.</p>
+
+  <div class="grid" id="last12-kpis">
+    <section class="card" id="kpi-a" data-embeddable>
+      <div class="kpi-label">A: 9:30 open breakout</div>
+      <div class="kpi" data-draw="k-a-net" data-source="last12_summary" data-field="net" data-where="key=A">—</div>
+      <p class="note">Profit factor <b data-draw="k-a-pf" data-source="last12_summary" data-field="profit_factor" data-where="key=A">—</b>, worst dip <b data-draw="k-a-dd" data-source="last12_summary" data-field="max_dd" data-where="key=A">—</b></p>
+    </section>
+    <section class="card" id="kpi-b" data-embeddable>
+      <div class="kpi-label">B: 9:00 to 11:00 breakout</div>
+      <div class="kpi" data-draw="k-b-net" data-source="last12_summary" data-field="net" data-where="key=B">—</div>
+      <p class="note">Profit factor <b data-draw="k-b-pf" data-source="last12_summary" data-field="profit_factor" data-where="key=B">—</b>, worst dip <b data-draw="k-b-dd" data-source="last12_summary" data-field="max_dd" data-where="key=B">—</b></p>
+    </section>
+    <section class="card" id="kpi-c" data-embeddable>
+      <div class="kpi-label">C: Noise-area momentum</div>
+      <div class="kpi" data-draw="k-c-net" data-source="last12_summary" data-field="net" data-where="key=C">—</div>
+      <p class="note">Profit factor <b data-draw="k-c-pf" data-source="last12_summary" data-field="profit_factor" data-where="key=C">—</b>, worst dip <b data-draw="k-c-dd" data-source="last12_summary" data-field="max_dd" data-where="key=C">—</b></p>
+    </section>
+  </div>
+
+  <section class="card full" id="l12-equity-card" data-embeddable>
+    <h2>Running total</h2>
+    <div class="legend" data-draw="l12-legend"></div>
+    <div class="chart" data-draw="l12-equity" data-source="last12_daily"></div>
+    <p class="note">Cumulative profit and loss on 1 MNQ per strategy. Point at the chart to read a day.</p>
+  </section>
+
+  <section class="card full" id="l12-bars-card" data-embeddable>
+    <h2>Every day's result</h2>
+    <div class="seg" id="day-seg" role="group" aria-label="Strategy"><button type="button" data-k="A" aria-pressed="true">A: 9:30 breakout</button><button type="button" data-k="B" aria-pressed="false">B: 9 to 11 breakout</button><button type="button" data-k="C" aria-pressed="false">C: Noise-area</button></div>
+    <div class="chart" data-draw="l12-bars" data-source="last12_daily"></div>
+    <p class="note">One bar per trading day: green made money, red lost. Days with no bar had no trade. Point at a bar to see the trade.</p>
+  </section>
+
+  <section class="card full" id="l12-months-card" data-embeddable>
+    <h2>Month by month</h2>
+    <div class="scroll" data-draw="l12-months" data-source="last12_monthly" style="min-height:120px"></div>
+    <p class="note">Net per calendar month on 1 MNQ. The first and last months are partial. November 2026 carried most of A's and C's year; B's gains were spread more evenly.</p>
+  </section>
+
+  <section class="card full" id="l12-summary-card" data-embeddable>
+    <h2>Scorecard</h2>
+    <div class="scroll">
+      <table class="num2" data-source="last12_summary" data-row-key="key">
+        <thead><tr><th data-field="strategy">Strategy</th><th data-field="net">Net</th><th data-field="trades">Trades</th><th data-field="win_rate">Winning trades</th><th data-field="profit_factor">Profit factor</th><th data-field="max_dd">Worst dip</th><th data-field="best_day">Best day</th><th data-field="worst_day">Worst day</th><th data-field="months_up">Months up</th><th data-field="test_pf">Profit factor 2023–26</th></tr></thead>
+        <tbody data-draw="l12-summary-rows"></tbody>
+      </table>
+    </div>
+    <p class="note">Profit factor = dollars won per dollar lost; above 1.0 makes money. Worst dip = the biggest fall from a high point. Months up counts the months that made money.</p>
+    <details id="l12-log">
+      <summary>Every trading day</summary>
+      <div class="scroll" style="margin-top:8px; max-height:420px; overflow-y:auto">
+        <table class="log" data-source="last12_daily" data-row-key="date">
+          <thead><tr><th data-field="date">Date</th><th data-field="A">A</th><th data-field="A_note">A trade</th><th data-field="B">B</th><th data-field="B_note">B trade</th><th data-field="C">C</th><th data-field="C_note">C trades</th></tr></thead>
+          <tbody data-draw="l12-log-rows"></tbody>
+        </table>
+      </div>
+      <p class="note">Only days on which at least one strategy traded. A trade note reads: direction and entry time, then how it ended (stop, target, time = closed at 4 pm, or the daily loss limit) and when.</p>
+    </details>
+  </section>
+
+  <h1 id="hurts-title" style="margin-top:32px">What hurts each strategy</h1>
+  <section class="card full" id="hurts-card" data-embeddable>
+    <h2>What we found</h2>
+    <ul class="finds">
+      <li><b>The day after a wild day.</b> When yesterday's range was much bigger than normal, all three did worse the next day, in both the old and the unseen years. Big days tend to be followed by choppy ones, where breakouts fail. Skipping those days was the fix that helped A and C most. It did not help B on the unseen years, so B keeps only its other filters.</li>
+      <li><b>Quiet markets hurt B.</b> When the VIX (the market's fear gauge) was below 15, B lost money in both periods, so B skips those days.</li>
+      <li><b>Fed announcement days.</b> The 2 pm news whipsaws trades that are still open. B skips them. For A and C, skipping them made no real difference.</li>
+      <li><b>A's deep dips come from losing streaks.</b> A wins fewer than half its trades and makes up for it with targets twice the size of its stop, so runs of several stopped trades in a row are normal for it.</li>
+      <li><b>One month did a lot of the work.</b> Most of A's and C's 12-month profit came in November 2026.</li>
+      <li><b>What did not help:</b> different profit targets, trailing stops, taking partial profits, or skipping 8:30 news days or particular weekdays. Those patterns flipped between the old and the unseen years.</li>
+      <li><b>A caveat.</b> The wild-day pattern was spotted while looking at both periods together, so it is not fully blind. Paper trading is the real test.</li>
+    </ul>
+  </section>
+
+  <section class="card full" id="fixes-card" data-embeddable>
+    <h2>Fixes tested</h2>
+    <div class="scroll">
+      <table data-source="fixes" data-row-key="key">
+        <thead><tr><th data-field="strategy">Strategy</th><th data-field="fix">Fix</th><th data-field="kept_on_2019_22">Passed on 2019–22?</th><th data-field="disc_pf">Profit factor 2019–22</th><th data-field="test_pf">2023–26</th><th data-field="last12_pf">Last 12 months</th><th data-field="last12_net">Net, last 12 months</th><th data-field="last12_max_dd">Worst dip, last 12 months</th></tr></thead>
+        <tbody data-draw="fixes-rows"></tbody>
+      </table>
+    </div>
+    <p class="note">1 MNQ. Each fix was judged on 2019 to 2022 first (kept if the profit factor rose without losing more than a fifth of the profit), then scored on the years it had not seen.</p>
+  </section>
+
+  <h1 id="lucid-title" style="margin-top:32px">Lucid Trading 25K Flex</h1>
+  <section class="card full" id="lucid-rules" data-embeddable>
+    <h2>The rules we simulate</h2>
+    <div class="rules">
+      <div><b>$1,250</b>Profit target</div>
+      <div><b>$600</b>Daily loss limit (trading stops for the day)</div>
+      <div><b>$1,000</b>Max loss, trails the end-of-day high</div>
+      <div><b>40%</b>Consistency: no day over 40% of profit</div>
+      <div><b>20 micros</b>Max size (or 2 minis)</div>
+      <div><b>$53.20</b>Evaluation fee</div>
+    </div>
+    <p class="note">Funded phase as published by Lucid: $1,000 trailing loss that locks at +$100, payouts after 5 days of +$100, up to 50% of profit and $1,000 per payout, 90% to you, up to 5 payouts modelled. Check lucidtrading.com before relying on these.</p>
+  </section>
+
+  <section class="card full" id="lucid-1mnq-card" data-embeddable>
+    <h2>Which strategy suits Lucid best, at 1 micro</h2>
+    <div class="scroll">
+      <table data-source="lucid_1mnq" data-row-key="key">
+        <thead><tr><th data-field="strategy">Strategy</th><th data-field="version">Version</th><th data-field="pass">Passed</th><th data-field="fail">Failed</th><th data-field="median_days_to_pass">Median trading days to pass</th><th data-field="avg_payout_if_pass">Paid out if passed</th><th data-field="ev_per_eval">Value per evaluation</th></tr></thead>
+        <tbody data-draw="lucid-1mnq-rows"></tbody>
+      </table>
+    </div>
+    <p class="note">An evaluation started on every trading day of 2023 to 2026, followed through the funded phase. Value per evaluation = chance of passing × average payouts received − the $53.20 fee. B passes often enough but rarely gets paid: it trades only a few days a week, so it struggles to string together the five $100 days a payout needs.</p>
+  </section>
+
+  <section class="card full" id="lucid-replay-card" data-embeddable>
+    <h2>Back to back, one account after another</h2>
+    <div class="scroll">
+      <table data-source="lucid_replay" data-row-key="key">
+        <thead><tr><th data-field="strategy">Strategy</th><th data-field="period">Period</th><th data-field="evals_bought">Evaluations bought</th><th data-field="passed">Passed</th><th data-field="fees">Fees</th><th data-field="paid_out">Paid out</th><th data-field="net">Net</th></tr></thead>
+        <tbody data-draw="lucid-replay-rows"></tbody>
+      </table>
+    </div>
+    <p class="note">1 MNQ. Buy an evaluation; if it fails, buy another the next day; if it passes, trade the funded account until it is lost, then start again. This is one path through history, so luck matters a lot; the table above, with a start on every day, is the fairer comparison.</p>
+  </section>
+
+  <section class="card full" id="lucid-ev-card" data-embeddable>
+    <h2>Value per evaluation if you size by risk instead</h2>
+    <div class="seg" id="vix-seg" role="group" aria-label="VIX filter"><button type="button" data-vix="Any VIX" aria-pressed="true">Any VIX</button><button type="button" data-vix="VIX 15+" aria-pressed="false">Only when VIX is 15+</button></div>
+    <div class="legend" data-draw="lucid-legend"></div>
+    <div class="chart" data-draw="lucid-ev" data-source="zoo_lucid"></div>
+    <p class="note">Each trade sized so that hitting its stop loses about the dollar amount on the axis (trades too wide for even 1 micro are skipped). 2023 to 2026. Even a losing strategy passes now and then by luck, so compare the lines with each other, not with zero.</p>
+  </section>
+
+  <section class="card full" id="lucid-table-card" data-embeddable>
+    <h2>Risk-sized Lucid results for the three strategies</h2>
+    <div class="scroll">
+      <table data-source="zoo_lucid" data-row-key="key">
+        <thead><tr><th data-field="strategy">Strategy</th><th data-field="vix_filter">Filter</th><th data-field="risk_per_trade">Risk per trade</th><th data-field="avg_micros">Avg micros</th><th data-field="pass">Pass</th><th data-field="fail">Fail</th><th data-field="median_days_to_pass">Median days to pass</th><th data-field="avg_payout_if_pass">Payouts if passed</th><th data-field="ev_per_eval">Value per eval</th></tr></thead>
+        <tbody data-draw="lucid-rows"></tbody>
+      </table>
+    </div>
+    <p class="note">These use each strategy's settings from the 2019 to 2022 pick, without the newer filters. With only $1,000 of room, risking much more than about $250 a trade fails most evaluations.</p>
+  </section>
+
+  <h1 id="zoo-title" style="margin-top:32px">All 10 strategies, 2019 to 2026</h1>
+  <p class="lead" id="zoo-lead">Settings were picked on 2019 to 2022 only, then scored on 2023 to 2026. Noise-area momentum had a profit factor of <b data-draw="lead-noise" data-source="zoo_league" data-field="test_pf" data-where="key=Noise-area momentum">—</b> on the unseen years, the 9:30 breakout <b data-draw="lead-930" data-source="zoo_league" data-field="test_pf" data-where="key=ORB 9:30 open">—</b> and the 9:00 to 11:00 breakout <b data-draw="lead-911" data-source="zoo_league" data-field="test_pf" data-where="key=ORB 9-11am">—</b>. The three ICT setups and the rest did not beat costs; the ICT Silver Bullet came in at <b data-draw="lead-sb" data-source="zoo_league" data-field="test_pf" data-where="key=ICT Silver Bullet">—</b>.</p>
+
+  <section class="card full" id="league-card" data-embeddable>
+    <h2>Strategy league table</h2>
+    <div class="scroll">
+      <table data-source="zoo_league" data-row-key="key">
+        <thead><tr><th data-field="strategy">Strategy</th><th data-field="verdict">Verdict</th><th data-field="disc_pf">PF 2019–22 (picked here)</th><th data-field="test_pf">PF 2023–26 (unseen)</th><th data-field="recent_pf">PF 2025–26</th><th data-field="family_median_test_pf">PF 2023–26, all settings (median)</th><th data-field="test_net">Net 2023–26, 2 MNQ</th><th data-field="test_trades">Trades</th><th data-field="test_max_dd">Max DD</th></tr></thead>
+        <tbody data-draw="league-rows"></tbody>
+      </table>
+    </div>
+    <p class="note">PF = profit factor: dollars won per dollar lost, after costs. Above 1.0 makes money; 1.2+ is a usable intraday edge. "All settings" shows whether a strategy works broadly or only at one lucky setting.</p>
+  </section>
+
+  <section class="card full" id="configs-card" data-embeddable>
+    <h2>Every setting tried, on the unseen years</h2>
+    <div class="chart" data-draw="configs" data-source="zoo_configs"></div>
+    <p class="note">Each dot is one setting's profit factor on 2023 to 2026. The ringed dot is the setting chosen from 2019 to 2022. Dots left of the line lost money. A strategy whose dots sit mostly right of the line has a real edge; one with a single dot out there got lucky.</p>
+  </section>
+
+  <section class="card full" id="zoo-equity-card" data-embeddable>
+    <h2>Equity curves, 2019 to 2026</h2>
+    <div class="legend" data-draw="zoo-legend"></div>
+    <div class="chart tall" data-draw="zoo-equity" data-source="zoo_equity"></div>
+    <p class="note">Cumulative P&amp;L on 2 MNQ after commissions and slippage, using each strategy's chosen settings. The dashed line marks January 2023: everything to its right was never used to choose anything.</p>
+  </section>
+
+  <section class="card full" id="years-card" data-embeddable>
+    <h2>Net by year</h2>
+    <div class="scroll" data-draw="zoo-years" data-source="zoo_years" style="min-height:180px"></div>
+    <p class="note">Net $ per calendar year on 2 MNQ. 2026 runs to December 9.</p>
+  </section>
+
+  <details id="round2">
+    <summary>Round 2: filters and exits tested on the 9:00 to 11:00 breakout</summary>
+    <div class="scroll" style="margin-top:8px">
+      <table data-source="v2_ideas" data-row-key="idea">
+        <thead><tr><th data-field="idea">Idea</th><th data-field="kept">Verdict on 2019–2022</th><th data-field="disc_net">2019–22 net $</th><th data-field="disc_pf">2019–22 PF</th><th data-field="test_net">2023–26 net $</th><th data-field="test_pf">2023–26 PF</th></tr></thead>
+        <tbody data-draw="v2-ideas-rows"></tbody>
+      </table>
+    </div>
+  </details>
+
   <details id="notes">
-    <summary>How this was tested</summary>
+    <summary>How this was tested, and where the ideas came from</summary>
     <ul>
-      <li>Data: free Yahoo Finance NQ and gold futures hourly bars, July 2024 to December 2026. Hourly bars are coarse; 1-minute data would sharpen every number here.</li>
-      <li>Strategy: 2-hour opening range from 9:00 ET, enter on an hourly close outside it, stop half the range away, target 1x the risk, flat by 16:00 ET.</li>
-      <li>Costs: $1.50 per contract round trip plus 1 tick of slippage per side. If a stop and target fall in the same bar, the stop is assumed hit.</li>
-      <li>Settings were chosen on the first 45% of days only, preferring settings whose neighbours also worked, then scored once on the rest.</li>
+      <li>Data: Databento CME 1-minute NQ bars (front month, rolled on volume), January 2019 to December 9, 2026, and daily VIX closes. The daily signal uses Yahoo Finance prices, about 10 minutes delayed.</li>
+      <li>Each strategy is written as exact rules that only use information available at the moment of entry. ICT setups: a fair value gap is a 3-bar gap on 5-minute bars; a liquidity sweep is a run above the overnight or prior-day high (or below the low) followed by a 5-minute close back inside.</li>
+      <li>Noise-area momentum: draw a band around the day's open that is as wide as the market's usual move by that time of day (14-day average). Every half hour from 10:00, go with the market if price is outside the band, only in the 20-day trend direction, and get out when price comes back inside the band or crosses VWAP. Flat by 4 pm. From Zarattini, Aziz and Barbon, "Beat the Market" (Swiss Finance Institute, 2024).</li>
+      <li>Costs: $1.50 per micro round trip plus 1 tick of slippage each side. Limit orders fill only if price trades through by a tick. If a stop and target fall in the same minute, the stop counts.</li>
+      <li>Settings chosen on 2019 to 2022 only (best profit factor with at least 150 trades), then scored once on 2023 to 2026. Testing 10 strategies and 192 settings still raises the chance that a winner was lucky, which is why the "all settings" column matters.</li>
+      <li>Research read: <a href="https://www.sfi.ch/de/publications/n-24-97-beat-the-market-an-effective-intraday-momentum-strategy-for-s-p500-etf-spy">Beat the Market (SFI 24-97)</a>; <a href="https://papers.ssrn.com/abstract=4416622">Can Day Trading Really Be Profitable? (5-minute ORB)</a>; <a href="https://econpapers.repec.org/RePEc:eee:jfinec:v:129:y:2018:i:2:p:394-414">Market intraday momentum (Journal of Financial Economics, 2018)</a>; <a href="https://www.mql5.com/en/blogs/post/776235">an independent ORB replication on NQ</a>; <a href="https://www.proptradingvibes.com/blog/lucidflex-funded-account-rules">LucidFlex funded rules</a>.</li>
     </ul>
   </details>
 </div>
@@ -145,8 +452,8 @@
 <script>
   window.NQ = {
     usd: (v) => (v < 0 ? '-' : '') + '$' + d3.format(',.0f')(Math.abs(v)),
-    usdK: (v) => (v < 0 ? '-' : '') + '$' + d3.format('.3~s')(Math.abs(v)).replace('k', 'k'),
-    pct: d3.format('.1%'),
+    usdK: (v) => (v < 0 ? '-' : '') + '$' + d3.format('.3~s')(Math.abs(v)),
+    pct: d3.format('.0%'),
     parse: d3.utcParse('%Y-%m-%d'),
     fmtDate: d3.utcFormat('%b %-d, %Y'),
     row(id, key) { const s = dash.data(id); return s.status === 'ok' ? s.data.find((r) => r.key === key) : null; },
@@ -155,227 +462,443 @@
     place(el, t, x, y) { const w = el.clientWidth; t.hidden = false; const tw = t.offsetWidth; t.style.left = Math.max(0, Math.min(w - tw, x + 12)) + 'px'; t.style.top = Math.max(0, y - 30) + 'px'; },
     svg(el, h) { const w = el.clientWidth || 600; return d3.select(el).append('svg').attr('width', w).attr('height', h).attr('role', 'img'); },
     clear(el) { el.replaceChildren(); },
+    TOP: ['ORB 9:30 open', 'ORB 9-11am', 'Noise-area momentum'],
+    STRATS: ['ORB 9:30 open', 'ORB 9-11am', 'Noise-area momentum', '5-min ORB (paper)', 'Last-half-hour momentum', 'VWAP reversion', 'ICT liquidity sweep', 'Gap fade', 'ICT FVG killzone', 'ICT Silver Bullet'],
+    ABC: { A: 'ORB 9:30 open', B: 'ORB 9-11am', C: 'Noise-area momentum' },
+    color(s) { const i = NQ.TOP.indexOf(s); return i < 0 ? 'var(--color-fg-muted)' : dash.colors[i % dash.colors.length]; },
+    axisX(svg, x, h, m, ticks, fmt) { svg.append('g').attr('transform', `translate(0,${h - m.b})`).call(d3.axisBottom(x).ticks(ticks).tickFormat(fmt || null).tickSizeOuter(0)).call((g) => g.selectAll('line,.domain').style('stroke', 'var(--cds-chart-axis)')); },
+    axisY(svg, y, w, m, fmt) { svg.append('g').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickFormat(fmt || null).tickSize(-(w - m.l - m.r))).call((g) => g.select('.domain').remove()).call((g) => g.selectAll('line').style('stroke', 'var(--cds-chart-grid)')); },
+    legend(el, items) { el.replaceChildren(); for (const [label, col] of items) { const s = document.createElement('span'); s.textContent = label; s.style.setProperty('--sw', col); el.appendChild(s); } },
+    vix: 'Any VIX',
+    day: 'A',
   };
-  dash.calc('pnl_bins', {
-    title: 'Daily P&L buckets', description: 'Counts trading days in $100 buckets of daily P&L.',
-    inputs: ['equity'],
-    fn: (equity) => {
-      const m = new Map();
-      for (const r of equity) { const b = Math.floor(Number(r.pnl) / 100) * 100; m.set(b, (m.get(b) || 0) + 1); }
-      return [...m.entries()].sort((a, b) => a[0] - b[0]).map(([bucket, days]) => ({ bucket, days }));
-    },
-  });
 </script>
 
 <script>
-  // Text drawings
   const txt = (name, fn) => dash.draw(name, (el) => { const v = fn(); el.textContent = v == null ? '—' : v; });
-  const S = (key, f) => () => { const r = NQ.row('stats', key); return r ? f(r) : null; };
-  txt('oos-net', S('NQ only|out_of_sample', (r) => NQ.usd(+r.net)));
-  txt('oos-days', S('NQ only|out_of_sample', (r) => r.days));
-  txt('oos-pf', S('NQ only|out_of_sample', (r) => (+r.profit_factor).toFixed(2)));
-  txt('k-net', S('NQ only|no_stop', (r) => NQ.usd(+r.net)));
-  txt('k-oos', S('NQ only|out_of_sample', (r) => NQ.usd(+r.net)));
-  txt('k-sharpe', S('NQ only|out_of_sample', (r) => (+r.sharpe).toFixed(2)));
-  txt('k-win', S('NQ only|out_of_sample', (r) => NQ.pct(+r.win_rate)));
-  txt('k-dd', S('NQ only|out_of_sample', (r) => NQ.usd(+r.max_dd)));
-  const P = (f) => () => { const r = NQ.first('payout_summary'); return r ? f(r) : null; };
-  txt('k-pay', P((r) => NQ.pct(+r.eligible)));
-  txt('pay-starts', P((r) => r.starts));
-  txt('pay-elig', P((r) => NQ.pct(+r.eligible)));
-  txt('pay-blown', P((r) => NQ.pct(+r.blown)));
-  txt('pay-med', P((r) => r.median_days));
-  const M = (f) => () => { const r = NQ.first('mc_summary'); return r ? f(r) : null; };
-  txt('mc-med', M((r) => NQ.usd(+r.median_year)));
-  txt('mc-lose', M((r) => NQ.pct(+r.losing_years)));
-  txt('mc-p5', M((r) => NQ.usd(+r.p5)));
-  txt('mc-p95', M((r) => NQ.usd(+r.p95)));
-  const G = (f) => () => { const r = NQ.first('signal'); return r && r[f] != null ? String(r[f]) : null; };
-  for (const [n, f] of [['sig-date', 'date'], ['sig-reason', 'reason'], ['sig-rh', 'range_high'], ['sig-rl', 'range_low'], ['sig-rng', 'range_pts'],
-    ['sig-ls', 'long_stop'], ['sig-lt', 'long_target'], ['sig-ss', 'short_stop'], ['sig-st', 'short_target'], ['sig-risk', 'risk_per_mnq'], ['sig-rule', 'rule']]) txt(n, G(f));
-  dash.draw('sig-status', (el) => {
-    const r = NQ.first('signal');
-    el.textContent = r ? r.status : '—';
-    el.classList.toggle('take', !!r && r.status === 'TAKE');
-    el.classList.toggle('skip', !!r && r.status === 'SKIP');
-    el.classList.toggle('wait', !!r && r.status === 'WAIT');
-  });
-  dash.draw('stats-rows', (tb) => {
-    const s = dash.data('stats');
+  const pick = (id, key, f, fmt) => () => { const r = NQ.row(id, key); return r && r[f] != null ? fmt(+r[f]) : null; };
+  const f2 = (v) => v.toFixed(2);
+  for (const k of ['A', 'B', 'C']) {
+    const l = k.toLowerCase();
+    txt(`k-${l}-net`, pick('last12_summary', k, 'net', NQ.usd));
+    txt(`k-${l}-pf`, pick('last12_summary', k, 'profit_factor', f2));
+    txt(`k-${l}-dd`, pick('last12_summary', k, 'max_dd', NQ.usd));
+  }
+  txt('lead-a-net', pick('last12_summary', 'A', 'net', NQ.usd)); txt('lead-a-dd', pick('last12_summary', 'A', 'max_dd', NQ.usd));
+  txt('lead-b-net', pick('last12_summary', 'B', 'net', NQ.usd)); txt('lead-b-dd', pick('last12_summary', 'B', 'max_dd', NQ.usd));
+  txt('lead-a-ev', pick('lucid_1mnq', 'A|fix', 'ev_per_eval', NQ.usd)); txt('lead-b-ev', pick('lucid_1mnq', 'B|base', 'ev_per_eval', NQ.usd));
+  txt('lead-noise', pick('zoo_league', 'Noise-area momentum', 'test_pf', f2));
+  txt('lead-930', pick('zoo_league', 'ORB 9:30 open', 'test_pf', f2)); txt('lead-911', pick('zoo_league', 'ORB 9-11am', 'test_pf', f2)); txt('lead-sb', pick('zoo_league', 'ICT Silver Bullet', 'test_pf', f2));
+  txt('sig-date', () => { const r = NQ.first('signal'); return r ? r.date : null; });
+
+  function tableRows(tb, id, cells, filter) {
+    const s = dash.data(id);
     tb.replaceChildren();
     if (s.status !== 'ok') return;
-    for (const r of s.data) {
+    for (const r of s.data.filter(filter || (() => true))) {
       const tr = document.createElement('tr');
-      for (const v of [r.book, r.period, r.days, NQ.usd(+r.net), (+r.sharpe).toFixed(2), NQ.pct(+r.win_rate), (+r.profit_factor).toFixed(2), NQ.usd(+r.max_dd)]) {
-        const td = document.createElement('td'); td.textContent = v; tr.appendChild(td);
+      for (const v of cells(r)) {
+        const td = document.createElement('td');
+        if (v instanceof Node) td.appendChild(v); else td.textContent = v == null ? '—' : v;
+        tr.appendChild(td);
       }
       tb.appendChild(tr);
     }
-  });
-</script>
-
-<script>
-  // Line charts: equity and drawdown
-  function lineChart(el, field, opts) {
+  }
+  const pill = (status) => {
+    const s = document.createElement('span'); s.className = 'pill'; s.textContent = status || '—';
+    const u = String(status || '').toUpperCase();
+    s.classList.add(u === 'TAKE' || u === 'TRIGGERED' ? 'take' : u === 'SKIP' || u === 'NO TRADE' ? 'skip' : 'wait');
+    return s;
+  };
+  txt('r5-wr', pick('r5_versions', 'cap', 'win_rate_2023_26', NQ.pct));
+  txt('r5-pass', pick('r5_versions', 'cap', 'lucid_pass_2023_26', NQ.pct));
+  txt('r5-pass12', pick('r5_versions', 'cap', 'lucid_pass_last12', NQ.pct));
+  txt('r5-pass12-old', pick('r5_versions', 'r4', 'lucid_pass_last12', NQ.pct));
+  dash.draw('r5-versions-rows', (tb) => tableRows(tb, 'r5_versions', (r) => [r.version, f2(+r.pf_2019_22), f2(+r.pf_2023_26), f2(+r.pf_last12), NQ.pct(+r.win_rate_last12), r.trades_last12,
+    NQ.usd(+r.net_last12), NQ.usd(+r.worst_dip_last12), NQ.pct(+r.lucid_pass_2023_26), NQ.usd(+r.lucid_value_2023_26), NQ.pct(+r.lucid_pass_last12)]));
+  dash.draw('r5-sizing-rows', (tb) => tableRows(tb, 'r5_sizing', (r) => [r.size, NQ.usd(+r.value_2019_22), NQ.pct(+r.pass_2023_26), NQ.usd(+r.value_2023_26), NQ.pct(+r.pass_last12)]));
+  dash.draw('r5-tests-rows', (tb) => tableRows(tb, 'r5_tests', (r) => [r.group, r.change, r.verdict, f2(+r.pf_2019_22), f2(+r.pf_2023_26), f2(+r.pf_last12), NQ.pct(+r.win_rate_2023_26), NQ.usd(+r.net_2023_26)]));
+  NQ.R5 = [['r4', 'Round 4 rule', 'var(--color-fg-muted)'], ['candle', '+ candle filter', 'var(--color-warn)'], ['cap', '+ candle + 150-point cap (pick)', 'var(--color-ok)']];
+  dash.draw('r5-legend', (el) => NQ.legend(el, NQ.R5.map(([, l, c]) => [l, c])));
+  dash.draw('r5-equity', (el) => {
     NQ.clear(el);
-    const s = dash.data('equity');
-    if (s.status === 'error') { el.textContent = 'Could not load the equity data.'; return; }
+    const s = dash.data('r5_equity');
+    if (s.status === 'error') { el.textContent = 'Could not load the running totals.'; return; }
     if (s.status !== 'ok' || !s.data.length) { el.textContent = '—'; return; }
-    const rows = s.data.map((r) => ({ d: NQ.parse(r.date), v: +r[field], r }));
-    const h = opts.h, m = { t: 10, r: 12, b: 26, l: 62 };
-    const svg = NQ.svg(el, h).attr('aria-label', opts.label);
+    const rows = s.data.map((r) => ({ d: NQ.parse(r.date), r4: +r.r4, candle: +r.candle, cap: +r.cap }));
+    const h = 260, m = { t: 12, r: 12, b: 26, l: 60 };
+    const svg = NQ.svg(el, h).attr('aria-label', 'Running total of three versions of strategy A over the last 12 months');
     const w = +svg.attr('width');
     const x = d3.scaleUtc().domain(d3.extent(rows, (d) => d.d)).range([m.l, w - m.r]);
-    const y = d3.scaleLinear().domain(d3.extent([0, ...rows.map((d) => d.v)])).nice().range([h - m.b, m.t]);
-    svg.append('g').attr('transform', `translate(0,${h - m.b})`).call(d3.axisBottom(x).ticks(Math.max(2, Math.floor(w / 110))).tickSizeOuter(0)).call((g) => g.select('.domain').style('stroke', 'var(--cds-chart-axis)')).call((g) => g.selectAll('line').style('stroke', 'var(--cds-chart-axis)'));
-    svg.append('g').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickFormat(NQ.usdK).tickSize(-(w - m.l - m.r))).call((g) => g.select('.domain').remove()).call((g) => g.selectAll('line').style('stroke', 'var(--cds-chart-grid)'));
+    const y = d3.scaleLinear().domain(d3.extent([0, ...rows.flatMap((d) => [d.r4, d.candle, d.cap])])).nice().range([h - m.b, m.t]);
+    NQ.axisX(svg, x, h, m, Math.max(2, Math.floor(w / 100)), d3.utcFormat('%b %Y'));
+    NQ.axisY(svg, y, w, m, NQ.usdK);
     svg.append('line').attr('x1', m.l).attr('x2', w - m.r).attr('y1', y(0)).attr('y2', y(0)).style('stroke', 'var(--cds-chart-reference)');
-    if (opts.split) {
-      const eq = s.data.find((r) => r.period === 'Out-of-sample');
-      if (eq) {
-        const sx = x(NQ.parse(eq.date));
-        svg.append('line').attr('x1', sx).attr('x2', sx).attr('y1', m.t).attr('y2', h - m.b).style('stroke', 'var(--cds-chart-reference)').attr('stroke-dasharray', '4 4');
-        svg.append('text').attr('x', sx - 6).attr('y', m.t + 10).attr('text-anchor', 'end').text('In-sample');
-        svg.append('text').attr('x', sx + 6).attr('y', m.t + 10).text('Held-back');
-      }
+    for (const [k, , c] of NQ.R5) {
+      svg.append('path').datum(rows).attr('d', d3.line().x((d) => x(d.d)).y((d) => y(d[k]))).style('fill', 'none').style('stroke', c).style('stroke-width', k === 'cap' ? 2.5 : 1.5);
     }
-    if (opts.area) svg.append('path').datum(rows).attr('d', d3.area().x((d) => x(d.d)).y0(y(0)).y1((d) => y(d.v))).style('fill', opts.color).style('opacity', 0.25);
-    svg.append('path').datum(rows).attr('d', d3.line().x((d) => x(d.d)).y((d) => y(d.v))).style('fill', 'none').style('stroke', opts.color).style('stroke-width', 2);
+    const guide = svg.append('line').attr('y1', m.t).attr('y2', h - m.b).style('stroke', 'var(--cds-chart-reference)').style('opacity', 0);
     const tip = NQ.tip(el);
-    const dot = svg.append('circle').attr('r', 4).style('fill', opts.color).style('stroke', 'var(--color-panel)').style('stroke-width', 2).attr('opacity', 0);
     const bis = d3.bisector((d) => d.d).center;
     svg.append('rect').attr('x', m.l).attr('y', m.t).attr('width', w - m.l - m.r).attr('height', h - m.t - m.b).style('fill', 'transparent')
-      .on('pointermove', (e) => {
-        const [px, py] = d3.pointer(e); const d = rows[bis(rows, x.invert(px))];
-        dot.attr('cx', x(d.d)).attr('cy', y(d.v)).attr('opacity', 1);
-        tip.textContent = `${NQ.fmtDate(d.d)}: ${opts.name} ${NQ.usd(d.v)} (day ${NQ.usd(+d.r.pnl)})`;
-        NQ.place(el, tip, x(d.d), py);
-      })
-      .on('pointerleave', () => { tip.hidden = true; dot.attr('opacity', 0); });
-  }
-  dash.draw('equity', (el) => lineChart(el, 'eq', { h: 300, split: true, area: false, color: dash.colors[0], name: 'equity', label: 'Cumulative P&L of the NQ strategy over time, split into in-sample and held-back periods' }));
-  dash.draw('dd', (el) => lineChart(el, 'dd', { h: 240, area: true, color: 'var(--color-bad)', name: 'drawdown', label: 'Drawdown from the equity peak over time' }));
+      .on('pointermove', (e) => { const [px, py] = d3.pointer(e); const r = rows[bis(rows, x.invert(px))];
+        guide.attr('x1', x(r.d)).attr('x2', x(r.d)).style('opacity', 1);
+        tip.textContent = `${NQ.fmtDate(r.d)}: round 4 ${NQ.usd(r.r4)}, + candle ${NQ.usd(r.candle)}, + cap ${NQ.usd(r.cap)}`;
+        NQ.place(el, tip, x(r.d), py); })
+      .on('pointerleave', () => { tip.hidden = true; guide.style('opacity', 0); });
+  });
+  dash.draw('r5-risk', (el) => {
+    NQ.clear(el);
+    const s = dash.data('r5_risk_by_year');
+    if (s.status === 'error') { el.textContent = 'Could not load the risk by year.'; return; }
+    if (s.status !== 'ok' || !s.data.length) { el.textContent = '—'; return; }
+    const rows = s.data.map((r) => ({ y: r.year, v: +r.median_risk, key: r.key }));
+    const h = 240, m = { t: 16, r: 12, b: 26, l: 48 };
+    const svg = NQ.svg(el, h).attr('aria-label', 'Typical stop distance in dollars per MNQ by year');
+    const w = +svg.attr('width');
+    const x = d3.scaleBand().domain(rows.map((d) => d.y)).range([m.l, w - m.r]).padding(0.25);
+    const y = d3.scaleLinear().domain([0, Math.max(320, d3.max(rows, (d) => d.v))]).nice().range([h - m.b, m.t]);
+    svg.append('g').attr('transform', `translate(0,${h - m.b})`).call(d3.axisBottom(x).tickSizeOuter(0)).call((g) => g.selectAll('line,.domain').style('stroke', 'var(--cds-chart-axis)'));
+    NQ.axisY(svg, y, w, m, (v) => '$' + v);
+    svg.append('g').selectAll('rect').data(rows).join('rect').attr('x', (d) => x(d.y)).attr('width', x.bandwidth()).attr('y', (d) => y(d.v)).attr('height', (d) => y(0) - y(d.v))
+      .attr('rx', 2).style('fill', dash.colors[0]).attr('data-source', 'r5_risk_by_year').attr('data-field', 'median_risk').attr('data-where', (d) => 'key=' + d.key);
+    svg.append('g').selectAll('text').data(rows).join('text').attr('x', (d) => x(d.y) + x.bandwidth() / 2).attr('y', (d) => y(d.v) - 4).attr('text-anchor', 'middle').text((d) => '$' + d.v);
+    svg.append('line').attr('x1', m.l).attr('x2', w - m.r).attr('y1', y(300)).attr('y2', y(300)).style('stroke', 'var(--color-bad)').style('stroke-dasharray', '4 3');
+  });
+  txt('lm-trades', pick('last_month_summary', 'summary', 'trades', String));
+  txt('lm-net', pick('last_month_summary', 'summary', 'net', NQ.usd));
+  txt('lm-left', pick('last_month_summary', 'summary', 'to_target', NQ.usd));
+  txt('lm-r4', pick('last_month_summary', 'summary', 'r4_net', NQ.usd));
+  const lmPill = (s) => { const p = pill(s === 'TRADE' ? 'TAKE' : s); p.textContent = s; return p; };
+  const lmNum = (v) => (v == null ? '' : d3.format(',.2f')(+v));
+  dash.draw('lm-rows', (tb) => tableRows(tb, 'last_month', (r) => [`${r.weekday} ${r.date.slice(5)}`, r.trend, r.yesterday, (+r.range_pts).toFixed(0), r.candle, lmPill(r.decision), r.why,
+    lmNum(r.entry), lmNum(r.stop), lmNum(r.target), r.result || '', r.decision === 'TRADE' ? NQ.usd(+r.pnl) : '', NQ.usd(+r.balance), NQ.usd(+r.floor), +r.r4_pnl ? NQ.usd(+r.r4_pnl) : '']));
+  txt('pl-50', pick('plans', 'MNQ|Flex|50|standard', 't_ev', NQ.usd));
+  txt('pl-50x', pick('plans', 'MNQ|Flex|50|standard', 't_ev_per_fee', (v) => v.toFixed(0)));
+  txt('pl-50p', pick('plans', 'MNQ|Flex|50|standard', 't_pass', NQ.pct));
+  txt('pl-150', pick('plans', 'MNQ|Flex|150|standard', 't_ev', NQ.usd));
+  NQ.PLAN_KINDS = ['Flex', 'Daily', 'Pro', 'Direct'];
+  NQ.planColor = (k) => dash.colors[NQ.PLAN_KINDS.indexOf(k) % dash.colors.length];
+  const plStd = (r) => r.market === 'MNQ' && r.sizing === 'standard';
+  dash.draw('pl-legend', (el) => NQ.legend(el, NQ.PLAN_KINDS.map((k) => [k, NQ.planColor(k)])));
+  dash.draw('pl-rows', (tb) => tableRows(tb, 'plans', (r) => [r.plan, r.contracts, NQ.usd(+r.fee), NQ.pct(+r.t_pass), NQ.pct(+r.t_fail),
+    r.t_days_to_pass == null || r.t_days_to_pass === '' ? '—' : Math.round(+r.t_days_to_pass), NQ.usd(+r.t_paid_if_pass), NQ.pct(+r.t_got_paid), NQ.pct(+r.t_blown_before_payout),
+    NQ.usd(+r.t_ev), (+r.t_ev_per_fee).toFixed(1), r.kind === 'Direct' ? '—' : NQ.pct(+r.r_pass)], plStd));
+  dash.draw('mes-rows', (tb) => tableRows(tb, 'plans_markets', (r) => [r.market, r.version, f2(+r.disc_pf), f2(+r.test_pf), f2(+r.last12_pf), r.last12_trades,
+    NQ.usd(+r.last12_net), NQ.usd(+r.last12_max_dd), NQ.usd(+r.median_risk_last12)]));
+  dash.draw('pl-chart', (el) => {
+    NQ.clear(el);
+    const s = dash.data('plans');
+    if (s.status === 'error') { el.textContent = 'Could not load the plan comparison.'; return; }
+    if (s.status !== 'ok' || !s.data.length) { el.textContent = '—'; return; }
+    const rows = s.data.filter(plStd).map((r) => ({ key: r.key, plan: r.plan, kind: r.kind, v: +r.t_ev, x: +r.t_ev_per_fee })).sort((a, b) => b.v - a.v);
+    const h = Math.max(240, rows.length * 22 + 40), m = { t: 8, r: 70, b: 24, l: 90 };
+    const svg = NQ.svg(el, h).attr('aria-label', 'Value per evaluation for each Lucid plan');
+    const w = +svg.attr('width');
+    const y = d3.scaleBand().domain(rows.map((d) => d.plan)).range([m.t, h - m.b]).padding(0.2);
+    const x = d3.scaleLinear().domain(d3.extent([0, ...rows.map((d) => d.v)])).nice().range([m.l, w - m.r]);
+    svg.append('g').attr('transform', `translate(0,${h - m.b})`).call(d3.axisBottom(x).ticks(5).tickFormat(NQ.usdK).tickSizeOuter(0)).call((g) => g.selectAll('line,.domain').style('stroke', 'var(--cds-chart-axis)'));
+    svg.append('g').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).tickSize(0)).call((g) => g.select('.domain').remove());
+    svg.append('line').attr('x1', x(0)).attr('x2', x(0)).attr('y1', m.t).attr('y2', h - m.b).style('stroke', 'var(--cds-chart-reference)');
+    svg.append('g').selectAll('rect').data(rows).join('rect').attr('y', (d) => y(d.plan)).attr('height', y.bandwidth())
+      .attr('x', (d) => Math.min(x(0), x(d.v))).attr('width', (d) => Math.abs(x(d.v) - x(0))).attr('rx', 2).style('fill', (d) => NQ.planColor(d.kind))
+      .attr('data-source', 'plans').attr('data-field', 't_ev').attr('data-where', (d) => 'key=' + d.key);
+    svg.append('g').selectAll('text').data(rows).join('text').attr('y', (d) => y(d.plan) + y.bandwidth() / 2).attr('dy', '0.35em')
+      .attr('x', (d) => x(Math.max(0, d.v)) + 4).text((d) => `${NQ.usd(d.v)} (${d.x.toFixed(1)}x fee)`);
+  });
+  const R7PICK = 'same entry, stop cut to the limit, target 2 ranges', R7CUR = 'skip the day (current)';
+  txt('r7-net', pick('r7_range', R7PICK, 'net_2023_26', NQ.usd)); txt('r7-net0', pick('r7_range', R7CUR, 'net_2023_26', NQ.usd));
+  txt('r7-pass', pick('r7_range', R7PICK, 'pass_2023_26', NQ.pct)); txt('r7-pass0', pick('r7_range', R7CUR, 'pass_2023_26', NQ.pct));
+  txt('r7-pass12', pick('r7_range', R7PICK, 'pass_last12', NQ.pct));
+  const rfmt = (v) => (v == null ? null : (v > 0 ? '+' : '') + (+v).toFixed(2));
+  const pickPill = (p) => { if (!p) return ''; const s = pill('TAKE'); s.textContent = 'kept'; return s; };
+  dash.draw('r7-range-rows', (tb) => tableRows(tb, 'r7_range', (r) => [r.version, pickPill(r.picked), r.every_day ? '—' : r.big_trades_2019_22, r.every_day || r.key === R7CUR ? '—' : rfmt(+r.avg_r_big_2019_22),
+    r.every_day || r.key === R7CUR ? '—' : rfmt(+r.avg_r_big_2023_26), f2(+r.pf_2023_26), NQ.usd(+r.net_2023_26), NQ.usd(+r.dd_2023_26), NQ.usd(+r.net_last12), r.last_month_trades, NQ.usd(+r.last_month_net),
+    NQ.pct(+r.pass_2023_26), NQ.pct(+r.pass_last12), NQ.usd(+r.value_2023_26)]));
+  const r7Std = (r) => r.sizing === 'standard' || r.sizing === '1 each';
+  dash.draw('r7-plans-rows', (tb) => tableRows(tb, 'r7_plans', (r) => [r.setup, r.plan, r.contracts, NQ.usd(+r.fee), NQ.pct(+r.t_pass),
+    r.t_days_to_pass == null || r.t_days_to_pass === '' ? '—' : Math.round(+r.t_days_to_pass), NQ.usd(+r.t_paid_if_pass), NQ.pct(+r.t_got_paid), NQ.usd(+r.t_ev), (+r.t_ev_per_fee).toFixed(1),
+    r.kind === 'Direct' ? '—' : NQ.pct(+r.r_pass), NQ.usd(+r.r_ev)], r7Std));
+  const yn = (v) => (v === 'yes' ? 'yes' : v === 'baseline' ? 'baseline' : 'no');
+  dash.draw('r7-news-rows', (tb) => tableRows(tb, 'r7_news', (r) => [r.filter, yn(r.kept), r.trades_2019_22, f2(+r.pf_2019_22), f2(+r.pf_2023_26), f2(+r.pf_last12),
+    NQ.usd(+r.net_2023_26), NQ.usd(+r.net_last12), NQ.pct(+r.pass_2023_26)]));
+  dash.draw('r7-flow-rows', (tb) => tableRows(tb, 'r7_flow', (r) => [r.filter, r.kept === 'yes' ? 'yes, but not used' : yn(r.kept), r.trades_2019_22, NQ.pct(+r.win_2019_22), f2(+r.pf_2019_22), f2(+r.pf_2023_26), f2(+r.pf_last12),
+    NQ.usd(+r.net_2023_26), NQ.usd(+r.net_last12), NQ.pct(+r.pass_2023_26), NQ.usd(+r.value_2023_26)]));
+  dash.draw('r7-markets-rows', (tb) => tableRows(tb, 'r7_markets', (r) => [r.market, r.included, f2(+r.pf_2019_22), f2(+r.pf_2023_26), f2(+r.pf_last12), NQ.usd(+r.net_2023_26),
+    NQ.usd(+r.dd_2023_26), NQ.usd(+r.net_last12), NQ.usd(+r.last_month_net), NQ.usd(+r.risk)]));
+  dash.draw('r7-combos-rows', (tb) => tableRows(tb, 'r7_combos', (r) => [r.combo, NQ.usd(+r.test_net), NQ.usd(+r.test_max_dd), NQ.pct(+r.test_losing_months), NQ.usd(+r.last12_net),
+    NQ.pct(+r.flex25_test_pass), NQ.usd(+r.flex25_test_ev), NQ.pct(+r.flex25_last12_pass), NQ.pct(+r.flex50_test_pass), NQ.usd(+r.flex50_test_ev)]));
+  NQ.R7SET = [['A as now (skip big-range days)', 'Current rule (skip)', 'var(--color-fg-muted)'], ['A + round 7 (stop cut to the limit)', 'Round 7 (stop cut to the limit)', 'var(--color-ok)']];
+  dash.draw('r7-plans-legend', (el) => NQ.legend(el, NQ.R7SET.map(([, l, c]) => [l, c])));
+  dash.draw('r7-plans-chart', (el) => {
+    NQ.clear(el);
+    const s = dash.data('r7_plans');
+    if (s.status === 'error') { el.textContent = 'Could not load the plan comparison.'; return; }
+    if (s.status !== 'ok' || !s.data.length) { el.textContent = '—'; return; }
+    const sets = NQ.R7SET.map((d) => d[0]);
+    const rows = s.data.filter((r) => r.sizing === 'standard' && sets.includes(r.setup)).map((r) => ({ key: r.key, plan: r.plan, setup: r.setup, v: +r.t_ev, x: +r.t_ev_per_fee }));
+    const best = d3.rollup(rows, (v) => d3.max(v, (d) => d.v), (d) => d.plan);
+    const plans = [...best.keys()].sort((a, b) => best.get(b) - best.get(a));
+    const h = Math.max(260, plans.length * 34 + 40), m = { t: 8, r: 90, b: 24, l: 90 };
+    const svg = NQ.svg(el, h).attr('aria-label', 'Value per evaluation for each Lucid plan, current rule versus round 7');
+    const w = +svg.attr('width');
+    const y = d3.scaleBand().domain(plans).range([m.t, h - m.b]).padding(0.18);
+    const yi = d3.scaleBand().domain(sets).range([0, y.bandwidth()]).padding(0.08);
+    const x = d3.scaleLinear().domain(d3.extent([0, ...rows.map((d) => d.v)])).nice().range([m.l, w - m.r]);
+    svg.append('g').attr('transform', `translate(0,${h - m.b})`).call(d3.axisBottom(x).ticks(5).tickFormat(NQ.usdK).tickSizeOuter(0)).call((g) => g.selectAll('line,.domain').style('stroke', 'var(--cds-chart-axis)'));
+    svg.append('g').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).tickSize(0)).call((g) => g.select('.domain').remove());
+    svg.append('line').attr('x1', x(0)).attr('x2', x(0)).attr('y1', m.t).attr('y2', h - m.b).style('stroke', 'var(--cds-chart-reference)');
+    const col = (k) => NQ.R7SET.find((d) => d[0] === k)[2];
+    svg.append('g').selectAll('rect').data(rows).join('rect').attr('y', (d) => y(d.plan) + yi(d.setup)).attr('height', yi.bandwidth())
+      .attr('x', (d) => Math.min(x(0), x(d.v))).attr('width', (d) => Math.abs(x(d.v) - x(0))).attr('rx', 2).style('fill', (d) => col(d.setup))
+      .attr('data-source', 'r7_plans').attr('data-field', 't_ev').attr('data-where', (d) => 'key=' + d.key);
+    svg.append('g').selectAll('text').data(rows).join('text').attr('y', (d) => y(d.plan) + yi(d.setup) + yi.bandwidth() / 2).attr('dy', '0.35em')
+      .attr('x', (d) => x(Math.max(0, d.v)) + 4).style('font-size', '11px').text((d) => `${NQ.usd(d.v)} (${d.x.toFixed(1)}x)`);
+  });
+  dash.draw('led-rows', (tb) => {
+    tableRows(tb, 'paper_ledger', (r) => [r.date, r.strategy, lmPill(r.decision), r.why, r.side, r.entry == null ? '' : `${lmNum(r.entry)} (${r.entry_time})`, lmNum(r.stop), lmNum(r.target),
+      r.exit == null ? '' : `${lmNum(r.exit)} (${r.exit_time})`, r.result, r.decision === 'TRADE' ? NQ.usd(+r.pnl) : '', NQ.usd(+r.total)]);
+    const s = dash.data('paper_ledger');
+    if (s.status === 'ok' && !s.data.length) { const tr = document.createElement('tr'); const td = document.createElement('td'); td.colSpan = 12; td.textContent = 'No entries yet. The first one is added after the close on Friday, December 11.'; tr.appendChild(td); tb.appendChild(tr); }
+  });
+  const ledTot = (k) => () => { const s = dash.data('paper_ledger'); if (s.status !== 'ok') return null; const rows = s.data.filter((r) => r.strategy === k).sort((x, y) => (x.date < y.date ? 1 : -1)); return rows.length ? NQ.usd(+rows[0].total) : '$0'; };
+  txt('led-a', ledTot('A')); txt('led-a7', ledTot('A7'));
+  dash.draw('sig-rows', (tb) => tableRows(tb, 'signal', (r) => [r.strategy, pill(r.status), r.reason, r.levels || '', r.filters]));
+  dash.draw('l12-summary-rows', (tb) => tableRows(tb, 'last12_summary', (r) => [r.strategy, NQ.usd(+r.net), r.trades, NQ.pct(+r.win_rate), f2(+r.profit_factor),
+    NQ.usd(+r.max_dd), NQ.usd(+r.best_day), NQ.usd(+r.worst_day), r.months_up, f2(+r.test_pf)]));
+  const cell = (v, note) => (note ? NQ.usd(+v) : '');
+  dash.draw('l12-log-rows', (tb) => tableRows(tb, 'last12_daily', (r) => [r.date, cell(r.A, r.A_note), r.A_note, cell(r.B, r.B_note), r.B_note, cell(r.C, r.C_note), r.C_note],
+    (r) => r.A_note || r.B_note || r.C_note));
+  dash.draw('fixes-rows', (tb) => tableRows(tb, 'fixes', (r) => [r.strategy, r.fix, r.kept_on_2019_22, f2(+r.disc_pf), f2(+r.test_pf), f2(+r.last12_pf), NQ.usd(+r.last12_net), NQ.usd(+r.last12_max_dd)]));
+  dash.draw('lucid-1mnq-rows', (tb) => tableRows(tb, 'lucid_1mnq', (r) => [r.strategy, r.version, NQ.pct(+r.pass), NQ.pct(+r.fail), r.median_days_to_pass == null ? null : Math.round(+r.median_days_to_pass),
+    NQ.usd(+r.avg_payout_if_pass), NQ.usd(+r.ev_per_eval)]));
+  dash.draw('lucid-replay-rows', (tb) => tableRows(tb, 'lucid_replay', (r) => [r.strategy, r.period, r.evals_bought, r.passed, NQ.usd(+r.fees), NQ.usd(+r.paid_out), NQ.usd(+r.net)]));
+  dash.draw('league-rows', (tb) => tableRows(tb, 'zoo_league', (r) => [r.strategy, r.verdict, f2(+r.disc_pf), f2(+r.test_pf), r.recent_pf == null ? null : f2(+r.recent_pf),
+    r.family_median_test_pf == null ? null : f2(+r.family_median_test_pf), NQ.usd(+r.test_net), r.test_trades, NQ.usd(+r.test_max_dd)]));
+  dash.draw('v2-ideas-rows', (tb) => tableRows(tb, 'v2_ideas', (r) => [r.idea, r.kept, NQ.usd(+r.disc_net), f2(+r.disc_pf), NQ.usd(+r.test_net), f2(+r.test_pf)]));
+  dash.draw('lucid-rows', (tb) => tableRows(tb, 'zoo_lucid', (r) => [r.strategy, r.vix_filter, NQ.usd(+r.risk_per_trade), (+r.avg_micros).toFixed(1), NQ.pct(+r.pass), NQ.pct(+r.fail),
+    r.median_days_to_pass, NQ.usd(+r.avg_payout_if_pass), NQ.usd(+r.ev_per_eval)], (r) => NQ.TOP.includes(r.strategy)));
+  const topLegend = (el) => NQ.legend(el, [...NQ.TOP.map((n) => [n, NQ.color(n)]), ['Other strategies', NQ.color('other')]]);
+  dash.draw('zoo-legend', topLegend);
+  dash.draw('lucid-legend', topLegend);
+  dash.draw('l12-legend', (el) => NQ.legend(el, [['A: 9:30 breakout', NQ.color(NQ.ABC.A)], ['B: 9 to 11 breakout', NQ.color(NQ.ABC.B)], ['C: Noise-area momentum', NQ.color(NQ.ABC.C)]]));
+  document.querySelectorAll('.nq #vix-seg button').forEach((b) => b.addEventListener('click', () => {
+    NQ.vix = b.dataset.vix;
+    document.querySelectorAll('.nq #vix-seg button').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+    dash.draw('lucid-ev');
+  }));
+  document.querySelectorAll('.nq #day-seg button').forEach((b) => b.addEventListener('click', () => {
+    NQ.day = b.dataset.k;
+    document.querySelectorAll('.nq #day-seg button').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+    dash.draw('l12-bars');
+  }));
 </script>
 
 <script>
-  // Bar charts: P&L distribution and payout days
-  function bars(el, id, xf, yf, opts) {
-    NQ.clear(el);
-    const s = dash.data(id);
-    if (s.status === 'error') { el.textContent = 'Could not load this data.'; return; }
-    if (s.status !== 'ok' || !s.data.length) { el.textContent = '—'; return; }
-    const rows = s.data.map((r) => ({ x: +r[xf], y: +r[yf] }));
-    const h = 240, m = { t: 10, r: 10, b: 28, l: 40 };
-    const svg = NQ.svg(el, h).attr('aria-label', opts.label);
-    const w = +svg.attr('width');
-    const x = d3.scaleBand().domain(rows.map((d) => d.x)).range([m.l, w - m.r]).paddingInner(0.12);
-    const y = d3.scaleLinear().domain([0, d3.max(rows, (d) => d.y)]).nice().range([h - m.b, m.t]);
-    const every = Math.ceil(rows.length / Math.max(2, Math.floor((w - m.l) / 55)));
-    svg.append('g').attr('transform', `translate(0,${h - m.b})`).call(d3.axisBottom(x).tickValues(rows.map((d) => d.x).filter((v, i) => i % every === 0)).tickFormat(opts.xfmt).tickSizeOuter(0)).call((g) => g.selectAll('line,.domain').style('stroke', 'var(--cds-chart-axis)'));
-    svg.append('g').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(4).tickSize(-(w - m.l - m.r))).call((g) => g.select('.domain').remove()).call((g) => g.selectAll('line').style('stroke', 'var(--cds-chart-grid)'));
-    const tip = NQ.tip(el);
-    svg.append('g').selectAll('rect').data(rows).join('rect')
-      .attr('x', (d) => x(d.x)).attr('width', x.bandwidth()).attr('y', (d) => y(d.y)).attr('height', (d) => y(0) - y(d.y)).attr('rx', Math.min(2, x.bandwidth() / 2))
-      .style('fill', (d) => opts.color(d))
-      .on('pointermove', (e, d) => { const [px, py] = d3.pointer(e, el); tip.textContent = opts.tip(d); NQ.place(el, tip, px, py); })
-      .on('pointerleave', () => { tip.hidden = true; });
-  }
-  dash.draw('dist', (el) => bars(el, 'pnl_bins', 'bucket', 'days', {
-    label: 'Histogram of daily profit and loss', xfmt: (v) => NQ.usdK(v),
-    color: (d) => (d.x < 0 ? 'var(--color-bad)' : dash.colors[0]),
-    tip: (d) => `${NQ.usd(d.x)} to ${NQ.usd(d.x + 100)}: ${d.y} days`,
-  }));
-  dash.draw('payout', (el) => bars(el, 'payout', 'day', 'accounts', {
-    label: 'Number of funded accounts that became payout eligible on each trading day', xfmt: (v) => 'Day ' + v,
-    color: () => dash.colors[0], tip: (d) => `Day ${d.x}: ${d.y} accounts became eligible`,
-  }));
-</script>
+  const notReady = (el, s, what) => {
+    if (s.status === 'error') { el.textContent = `Could not load the ${what}.`; return true; }
+    if (s.status !== 'ok' || !s.data.length) { el.textContent = '—'; return true; }
+    return false;
+  };
 
-<script>
-  // Monte Carlo fan
-  dash.draw('mc', (el) => {
+  dash.draw('l12-equity', (el) => {
     NQ.clear(el);
-    const s = dash.data('mc');
-    if (s.status === 'error') { el.textContent = 'Could not load the simulation.'; return; }
-    if (s.status !== 'ok' || !s.data.length) { el.textContent = '—'; return; }
-    const rows = s.data.map((r) => ({ d: +r.day, p5: +r.p5, p25: +r.p25, p50: +r.p50, p75: +r.p75, p95: +r.p95 }));
-    const h = 260, m = { t: 10, r: 12, b: 28, l: 62 };
-    const svg = NQ.svg(el, h).attr('aria-label', 'Monte Carlo percentile bands of one year of cumulative P&L');
+    const s = dash.data('last12_daily');
+    if (notReady(el, s, 'daily results')) return;
+    const rows = s.data.map((r) => ({ d: NQ.parse(r.date), A: +r.A_cum, B: +r.B_cum, C: +r.C_cum }));
+    const h = 280, m = { t: 12, r: 12, b: 26, l: 60 };
+    const svg = NQ.svg(el, h).attr('aria-label', 'Running total of strategies A, B and C over the last 12 months');
     const w = +svg.attr('width');
-    const x = d3.scaleLinear().domain([1, rows.length]).range([m.l, w - m.r]);
-    const y = d3.scaleLinear().domain([Math.min(0, d3.min(rows, (d) => d.p5)), d3.max(rows, (d) => d.p95)]).nice().range([h - m.b, m.t]);
-    svg.append('g').attr('transform', `translate(0,${h - m.b})`).call(d3.axisBottom(x).ticks(5).tickFormat((v) => 'Day ' + v).tickSizeOuter(0)).call((g) => g.selectAll('line,.domain').style('stroke', 'var(--cds-chart-axis)'));
-    svg.append('g').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickFormat(NQ.usdK).tickSize(-(w - m.l - m.r))).call((g) => g.select('.domain').remove()).call((g) => g.selectAll('line').style('stroke', 'var(--cds-chart-grid)'));
+    const x = d3.scaleUtc().domain(d3.extent(rows, (d) => d.d)).range([m.l, w - m.r]);
+    const y = d3.scaleLinear().domain(d3.extent([0, ...rows.flatMap((d) => [d.A, d.B, d.C])])).nice().range([h - m.b, m.t]);
+    NQ.axisX(svg, x, h, m, Math.max(2, Math.floor(w / 100)), d3.utcFormat('%b %Y'));
+    NQ.axisY(svg, y, w, m, NQ.usdK);
     svg.append('line').attr('x1', m.l).attr('x2', w - m.r).attr('y1', y(0)).attr('y2', y(0)).style('stroke', 'var(--cds-chart-reference)');
-    const band = (lo, hi, op) => svg.append('path').datum(rows).attr('d', d3.area().x((d) => x(d.d)).y0((d) => y(d[lo])).y1((d) => y(d[hi]))).style('fill', dash.colors[0]).style('opacity', op);
-    band('p5', 'p95', 0.15); band('p25', 'p75', 0.3);
-    svg.append('path').datum(rows).attr('d', d3.line().x((d) => x(d.d)).y((d) => y(d.p50))).style('fill', 'none').style('stroke', dash.colors[0]).style('stroke-width', 2);
+    for (const k of ['A', 'B', 'C']) {
+      svg.append('path').datum(rows).attr('d', d3.line().x((d) => x(d.d)).y((d) => y(d[k]))).style('fill', 'none').style('stroke', NQ.color(NQ.ABC[k])).style('stroke-width', 2);
+    }
+    const guide = svg.append('line').attr('y1', m.t).attr('y2', h - m.b).style('stroke', 'var(--cds-chart-reference)').style('opacity', 0);
     const tip = NQ.tip(el);
+    const bis = d3.bisector((d) => d.d).center;
     svg.append('rect').attr('x', m.l).attr('y', m.t).attr('width', w - m.l - m.r).attr('height', h - m.t - m.b).style('fill', 'transparent')
-      .on('pointermove', (e) => { const [px, py] = d3.pointer(e); const d = rows[Math.max(0, Math.min(rows.length - 1, Math.round(x.invert(px)) - 1))];
-        tip.textContent = `Day ${d.d}: median ${NQ.usd(d.p50)}, 5–95% ${NQ.usd(d.p5)} to ${NQ.usd(d.p95)}`; NQ.place(el, tip, px, py); })
+      .on('pointermove', (e) => { const [px, py] = d3.pointer(e); const r = rows[bis(rows, x.invert(px))];
+        guide.attr('x1', x(r.d)).attr('x2', x(r.d)).style('opacity', 1);
+        tip.textContent = `${NQ.fmtDate(r.d)}: A ${NQ.usd(r.A)}, B ${NQ.usd(r.B)}, C ${NQ.usd(r.C)}`;
+        NQ.place(el, tip, x(r.d), py); })
+      .on('pointerleave', () => { tip.hidden = true; guide.style('opacity', 0); });
+  });
+
+  dash.draw('l12-bars', (el) => {
+    NQ.clear(el);
+    const s = dash.data('last12_daily');
+    if (notReady(el, s, 'daily results')) return;
+    const k = NQ.day;
+    const rows = s.data.map((r) => ({ d: NQ.parse(r.date), v: +r[k], note: r[`${k}_note`] }));
+    const h = 220, m = { t: 10, r: 12, b: 26, l: 60 };
+    const svg = NQ.svg(el, h).attr('aria-label', `Daily profit and loss of strategy ${k} over the last 12 months`);
+    const w = +svg.attr('width');
+    const x = d3.scaleUtc().domain(d3.extent(rows, (d) => d.d)).range([m.l + 2, w - m.r - 2]);
+    const y = d3.scaleLinear().domain(d3.extent([0, ...rows.map((d) => d.v)])).nice().range([h - m.b, m.t]);
+    const bw = Math.max(1, (w - m.l - m.r) / rows.length - 0.6);
+    NQ.axisX(svg, x, h, m, Math.max(2, Math.floor(w / 100)), d3.utcFormat('%b %Y'));
+    NQ.axisY(svg, y, w, m, NQ.usdK);
+    svg.append('g').selectAll('rect').data(rows.filter((d) => d.v !== 0)).join('rect')
+      .attr('x', (d) => x(d.d) - bw / 2).attr('width', bw)
+      .attr('y', (d) => y(Math.max(0, d.v))).attr('height', (d) => Math.max(1, Math.abs(y(d.v) - y(0))))
+      .style('fill', (d) => (d.v > 0 ? 'var(--color-ok)' : 'var(--color-bad)'));
+    svg.append('line').attr('x1', m.l).attr('x2', w - m.r).attr('y1', y(0)).attr('y2', y(0)).style('stroke', 'var(--cds-chart-reference)');
+    const tip = NQ.tip(el);
+    const bis = d3.bisector((d) => d.d).center;
+    svg.append('rect').attr('x', m.l).attr('y', m.t).attr('width', w - m.l - m.r).attr('height', h - m.t - m.b).style('fill', 'transparent')
+      .on('pointermove', (e) => { const [px, py] = d3.pointer(e); const r = rows[bis(rows, x.invert(px))];
+        tip.textContent = r.note ? `${NQ.fmtDate(r.d)}: ${NQ.usd(r.v)} (${r.note})` : `${NQ.fmtDate(r.d)}: no trade`;
+        NQ.place(el, tip, x(r.d), py); })
       .on('pointerleave', () => { tip.hidden = true; });
   });
-</script>
 
-<script>
-  // Calendar of the last three months and the size x stop table
-  dash.draw('calendar', (el) => {
+  dash.draw('l12-months', (el) => {
     NQ.clear(el);
-    const s = dash.data('equity');
-    if (s.status === 'error') { el.textContent = 'Could not load the daily results.'; return; }
-    if (s.status !== 'ok' || !s.data.length) { el.textContent = '—'; return; }
-    const last = NQ.parse(s.data[s.data.length - 1].date);
-    const start = d3.utcMonth.offset(d3.utcMonth.floor(last), -2);
-    const rows = s.data.map((r) => ({ d: NQ.parse(r.date), pnl: +r.pnl, date: r.date })).filter((r) => r.d >= start);
-    const maxAbs = d3.max(rows, (r) => Math.abs(r.pnl)) || 1;
-    const fmtM = d3.utcFormat('%B %Y');
-    for (const [mk, list] of d3.groups(rows, (r) => fmtM(r.d))) {
-      const head = document.createElement('div'); head.className = 'month';
-      const tot = d3.sum(list, (r) => r.pnl);
-      head.textContent = `${mk}: ${NQ.usd(tot)}`; el.appendChild(head);
-      const g = document.createElement('div'); g.className = 'cal';
-      for (const dn of ['Mon', 'Tue', 'Wed', 'Thu', 'Fri']) { const c = document.createElement('div'); c.className = 'hd'; c.textContent = dn; g.appendChild(c); }
-      const firstDow = (list[0].d.getUTCDay() + 6) % 7;
-      for (let i = 0; i < Math.min(firstDow, 4); i++) g.appendChild(document.createElement('div'));
-      for (const r of list) {
-        const c = document.createElement('div'); c.className = 'cell';
-        c.dataset.source = 'equity'; c.dataset.field = 'pnl'; c.dataset.where = 'date=' + r.date;
-        const a = Math.min(0.85, 0.12 + 0.7 * Math.abs(r.pnl) / maxAbs);
-        if (r.pnl !== 0) c.style.background = `color-mix(in srgb, ${r.pnl > 0 ? dash.colors[0] : 'var(--color-bad)'} ${Math.round(a * 100)}%, transparent)`;
-        const dnum = document.createElement('div'); dnum.className = 'dn'; dnum.textContent = r.d.getUTCDate();
-        const v = document.createElement('div'); v.textContent = r.pnl === 0 ? 'no trade' : NQ.usd(r.pnl);
-        c.append(dnum, v); g.appendChild(c);
-      }
-      el.appendChild(g);
-    }
-  });
-  dash.draw('surface', (el) => {
-    NQ.clear(el);
-    const s = dash.data('surface');
-    if (s.status === 'error') { el.textContent = 'Could not load the size and stop results.'; return; }
-    if (s.status !== 'ok' || !s.data.length) { el.textContent = '—'; return; }
-    const stops = [...new Set(s.data.map((r) => String(r.stop)))];
-    const qtys = [...new Set(s.data.map((r) => +r.qty))].sort((a, b) => a - b);
+    const s = dash.data('last12_monthly');
+    if (notReady(el, s, 'monthly results')) return;
+    const months = [...new Map(s.data.map((r) => [r.month, r.label])).entries()].sort((a, b) => (a[0] < b[0] ? -1 : 1));
+    const max = d3.max(s.data, (r) => Math.abs(+r.net)) || 1;
     const t = document.createElement('table'); t.className = 'heat';
-    const hr = document.createElement('tr'); const th0 = document.createElement('th'); th0.textContent = 'MNQ'; hr.appendChild(th0);
-    for (const st of stops) { const th = document.createElement('th'); th.textContent = st === 'none' ? 'No stop' : NQ.usd(+st); hr.appendChild(th); }
+    const hr = document.createElement('tr'); const h0 = document.createElement('th'); h0.textContent = 'Strategy'; hr.appendChild(h0);
+    for (const [, lab] of months) { const th = document.createElement('th'); th.textContent = lab; hr.appendChild(th); }
     t.appendChild(hr);
-    for (const q of qtys) {
-      const tr = document.createElement('tr'); const td0 = document.createElement('td'); td0.textContent = q; tr.appendChild(td0);
-      for (const st of stops) {
-        const r = s.data.find((x) => +x.qty === q && String(x.stop) === st);
+    for (const k of ['A', 'B', 'C']) {
+      const mine = s.data.filter((r) => String(r.key).startsWith(k + '|'));
+      if (!mine.length) continue;
+      const tr = document.createElement('tr'); const td0 = document.createElement('td'); td0.textContent = mine[0].strategy; tr.appendChild(td0);
+      for (const [mo] of months) {
+        const r = mine.find((x) => x.month === mo);
         const td = document.createElement('td');
         if (r) {
-          td.dataset.source = 'surface'; td.dataset.field = 'eligible'; td.dataset.where = 'key=' + encodeURIComponent(r.key);
-          td.textContent = NQ.pct(+r.eligible);
-          td.title = `Net ${NQ.usd(+r.net)}, max DD ${NQ.usd(+r.max_dd)}, blown ${NQ.pct(+r.blown)}`;
-          td.style.background = `color-mix(in srgb, ${dash.colors[0]} ${Math.round(+r.eligible * 70)}%, transparent)`;
+          td.dataset.source = 'last12_monthly'; td.dataset.field = 'net'; td.dataset.where = 'key=' + encodeURIComponent(r.key);
+          td.textContent = NQ.usd(+r.net);
+          td.title = `${r.trades} trading days`;
+          const a = Math.round(Math.min(1, Math.abs(+r.net) / max) * 65);
+          td.style.background = `color-mix(in srgb, ${+r.net >= 0 ? 'var(--color-ok)' : 'var(--color-bad)'} ${a}%, transparent)`;
         }
         tr.appendChild(td);
       }
       t.appendChild(tr);
     }
     el.appendChild(t);
+  });
+</script>
+
+<script>
+  dash.draw('configs', (el) => {
+    NQ.clear(el);
+    const s = dash.data('zoo_configs');
+    if (s.status === 'error') { el.textContent = 'Could not load the settings.'; return; }
+    if (s.status !== 'ok' || !s.data.length) { el.textContent = '—'; return; }
+    const rows = s.data.map((r) => ({ s: r.strategy, v: +r.test_pf, picked: r.picked === 'yes', r }));
+    const h = 40 + NQ.STRATS.length * 30, m = { t: 10, r: 16, b: 28, l: 160 };
+    const svg = NQ.svg(el, h).attr('aria-label', 'Profit factor on 2023 to 2026 of every setting tried, by strategy');
+    const w = +svg.attr('width');
+    const x = d3.scaleLinear().domain([Math.min(0.5, d3.min(rows, (d) => d.v)), Math.max(1.5, d3.max(rows, (d) => d.v))]).nice().range([m.l, w - m.r]);
+    const y = d3.scaleBand().domain(NQ.STRATS).range([m.t, h - m.b]).padding(0.3);
+    NQ.axisX(svg, x, h, m, 6, d3.format('.1f'));
+    svg.append('g').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).tickSize(0)).call((g) => g.select('.domain').remove());
+    svg.append('line').attr('x1', x(1)).attr('x2', x(1)).attr('y1', m.t).attr('y2', h - m.b).style('stroke', 'var(--cds-chart-reference)').attr('stroke-dasharray', '4 4');
+    const tip = NQ.tip(el);
+    const jit = (i) => ((i * 37) % 11) / 11 - 0.5;
+    svg.append('g').selectAll('circle').data(rows.filter((d) => y(d.s) != null)).join('circle')
+      .attr('cx', (d) => x(d.v)).attr('cy', (d, i) => y(d.s) + y.bandwidth() / 2 + jit(i) * y.bandwidth() * 0.8)
+      .attr('r', (d) => (d.picked ? 6 : 3.5)).style('fill', (d) => NQ.color(d.s)).style('opacity', (d) => (d.picked ? 1 : 0.6))
+      .style('stroke', (d) => (d.picked ? 'var(--color-fg)' : 'none')).style('stroke-width', 2)
+      .on('pointermove', (e, d) => { const [px, py] = d3.pointer(e, el); tip.textContent = `${d.s} ${d.r.settings}: PF ${d.v.toFixed(2)} unseen, ${(+d.r.disc_pf).toFixed(2)} 2019–22, ${d.r.test_trades} trades`; NQ.place(el, tip, px, py); })
+      .on('pointerleave', () => { tip.hidden = true; });
+  });
+
+  dash.draw('zoo-equity', (el) => {
+    NQ.clear(el);
+    const s = dash.data('zoo_equity');
+    if (s.status === 'error') { el.textContent = 'Could not load the equity curves.'; return; }
+    if (s.status !== 'ok' || !s.data.length) { el.textContent = '—'; return; }
+    const series = d3.groups(s.data.map((r) => ({ s: r.strategy, d: NQ.parse(r.date), v: +r.eq })), (r) => r.s)
+      .sort((a, b) => NQ.TOP.includes(a[0]) - NQ.TOP.includes(b[0]));
+    const all = series.flatMap((g) => g[1]);
+    const h = 320, m = { t: 14, r: 12, b: 26, l: 62 };
+    const svg = NQ.svg(el, h).attr('aria-label', 'Cumulative P&L of ten strategies from 2019 to 2026');
+    const w = +svg.attr('width');
+    const x = d3.scaleUtc().domain(d3.extent(all, (d) => d.d)).range([m.l, w - m.r]);
+    const y = d3.scaleLinear().domain(d3.extent([0, ...all.map((d) => d.v)])).nice().range([h - m.b, m.t]);
+    NQ.axisX(svg, x, h, m, Math.max(2, Math.floor(w / 90)));
+    NQ.axisY(svg, y, w, m, NQ.usdK);
+    svg.append('line').attr('x1', m.l).attr('x2', w - m.r).attr('y1', y(0)).attr('y2', y(0)).style('stroke', 'var(--cds-chart-reference)');
+    const sx = x(NQ.parse('2023-01-01'));
+    svg.append('line').attr('x1', sx).attr('x2', sx).attr('y1', m.t).attr('y2', h - m.b).style('stroke', 'var(--cds-chart-reference)').attr('stroke-dasharray', '4 4');
+    svg.append('text').attr('x', sx + 6).attr('y', m.t + 4).text('Unseen years');
+    for (const [name, pts] of series) {
+      const top = NQ.TOP.includes(name);
+      svg.append('path').datum(pts).attr('d', d3.line().x((d) => x(d.d)).y((d) => y(d.v))).style('fill', 'none').style('stroke', NQ.color(name)).style('stroke-width', top ? 2.5 : 1.2).style('opacity', top ? 1 : 0.45);
+    }
+    const tip = NQ.tip(el);
+    const dates = series[0][1].map((d) => d.d);
+    const bis = d3.bisector((d) => d).center;
+    svg.append('rect').attr('x', m.l).attr('y', m.t).attr('width', w - m.l - m.r).attr('height', h - m.t - m.b).style('fill', 'transparent')
+      .on('pointermove', (e) => { const [px, py] = d3.pointer(e); const i = bis(dates, x.invert(px));
+        const parts = series.map(([n, p]) => [n, p[Math.min(i, p.length - 1)].v]).sort((a, b) => b[1] - a[1]);
+        tip.textContent = `${NQ.fmtDate(dates[i])}: ` + parts.slice(0, 3).map(([n, v]) => `${n} ${NQ.usd(v)}`).join(', ') + ' …';
+        NQ.place(el, tip, x(dates[i]), py); })
+      .on('pointerleave', () => { tip.hidden = true; });
+  });
+
+  dash.draw('zoo-years', (el) => {
+    NQ.clear(el);
+    const s = dash.data('zoo_years');
+    if (s.status === 'error') { el.textContent = 'Could not load the yearly results.'; return; }
+    if (s.status !== 'ok' || !s.data.length) { el.textContent = '—'; return; }
+    const years = [...new Set(s.data.map((r) => +r.year))].sort();
+    const max = d3.max(s.data, (r) => Math.abs(+r.net)) || 1;
+    const t = document.createElement('table'); t.className = 'heat';
+    const hr = document.createElement('tr'); const h0 = document.createElement('th'); h0.textContent = 'Strategy'; hr.appendChild(h0);
+    for (const y of years) { const th = document.createElement('th'); th.textContent = y; hr.appendChild(th); }
+    t.appendChild(hr);
+    for (const st of NQ.STRATS) {
+      const tr = document.createElement('tr'); const td0 = document.createElement('td'); td0.textContent = st; tr.appendChild(td0);
+      for (const y of years) {
+        const r = s.data.find((x) => x.strategy === st && +x.year === y);
+        const td = document.createElement('td');
+        if (r) {
+          td.dataset.source = 'zoo_years'; td.dataset.field = 'net'; td.dataset.where = 'key=' + encodeURIComponent(r.key);
+          td.textContent = NQ.usdK(+r.net);
+          const a = Math.round(Math.min(1, Math.abs(+r.net) / max) * 65);
+          td.style.background = `color-mix(in srgb, ${+r.net >= 0 ? 'var(--color-ok)' : 'var(--color-bad)'} ${a}%, transparent)`;
+        }
+        tr.appendChild(td);
+      }
+      t.appendChild(tr);
+    }
+    el.appendChild(t);
+  });
+
+  dash.draw('lucid-ev', (el) => {
+    NQ.clear(el);
+    const s = dash.data('zoo_lucid');
+    if (s.status === 'error') { el.textContent = 'Could not load the Lucid simulation.'; return; }
+    if (s.status !== 'ok' || !s.data.length) { el.textContent = '—'; return; }
+    const rows = s.data.filter((r) => r.vix_filter === NQ.vix).map((r) => ({ s: r.strategy, x: +r.risk_per_trade, v: +r.ev_per_eval, r }));
+    const series = d3.groups(rows, (d) => d.s).map(([n, p]) => [n, p.sort((a, b) => a.x - b.x)]).sort((a, b) => NQ.TOP.includes(a[0]) - NQ.TOP.includes(b[0]));
+    const h = 260, m = { t: 10, r: 12, b: 28, l: 56 };
+    const svg = NQ.svg(el, h).attr('aria-label', 'Expected value per Lucid evaluation by risk per trade, one line per strategy');
+    const w = +svg.attr('width');
+    const x = d3.scaleLinear().domain(d3.extent(rows, (d) => d.x)).range([m.l, w - m.r]);
+    const y = d3.scaleLinear().domain(d3.extent([0, ...rows.map((d) => d.v)])).nice().range([h - m.b, m.t]);
+    NQ.axisX(svg, x, h, m, 5, (v) => '$' + v);
+    NQ.axisY(svg, y, w, m, NQ.usdK);
+    svg.append('line').attr('x1', m.l).attr('x2', w - m.r).attr('y1', y(0)).attr('y2', y(0)).style('stroke', 'var(--cds-chart-reference)');
+    const tip = NQ.tip(el);
+    for (const [n, p] of series) {
+      const top = NQ.TOP.includes(n);
+      svg.append('path').datum(p).attr('d', d3.line().x((d) => x(d.x)).y((d) => y(d.v))).style('fill', 'none').style('stroke', NQ.color(n)).style('stroke-width', top ? 2.5 : 1.2).style('opacity', top ? 1 : 0.45);
+      svg.append('g').selectAll('circle').data(p).join('circle').attr('cx', (d) => x(d.x)).attr('cy', (d) => y(d.v)).attr('r', top ? 4 : 2.5).style('fill', NQ.color(n)).style('opacity', top ? 1 : 0.6)
+        .on('pointermove', (e, d) => { const [px, py] = d3.pointer(e, el); tip.textContent = `${d.s}, risk $${d.x}: value ${NQ.usd(d.v)} per eval, pass ${NQ.pct(+d.r.pass)}, fail ${NQ.pct(+d.r.fail)}`; NQ.place(el, tip, px, py); })
+        .on('pointerleave', () => { tip.hidden = true; });
+    }
   });
 </script>

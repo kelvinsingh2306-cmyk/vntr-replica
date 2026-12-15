@@ -1,0 +1,200 @@
+//@version=6
+// NQ 9:30 opening-range breakout, "strategy A" from the vntr-replica research (signal only, places no orders).
+// Rules (all times New York):
+//   1. Trade direction = 20-day trend: yesterday's 4:00 PM close above the average of the last 20 closes -> longs only,
+//      below -> shorts only (closes and ranges are the 9:30-4:00 session, built from this chart).
+//   2. Skip the day after a wild day: yesterday's 9:30-4:00 range bigger than 1.3x its 20-day average.
+//   3. The 9:30-9:45 range: its high and low. Round-5 filter: the 9:30-9:45 candle must move with the trend
+//      (green for longs, red for shorts), otherwise no trade.
+//   4. From 9:50 to 11:00, at each 5-minute close: the first close beyond the range decides. If it is on the trend side,
+//      enter at that close; if it is on the other side, no trade today.
+//      Lucid 25K cap: skip if the range is wider than 150 points (stop more than $300 away on 1 MNQ).
+//   5. Stop = entry -/+ the range size. Target = entry +/- 2x the range size. Otherwise exit at 4:00 PM. One trade a day.
+// Use a 1-minute or 5-minute chart of MNQ1! or NQ1!. It needs about 21 trading days of history on the chart.
+indicator("NQ 9:30 breakout - strategy A (signal only)", shorttitle = "NQ ORB A", overlay = true, max_lines_count = 300, max_labels_count = 300)
+
+// ---------------------------------------------------------------- inputs
+dollarsPerPoint = input.float(2.0, "Dollars per point per contract", tooltip = "MNQ = 2, NQ = 20")
+contracts = input.int(1, "Contracts", minval = 1)
+wildMult = input.float(1.3, "Skip if yesterday's range is above this many times its 20-day average")
+useCandle = input.bool(true, "Require the 9:30-9:45 candle to move with the trend")
+maxRangePts = input.float(150, "Skip if the 9:30-9:45 range is wider than this many points (0 = no limit)", tooltip = "150 points = $300 risk on 1 MNQ. Chosen for Lucid 25K's $1,000 max loss")
+alertFormat = input.string("Plain text", "Alert message format", options = ["Plain text", "TradersPost JSON"])
+jsonTicker = input.string("MNQ1!", "Ticker to put in JSON alerts", tooltip = "Use the exact symbol your automation service expects, for example MNQZ2026")
+showBox = input.bool(true, "Show today's status box")
+
+TZ = "America/New_York"
+LOOKBACK = 20
+
+// ---------------------------------------------------------------- time helpers
+tfOk = timeframe.isminutes and (timeframe.multiplier == 1 or timeframe.multiplier == 5)
+hm = hour(time, TZ) * 60 + minute(time, TZ)          // bar open time, minutes after midnight New York
+closeHm = hm + timeframe.multiplier                     // bar close time
+inRTH = hm >= 570 and hm < 960                          // 9:30 to 4:00
+newRTH = inRTH and (not inRTH[1] or dayofmonth(time, TZ) != dayofmonth(time[1], TZ))
+
+px(x) => str.tostring(math.round_to_mintick(x), "#.##")
+usd(x) => "$" + str.tostring(math.round(x))
+
+// ---------------------------------------------------------------- state
+var array<float> dCloses = array.new<float>()
+var array<float> dRanges = array.new<float>()
+var float rHi = na
+var float rLo = na
+var float rCl = na
+var bool histOk = false
+var int trendDir = 0
+var bool wild = false
+var float wildRatio = na
+var float orHi = na
+var float orLo = na
+var float orOp = na
+var float orCl = na
+var int orStart = na
+var int state = 0          // 0 = before 9:45, 1 = waiting for a breakout, 2 = in a trade, 3 = done for the day
+var string status = "Waiting for 9:30"
+var int side = 0
+var float entryPx = na
+var float stopPx = na
+var float tgtPx = na
+var int entryBar = na
+
+longSig = false
+shortSig = false
+
+dayAt(h, m) => timestamp(TZ, year(time, TZ), month(time, TZ), dayofmonth(time, TZ), h, m)
+
+if barstate.isconfirmed and tfOk
+    // ---- new session: store yesterday, work out today's trend and wild-day flag
+    if newRTH
+        if not na(rHi)
+            dCloses.push(rCl)
+            dRanges.push(rHi - rLo)
+            if dCloses.size() > 100
+                dCloses.shift()
+                dRanges.shift()
+        rHi := high
+        rLo := low
+        rCl := close
+        n = dCloses.size()
+        histOk := n >= LOOKBACK
+        trendDir := 0
+        wild := false
+        wildRatio := na
+        if histOk
+            sma = dCloses.slice(n - LOOKBACK, n).avg()
+            lastClose = dCloses.get(n - 1)
+            trendDir := lastClose > sma ? 1 : lastClose < sma ? -1 : 0
+            avgRange = dRanges.slice(n - LOOKBACK, n).avg()
+            wildRatio := dRanges.get(n - 1) / avgRange
+            wild := wildRatio > wildMult
+        orHi := high
+        orLo := low
+        orOp := open
+        orCl := close
+        orStart := time
+        state := 0
+        side := 0
+        status := "Building the 9:30-9:45 range"
+    else if inRTH
+        rHi := math.max(rHi, high)
+        rLo := math.min(rLo, low)
+        rCl := close
+        if hm < 585
+            orHi := math.max(orHi, high)
+            orLo := math.min(orLo, low)
+            orCl := close
+
+    // ---- 9:45: is today a trade day?
+    if inRTH and closeHm == 585 and state == 0
+        line.new(orStart, orHi, dayAt(11, 0), orHi, xloc.bar_time, color = color.gray, width = 1)
+        line.new(orStart, orLo, dayAt(11, 0), orLo, xloc.bar_time, color = color.gray, width = 1)
+        if not histOk
+            state := 3
+            status := "Not enough history on the chart (needs 21 trading days)"
+        else if wild
+            state := 3
+            status := "SKIP: yesterday was a wild day (" + str.tostring(wildRatio, "#.#") + "x normal range)"
+        else if trendDir == 0
+            state := 3
+            status := "SKIP: no clear trend"
+        else if maxRangePts > 0 and orHi - orLo > maxRangePts
+            state := 3
+            status := "SKIP: range " + str.tostring(orHi - orLo, "#.##") + " pts is wider than " + str.tostring(maxRangePts) + " (too much risk for the 25K)"
+        else if useCandle and (orCl - orOp) * trendDir <= 0
+            state := 3
+            status := "SKIP: the 9:30-9:45 candle went against the trend"
+        else
+            state := 1
+            status := "ARMED: " + (trendDir > 0 ? "LONG on a 5-min close above " + px(orHi) : "SHORT on a 5-min close below " + px(orLo)) + " before 11:00"
+
+    // ---- 9:50 to 11:00: first 5-minute close outside the range
+    isCheck = closeHm % 5 == 0 and closeHm >= 590 and closeHm <= 660
+    if state == 1 and inRTH and isCheck
+        up = close > orHi
+        dn = close < orLo
+        if up or dn
+            s = up ? 1 : -1
+            if s != trendDir
+                state := 3
+                status := "NO TRADE: the first breakout went against the trend"
+            else
+                rng = orHi - orLo
+                side := s
+                entryPx := close
+                stopPx := math.round_to_mintick(close - s * rng)
+                tgtPx := math.round_to_mintick(close + s * 2 * rng)
+                entryBar := bar_index
+                state := 2
+                longSig := s > 0
+                shortSig := s < 0
+                riskUsd = rng * dollarsPerPoint * contracts
+                status := (s > 0 ? "LONG " : "SHORT ") + str.tostring(contracts) + " at " + px(entryPx) + " | stop " + px(stopPx) + " | target " + px(tgtPx)
+                line.new(time, entryPx, dayAt(16, 0), entryPx, xloc.bar_time, color = color.blue, width = 2)
+                line.new(time, stopPx, dayAt(16, 0), stopPx, xloc.bar_time, color = color.red, width = 2)
+                line.new(time, tgtPx, dayAt(16, 0), tgtPx, xloc.bar_time, color = color.green, width = 2)
+                label.new(bar_index, s > 0 ? low : high, (s > 0 ? "LONG " : "SHORT ") + str.tostring(contracts) + "\nEntry " + px(entryPx) + "\nStop " + px(stopPx) + " (risk " + usd(riskUsd) + ")\nTarget " + px(tgtPx) + " (+" + usd(2 * riskUsd) + ")", style = s > 0 ? label.style_label_up : label.style_label_down, color = s > 0 ? color.new(color.green, 20) : color.new(color.red, 20), textcolor = color.white, size = size.small)
+                msg = alertFormat == "TradersPost JSON" ? '{"ticker":"' + jsonTicker + '","action":"' + (s > 0 ? "buy" : "sell") + '","quantity":' + str.tostring(contracts) + ',"takeProfit":{"limitPrice":' + px(tgtPx) + '},"stopLoss":{"type":"stop","stopPrice":' + px(stopPx) + '}}' : "NQ ORB A: " + status + " (risk " + usd(riskUsd) + (riskUsd > 600 ? ", wider than Lucid's $600 daily limit" : "") + ")"
+                alert(msg, alert.freq_once_per_bar_close)
+        if state == 1 and closeHm >= 660
+            state := 3
+            status := "NO TRADE: no breakout by 11:00"
+
+    // ---- manage the open trade (for the chart and the 4:00 PM exit alert; the broker's bracket does the real work)
+    if state == 2 and bar_index > entryBar
+        hitStop = side > 0 ? low <= stopPx : high >= stopPx
+        hitTgt = side > 0 ? high >= tgtPx : low <= tgtPx
+        exitPx = float(na)
+        why = ""
+        if hitStop
+            exitPx := side > 0 ? math.min(stopPx, open) : math.max(stopPx, open)
+            why := "stopped out"
+        else if hitTgt
+            exitPx := side > 0 ? math.max(tgtPx, open) : math.min(tgtPx, open)
+            why := "target hit"
+        else if closeHm >= 960
+            exitPx := close
+            why := "4:00 PM exit"
+            alert(alertFormat == "TradersPost JSON" ? '{"ticker":"' + jsonTicker + '","action":"exit"}' : "NQ ORB A: 4:00 PM, close the trade now", alert.freq_once_per_bar_close)
+        if not na(exitPx)
+            pnl = (exitPx - entryPx) * side * dollarsPerPoint * contracts
+            state := 3
+            status := "DONE: " + why + " at " + px(exitPx) + " (" + (pnl >= 0 ? "+" : "-") + usd(math.abs(pnl)) + " before costs)"
+            label.new(bar_index, side > 0 ? high : low, why + "\n" + (pnl >= 0 ? "+" : "-") + usd(math.abs(pnl)), style = side > 0 ? label.style_label_down : label.style_label_up, color = pnl >= 0 ? color.new(color.green, 40) : color.new(color.red, 40), textcolor = color.white, size = size.tiny)
+
+plotshape(longSig, "Long entry", shape.triangleup, location.belowbar, color.green, size = size.small)
+plotshape(shortSig, "Short entry", shape.triangledown, location.abovebar, color.red, size = size.small)
+
+// ---------------------------------------------------------------- status box
+var table box = table.new(position.top_right, 2, 5, bgcolor = color.new(color.black, 15), border_width = 1)
+if showBox and barstate.islast
+    table.cell(box, 0, 0, "Chart", text_color = color.silver, text_size = size.small)
+    table.cell(box, 1, 0, tfOk ? "OK" : "Use a 1-min or 5-min chart", text_color = tfOk ? color.white : color.orange, text_size = size.small)
+    table.cell(box, 0, 1, "Trend", text_color = color.silver, text_size = size.small)
+    table.cell(box, 1, 1, not histOk ? "needs 21 days of history" : trendDir > 0 ? "UP: longs only" : trendDir < 0 ? "DOWN: shorts only" : "flat", text_color = color.white, text_size = size.small)
+    table.cell(box, 0, 2, "Yesterday", text_color = color.silver, text_size = size.small)
+    table.cell(box, 1, 2, na(wildRatio) ? "-" : (wild ? "WILD (" : "normal (") + str.tostring(wildRatio, "#.#") + "x avg range)", text_color = wild ? color.orange : color.white, text_size = size.small)
+    table.cell(box, 0, 3, "Range", text_color = color.silver, text_size = size.small)
+    table.cell(box, 1, 3, na(orHi) ? "-" : px(orLo) + " to " + px(orHi) + " (" + str.tostring(orHi - orLo, "#.##") + " pts, risk " + usd((orHi - orLo) * dollarsPerPoint * contracts) + ")", text_color = color.white, text_size = size.small)
+    table.cell(box, 0, 4, "Today", text_color = color.silver, text_size = size.small)
+    table.cell(box, 1, 4, status, text_color = color.yellow, text_size = size.small)

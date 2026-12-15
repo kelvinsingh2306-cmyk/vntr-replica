@@ -59,5 +59,16 @@ def load(sym, iv="1h"):
 if __name__ == "__main__":
     if sys.argv[1:] == ["databento"]:
         download_databento()
+    elif sys.argv[1:] == ["databento-history"]:
+        # 2019 - Nov 2024 (about $7.60 of Databento credit), then merge with NQ_1m.csv into one parquet file
+        download_databento(start="2019-01-01", end="2024-12-01", out_name="NQ_1m_2019.csv")
+        a = pd.read_csv(DATA / "NQ_1m_2019.csv", index_col=0); b = pd.read_csv(DATA / "NQ_1m.csv", index_col=0)
+        df = pd.concat([a, b]); df.index = pd.to_datetime(df.index, utc=True)
+        df[~df.index.duplicated()].sort_index().to_parquet(DATA / "NQ_1m_full.parquet")
+    elif sys.argv[1:] == ["vix"]:
+        import yfinance as yf
+        v = yf.download("^VIX", start="2018-06-01", progress=False, auto_adjust=False)
+        v.columns = v.columns.get_level_values(0)
+        v[["Open", "High", "Low", "Close"]].to_csv(DATA / "VIX_1d.csv")
     else:
         download()
