@@ -14,7 +14,8 @@
      back inside max(band, VWAP); flat 16:00. Skip the day after a wild day.
 
 Data: Yahoo Finance NQ=F 5-minute bars (about 10 minutes delayed) and ^VIX daily.
-Writes results/dashboard/signal.json ({rows, meta}). Run any time after 9:50 ET.
+Writes results/dashboard/signal.json ({rows, meta}). Run any time after 9:50 ET. The newest Yahoo bar is
+still forming, so A and A7 only look at finished 5-minute bars.
 """
 import json
 import sys
@@ -80,7 +81,9 @@ def main():
     def a_row(key, name, cut):
         a = {"key": key, "strategy": name, "date": str(today.date()), "filters": filters}
 
-        first = t[(t.index.hour * 60 + t.index.minute) < 585]  # 9:30-9:44 bars
+        # Yahoo's last bar is still forming (its close can still move), so A only uses finished bars
+        done = t[t.index < now] if now.hour * 60 + now.minute < 960 else t
+        first = done[(done.index.hour * 60 + done.index.minute) < 585]  # 9:30-9:44 bars
         if wild:
             a.update(status="SKIP", levels="", reason=f"Yesterday was a wild day (its range was {float(ranges.iloc[-1]) / atr:.1f}x normal). A skips the day after a wild day.")
         elif len(first) < 3:
@@ -89,7 +92,7 @@ def main():
             hi, lo = float(first["High"].max()), float(first["Low"].min()); rng = hi - lo
             ent = hi if trend > 0 else lo
             drive = float(first["Close"].iloc[-1]) - float(first["Open"].iloc[0])
-            after = t[((t.index.hour * 60 + t.index.minute) >= 585) & ((t.index.hour * 60 + t.index.minute) < 660)]
+            after = done[((done.index.hour * 60 + done.index.minute) >= 585) & ((done.index.hour * 60 + done.index.minute) < 660)]
             trig = after[(after["Close"] > hi)] if trend > 0 else after[(after["Close"] < lo)]
             wrong = after[(after["Close"] < lo)] if trend > 0 else after[(after["Close"] > hi)]
             stop_pts = min(rng, A_MAX_RANGE) if cut else rng
