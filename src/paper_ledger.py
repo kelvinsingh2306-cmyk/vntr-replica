@@ -26,6 +26,7 @@ import pandas as pd
 ROOT = Path(__file__).resolve().parent.parent
 LEDGER = ROOT / "results" / "dashboard" / "paper_ledger.json"
 MNQ, COST, CAP, WILD = 2.0, 2.50, 150.0, 1.3
+EARLY_CLOSE = {"2026-11-27", "2026-12-24", "2027-11-26"}  # 1:15 PM ET closes: never traded (backtest keeps full sessions only)
 
 
 def yahoo(interval, period):
@@ -46,7 +47,7 @@ def rth(df):
 def day_context(d5, day):
     """20-day trend and wild-day flag known before `day` opens (same as signal2 / the backtest)."""
     r = rth(d5)
-    prev = r[r.index.normalize() < day]
+    prev = r[(r.index.normalize() < day) & ~r.index.normalize().strftime("%Y-%m-%d").isin(list(EARLY_CLOSE))]
     g = prev.groupby(prev.index.normalize())
     closes, ranges = g["Close"].last(), g["High"].max() - g["Low"].min()
     trend = 1 if closes.iloc[-1] > closes.iloc[-20:].mean() else -1
@@ -165,14 +166,19 @@ def main():
     if day.dayofweek >= 5 or not len(bars):
         print(f"{day.date()}: no NQ session data (weekend or holiday). Nothing logged.")
         return
+    half = str(day.date()) in EARLY_CLOSE
     last = bars.index.max()
-    if last.hour * 60 + last.minute < 15 * 60 + 55:
+    if not half and last.hour * 60 + last.minute < 15 * 60 + 55:
         print(f"{day.date()}: the session is not finished in the data yet (last bar {last:%H:%M}). Run again after 16:10 ET.")
         return
     trend, wild, ratio = day_context(d5, day)
     rows = []
     for key, cut in (("A", False), ("A7", True)):
-        r = simulate(bars, trend, wild, ratio, cut)
+        if half:
+            r = dict(decision="SKIP", why="Half day (NQ closes at 1:15 PM ET); the backtest skips half days.", side="", entry_time="", entry=None,
+                     stop=None, target=None, exit_time="", exit=None, result="", pnl=0.0, range_pts=None)
+        else:
+            r = simulate(bars, trend, wild, ratio, cut)
         rows.append({"key": f"{day.date()}|{key}", "date": str(day.date()), "strategy": key, "trend": "up" if trend > 0 else "down", **r})
     led = json.load(open(LEDGER)) if LEDGER.exists() else []
     led = [x for x in led if x["date"] != str(day.date())] + rows

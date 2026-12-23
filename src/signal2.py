@@ -34,6 +34,9 @@ OUT = ROOT / "results" / "dashboard"
 OUT.mkdir(parents=True, exist_ok=True)
 MNQ = 2.0
 WILD = 1.3
+# CME equity-futures early closes (1:15 PM ET). The backtests keep full sessions only, so these days
+# are never traded and are left out of the trend / wild-day history too.
+EARLY_CLOSE = {"2026-11-27", "2026-12-24", "2027-11-26"}
 
 
 def load():
@@ -60,7 +63,7 @@ def main():
     tod = df.index.hour * 60 + df.index.minute
     rth = df[(tod >= 570) & (tod < 960) & (df.index.dayofweek < 5)]
     days = sorted(set(rth.index.normalize()))
-    prev_days = [d for d in days if d < today]
+    prev_days = [d for d in days if d < today and str(d.date()) not in EARLY_CLOSE]
     g = rth[rth.index.normalize().isin(prev_days)].groupby(rth[rth.index.normalize().isin(prev_days)].index.normalize())
     closes, ranges = g["Close"].last(), g["High"].max() - g["Low"].min()
     atr = float(ranges.iloc[-20:].mean())
@@ -76,6 +79,20 @@ def main():
     filters = (f"20-day trend {'UP' if trend > 0 else 'DOWN'} ({side_word}); yesterday's VIX {vix_prev:.1f}; "
                f"{'Fed day; ' if fed else ''}{'yesterday was a wild day (range ' + format(float(ranges.iloc[-1]) / atr, '.1f') + 'x normal): A and C skip today' if wild else 'yesterday normal'}")
     rows = []
+    ny_now = pd.Timestamp.now(tz="America/New_York")
+    closed = ny_now.dayofweek < 5 and ny_now.normalize() > today and ny_now.hour * 60 + ny_now.minute >= 590
+    half = str(today.date()) in EARLY_CLOSE
+    if closed or half:
+        why = (f"No NQ bars for today ({ny_now:%a %b %-d}) in the data: a market holiday, or the data feed is late."
+               if closed else "Half day: NQ closes at 1:15 PM ET today. The backtests skip half days, so no paper trade.")
+        day = str(ny_now.date()) if closed else str(today.date())
+        rows = [{"key": k, "strategy": n, "date": day, "filters": filters, "status": "NO SESSION" if closed else "SKIP", "levels": "", "reason": why}
+                for k, n in (("A", "A: ORB 9:30 (15-min range)"), ("A7", "A7: ORB 9:30, round 7 (paper)"),
+                             ("B", "B: ORB 9:00-11:00"), ("C", "C: Noise-area momentum"))]
+        meta = [{"label": "Note", "value": f"Generated {ny_now:%Y-%m-%d %H:%M} ET. Paper trading only."}]
+        (OUT / "signal.json").write_text(json.dumps({"rows": rows, "meta": meta}, default=str))
+        print(("NO SESSION: " if closed else "HALF DAY: ") + why)
+        return
 
     # ---- A: ORB 9:30 (as now: skip big ranges) and A7 (round 7: on big ranges cut the stop to the limit)
     def a_row(key, name, cut):
