@@ -160,7 +160,8 @@ def main():
         print(weekly(pd.Timestamp(a.date) if a.date else pd.Timestamp.now(tz="America/New_York").tz_localize(None).normalize()))
         return
     d1, d5 = yahoo("1m", "7d"), yahoo("5m", "60d")
-    day = pd.Timestamp(a.date, tz="America/New_York") if a.date else d1.index.max().normalize()
+    # default: today's date in New York, so a holiday is reported as such instead of re-scoring the last session
+    day = pd.Timestamp(a.date, tz="America/New_York") if a.date else pd.Timestamp.now(tz="America/New_York").normalize()
     bars = rth(d1)
     bars = bars[bars.index.normalize() == day]
     if day.dayofweek >= 5 or not len(bars):
