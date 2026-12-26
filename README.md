@@ -46,3 +46,10 @@ python src/export_dashboard.py  # JSON row files for the dashboard
 - Hourly bars are coarse. 1-minute data (e.g. Databento) would sharpen every number.
 - About 2.4 years of history is one or two market regimes.
 - Topstep rules change; check topstep.com before relying on them.
+
+## Round 14: prop firms
+
+- `src/round14_firms.py` – rules and fees of 46 accounts at 13 firms, read 2026-12-26, with sources
+- `src/round14.py` – every strategy on every account, against a coin-flip copy of the same trades (`results/round14/firms.json`)
+- `src/round14_cuts.py` – rule cuts, pairs, money rules and stress tests (`results/round14/cuts.json`); `python src/round14_cuts.py stress` reruns only the last part
+- Needs `data/etf_{open,high,low,close}.csv` and `data/rates_index.csv` (free Yahoo daily bars for the round 13 ETFs, ^IRX, ^GSPC, ^NDX)
