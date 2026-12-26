@@ -1,0 +1,2334 @@
+{
+ "diagnosis": {
+  "A": {
+   "2019-26": {
+    "by": {
+     "side": {
+      "long": [
+       301,
+       0.5,
+       0.17,
+       50.5
+      ],
+      "short": [
+       97,
+       0.52,
+       0.41,
+       39.5
+      ]
+     },
+     "dow": {
+      "Friday": [
+       79,
+       0.58,
+       0.43,
+       33.7
+      ],
+      "Monday": [
+       70,
+       0.53,
+       0.24,
+       16.9
+      ],
+      "Thursday": [
+       78,
+       0.53,
+       0.34,
+       26.2
+      ],
+      "Tuesday": [
+       88,
+       0.44,
+       0.06,
+       5.5
+      ],
+      "Wednesday": [
+       83,
+       0.43,
+       0.09,
+       7.7
+      ]
+     },
+     "hour": {
+      "10:00-10:30": [
+       100,
+       0.5,
+       0.17,
+       17.4
+      ],
+      "10:30-11:00": [
+       16,
+       0.56,
+       -0.09,
+       -1.4
+      ],
+      "9:50-10:00": [
+       282,
+       0.5,
+       0.26,
+       74.0
+      ]
+     },
+     "vix": {
+      "(0, 15]": [
+       89,
+       0.47,
+       0.04,
+       3.7
+      ],
+      "(15, 20]": [
+       159,
+       0.52,
+       0.27,
+       42.9
+      ],
+      "(20, 30]": [
+       127,
+       0.5,
+       0.26,
+       33.1
+      ],
+      "(30, 99]": [
+       23,
+       0.52,
+       0.45,
+       10.3
+      ]
+     },
+     "vol": {
+      "(0.0, 0.01]": [
+       39,
+       0.46,
+       0.11,
+       4.2
+      ],
+      "(0.01, 0.0125]": [
+       80,
+       0.49,
+       0.14,
+       11.2
+      ],
+      "(0.0125, 0.02]": [
+       168,
+       0.48,
+       0.18,
+       30.5
+      ],
+      "(0.02, 1.0]": [
+       111,
+       0.55,
+       0.4,
+       44.1
+      ]
+     }
+    },
+    "losers": 199,
+    "full_stop_losses": 0.94,
+    "losers_never_up_0.25R": 0.33,
+    "losers_up_0.5R_first": 0.43,
+    "losers_up_1R_first": 0.15,
+    "loss_minutes_median": 59.0,
+    "win_minutes_median": 330.0,
+    "avg_win": 1.43,
+    "avg_loss": -0.98,
+    "profit_without_best_10": 70.1,
+    "profit": 90.0,
+    "winners_dip_median_r": 0.39
+   },
+   "2010-18": {
+    "by": {
+     "side": {
+      "long": [
+       251,
+       0.42,
+       0.03,
+       7.5
+      ],
+      "short": [
+       101,
+       0.39,
+       0.07,
+       7.4
+      ]
+     },
+     "dow": {
+      "Friday": [
+       49,
+       0.39,
+       0.0,
+       0.2
+      ],
+      "Monday": [
+       76,
+       0.45,
+       0.07,
+       5.5
+      ],
+      "Thursday": [
+       74,
+       0.47,
+       0.24,
+       17.7
+      ],
+      "Tuesday": [
+       74,
+       0.36,
+       -0.09,
+       -6.4
+      ],
+      "Wednesday": [
+       79,
+       0.37,
+       -0.03,
+       -2.0
+      ]
+     },
+     "hour": {
+      "10:00-10:30": [
+       97,
+       0.38,
+       -0.01,
+       -1.2
+      ],
+      "10:30-11:00": [
+       20,
+       0.35,
+       -0.32,
+       -6.4
+      ],
+      "9:50-10:00": [
+       235,
+       0.43,
+       0.1,
+       22.5
+      ]
+     },
+     "vix": {
+      "(0, 15]": [
+       165,
+       0.45,
+       0.14,
+       22.7
+      ],
+      "(15, 20]": [
+       116,
+       0.36,
+       -0.08,
+       -9.4
+      ],
+      "(20, 30]": [
+       51,
+       0.39,
+       0.05,
+       2.4
+      ],
+      "(30, 99]": [
+       20,
+       0.35,
+       -0.04,
+       -0.8
+      ]
+     },
+     "vol": {
+      "(0.0, 0.01]": [
+       115,
+       0.39,
+       -0.01,
+       -1.3
+      ],
+      "(0.01, 0.0125]": [
+       91,
+       0.51,
+       0.29,
+       26.2
+      ],
+      "(0.0125, 0.02]": [
+       108,
+       0.37,
+       -0.07,
+       -7.8
+      ],
+      "(0.02, 1.0]": [
+       38,
+       0.34,
+       -0.06,
+       -2.3
+      ]
+     }
+    },
+    "losers": 208,
+    "full_stop_losses": 0.93,
+    "losers_never_up_0.25R": 0.32,
+    "losers_up_0.5R_first": 0.45,
+    "losers_up_1R_first": 0.14,
+    "loss_minutes_median": 64.5,
+    "win_minutes_median": 284.5,
+    "avg_win": 1.5,
+    "avg_loss": -0.96,
+    "profit_without_best_10": -5.0,
+    "profit": 14.9,
+    "winners_dip_median_r": 0.36
+   }
+  },
+  "A7": {
+   "2019-26": {
+    "by": {
+     "side": {
+      "long": [
+       391,
+       0.49,
+       0.17,
+       64.7
+      ],
+      "short": [
+       144,
+       0.53,
+       0.55,
+       79.7
+      ]
+     },
+     "dow": {
+      "Friday": [
+       107,
+       0.57,
+       0.4,
+       42.6
+      ],
+      "Monday": [
+       99,
+       0.55,
+       0.32,
+       32.1
+      ],
+      "Thursday": [
+       104,
+       0.49,
+       0.34,
+       35.4
+      ],
+      "Tuesday": [
+       117,
+       0.46,
+       0.14,
+       16.0
+      ],
+      "Wednesday": [
+       108,
+       0.46,
+       0.17,
+       18.2
+      ]
+     },
+     "hour": {
+      "10:00-10:30": [
+       128,
+       0.48,
+       0.13,
+       16.7
+      ],
+      "10:30-11:00": [
+       23,
+       0.52,
+       -0.11,
+       -2.4
+      ],
+      "9:50-10:00": [
+       384,
+       0.51,
+       0.34,
+       130.0
+      ]
+     },
+     "vix": {
+      "(0, 15]": [
+       125,
+       0.49,
+       0.13,
+       16.8
+      ],
+      "(15, 20]": [
+       220,
+       0.51,
+       0.29,
+       64.1
+      ],
+      "(20, 30]": [
+       161,
+       0.5,
+       0.3,
+       48.0
+      ],
+      "(30, 99]": [
+       29,
+       0.55,
+       0.53,
+       15.4
+      ]
+     },
+     "vol": {
+      "(0.0, 0.01]": [
+       62,
+       0.47,
+       0.14,
+       8.4
+      ],
+      "(0.01, 0.0125]": [
+       119,
+       0.49,
+       0.21,
+       24.9
+      ],
+      "(0.0125, 0.02]": [
+       223,
+       0.5,
+       0.27,
+       60.1
+      ],
+      "(0.02, 1.0]": [
+       131,
+       0.55,
+       0.39,
+       50.9
+      ]
+     }
+    },
+    "losers": 265,
+    "full_stop_losses": 0.91,
+    "losers_never_up_0.25R": 0.32,
+    "losers_up_0.5R_first": 0.44,
+    "losers_up_1R_first": 0.15,
+    "loss_minutes_median": 69.0,
+    "win_minutes_median": 345.0,
+    "avg_win": 1.47,
+    "avg_loss": -0.95,
+    "profit_without_best_10": 112.3,
+    "profit": 144.4,
+    "winners_dip_median_r": 0.4
+   },
+   "2010-18": {
+    "by": {
+     "side": {
+      "long": [
+       335,
+       0.41,
+       -0.0,
+       -0.9
+      ],
+      "short": [
+       140,
+       0.37,
+       0.01,
+       1.9
+      ]
+     },
+     "dow": {
+      "Friday": [
+       70,
+       0.39,
+       -0.02,
+       -1.4
+      ],
+      "Monday": [
+       113,
+       0.44,
+       0.01,
+       1.5
+      ],
+      "Thursday": [
+       106,
+       0.42,
+       0.08,
+       8.3
+      ],
+      "Tuesday": [
+       94,
+       0.38,
+       -0.06,
+       -5.2
+      ],
+      "Wednesday": [
+       92,
+       0.36,
+       -0.02,
+       -2.1
+      ]
+     },
+     "hour": {
+      "10:00-10:30": [
+       125,
+       0.4,
+       -0.01,
+       -1.7
+      ],
+      "10:30-11:00": [
+       25,
+       0.4,
+       -0.23,
+       -5.7
+      ],
+      "9:50-10:00": [
+       325,
+       0.4,
+       0.03,
+       8.5
+      ]
+     },
+     "vix": {
+      "(0, 15]": [
+       235,
+       0.44,
+       0.06,
+       14.1
+      ],
+      "(15, 20]": [
+       147,
+       0.38,
+       -0.01,
+       -1.4
+      ],
+      "(20, 30]": [
+       70,
+       0.34,
+       -0.14,
+       -10.0
+      ],
+      "(30, 99]": [
+       23,
+       0.35,
+       -0.07,
+       -1.7
+      ]
+     },
+     "vol": {
+      "(0.0, 0.01]": [
+       181,
+       0.38,
+       -0.08,
+       -14.5
+      ],
+      "(0.01, 0.0125]": [
+       114,
+       0.53,
+       0.35,
+       40.1
+      ],
+      "(0.0125, 0.02]": [
+       139,
+       0.35,
+       -0.15,
+       -20.4
+      ],
+      "(0.02, 1.0]": [
+       41,
+       0.34,
+       -0.1,
+       -4.1
+      ]
+     }
+    },
+    "losers": 284,
+    "full_stop_losses": 0.93,
+    "losers_never_up_0.25R": 0.3,
+    "losers_up_0.5R_first": 0.46,
+    "losers_up_1R_first": 0.16,
+    "loss_minutes_median": 70.5,
+    "win_minutes_median": 325.0,
+    "avg_win": 1.43,
+    "avg_loss": -0.96,
+    "profit_without_best_10": -25.1,
+    "profit": 1.0,
+    "winners_dip_median_r": 0.32
+   }
+  }
+ },
+ "ideas": [
+  {
+   "base": "A",
+   "idea": "plain rule",
+   "dev": {
+    "trades": 398,
+    "win": 0.5,
+    "avg_r": 0.226,
+    "lo90": 0.12,
+    "hi90": 0.333,
+    "p": 0.0002,
+    "pf": 1.46,
+    "total_r": 90.0,
+    "worst_dip_r": -8.9,
+    "sharpe": 1.23
+   },
+   "d1922": {
+    "trades": 207,
+    "win": 0.507,
+    "avg_r": 0.226,
+    "lo90": 0.079,
+    "hi90": 0.374,
+    "p": 0.0065,
+    "pf": 1.47,
+    "total_r": 46.7,
+    "worst_dip_r": -7.7,
+    "sharpe": 1.25
+   },
+   "d2326": {
+    "trades": 191,
+    "win": 0.492,
+    "avg_r": 0.227,
+    "lo90": 0.071,
+    "hi90": 0.384,
+    "p": 0.0086,
+    "pf": 1.46,
+    "total_r": 43.3,
+    "worst_dip_r": -8.9,
+    "sharpe": 1.2
+   },
+   "sent": false,
+   "old": {
+    "trades": 352,
+    "win": 0.409,
+    "avg_r": 0.042,
+    "lo90": -0.071,
+    "hi90": 0.155,
+    "p": 0.267,
+    "pf": 1.07,
+    "total_r": 14.9,
+    "worst_dip_r": -19.4,
+    "sharpe": 0.21
+   },
+   "passes": false
+  },
+  {
+   "base": "A",
+   "idea": "out when a 5-min bar closes back inside the range",
+   "dev": {
+    "trades": 398,
+    "win": 0.234,
+    "avg_r": 0.113,
+    "lo90": 0.039,
+    "hi90": 0.189,
+    "p": 0.0066,
+    "pf": 1.41,
+    "total_r": 45.2,
+    "worst_dip_r": -6.7,
+    "sharpe": 0.87
+   },
+   "d1922": {
+    "trades": 207,
+    "win": 0.227,
+    "avg_r": 0.118,
+    "lo90": 0.019,
+    "hi90": 0.22,
+    "p": 0.0299,
+    "pf": 1.45,
+    "total_r": 24.4,
+    "worst_dip_r": -6.1,
+    "sharpe": 0.95
+   },
+   "d2326": {
+    "trades": 191,
+    "win": 0.241,
+    "avg_r": 0.108,
+    "lo90": -0.001,
+    "hi90": 0.224,
+    "p": 0.06,
+    "pf": 1.37,
+    "total_r": 20.7,
+    "worst_dip_r": -6.7,
+    "sharpe": 0.8
+   },
+   "sent": false
+  },
+  {
+   "base": "A",
+   "idea": "out when a 5-min bar closes past the middle of the range",
+   "dev": {
+    "trades": 398,
+    "win": 0.447,
+    "avg_r": 0.198,
+    "lo90": 0.096,
+    "hi90": 0.301,
+    "p": 0.0005,
+    "pf": 1.43,
+    "total_r": 78.9,
+    "worst_dip_r": -9.9,
+    "sharpe": 1.13
+   },
+   "d1922": {
+    "trades": 207,
+    "win": 0.459,
+    "avg_r": 0.226,
+    "lo90": 0.087,
+    "hi90": 0.366,
+    "p": 0.0052,
+    "pf": 1.5,
+    "total_r": 46.7,
+    "worst_dip_r": -9.9,
+    "sharpe": 1.3
+   },
+   "d2326": {
+    "trades": 191,
+    "win": 0.435,
+    "avg_r": 0.169,
+    "lo90": 0.023,
+    "hi90": 0.318,
+    "p": 0.0311,
+    "pf": 1.36,
+    "total_r": 32.2,
+    "worst_dip_r": -8.8,
+    "sharpe": 0.94
+   },
+   "sent": false
+  },
+  {
+   "base": "A",
+   "idea": "out after 30 min if not in profit",
+   "dev": {
+    "trades": 398,
+    "win": 0.372,
+    "avg_r": 0.14,
+    "lo90": 0.047,
+    "hi90": 0.235,
+    "p": 0.0075,
+    "pf": 1.34,
+    "total_r": 55.9,
+    "worst_dip_r": -7.1,
+    "sharpe": 0.87
+   },
+   "d1922": {
+    "trades": 207,
+    "win": 0.377,
+    "avg_r": 0.143,
+    "lo90": 0.015,
+    "hi90": 0.272,
+    "p": 0.0345,
+    "pf": 1.35,
+    "total_r": 29.5,
+    "worst_dip_r": -6.1,
+    "sharpe": 0.9
+   },
+   "d2326": {
+    "trades": 191,
+    "win": 0.366,
+    "avg_r": 0.138,
+    "lo90": 0.003,
+    "hi90": 0.275,
+    "p": 0.0493,
+    "pf": 1.34,
+    "total_r": 26.3,
+    "worst_dip_r": -7.1,
+    "sharpe": 0.84
+   },
+   "sent": false
+  },
+  {
+   "base": "A",
+   "idea": "out after 60 min if not in profit",
+   "dev": {
+    "trades": 398,
+    "win": 0.415,
+    "avg_r": 0.181,
+    "lo90": 0.081,
+    "hi90": 0.281,
+    "p": 0.001,
+    "pf": 1.41,
+    "total_r": 72.0,
+    "worst_dip_r": -9.1,
+    "sharpe": 1.05
+   },
+   "d1922": {
+    "trades": 207,
+    "win": 0.411,
+    "avg_r": 0.183,
+    "lo90": 0.049,
+    "hi90": 0.321,
+    "p": 0.0148,
+    "pf": 1.43,
+    "total_r": 38.0,
+    "worst_dip_r": -9.1,
+    "sharpe": 1.1
+   },
+   "d2326": {
+    "trades": 191,
+    "win": 0.419,
+    "avg_r": 0.178,
+    "lo90": 0.034,
+    "hi90": 0.325,
+    "p": 0.0227,
+    "pf": 1.4,
+    "total_r": 34.0,
+    "worst_dip_r": -8.3,
+    "sharpe": 1.01
+   },
+   "sent": false
+  },
+  {
+   "base": "A",
+   "idea": "out after 120 min if not in profit",
+   "dev": {
+    "trades": 398,
+    "win": 0.445,
+    "avg_r": 0.212,
+    "lo90": 0.108,
+    "hi90": 0.316,
+    "p": 0.0001,
+    "pf": 1.45,
+    "total_r": 84.3,
+    "worst_dip_r": -9.4,
+    "sharpe": 1.18
+   },
+   "d1922": {
+    "trades": 207,
+    "win": 0.449,
+    "avg_r": 0.224,
+    "lo90": 0.081,
+    "hi90": 0.367,
+    "p": 0.0056,
+    "pf": 1.5,
+    "total_r": 46.4,
+    "worst_dip_r": -7.9,
+    "sharpe": 1.28
+   },
+   "d2326": {
+    "trades": 191,
+    "win": 0.44,
+    "avg_r": 0.199,
+    "lo90": 0.047,
+    "hi90": 0.353,
+    "p": 0.0172,
+    "pf": 1.41,
+    "total_r": 37.9,
+    "worst_dip_r": -9.4,
+    "sharpe": 1.07
+   },
+   "sent": false
+  },
+  {
+   "base": "A",
+   "idea": "after +1R, trail the stop 1R behind",
+   "dev": {
+    "trades": 398,
+    "win": 0.57,
+    "avg_r": 0.177,
+    "lo90": 0.083,
+    "hi90": 0.272,
+    "p": 0.001,
+    "pf": 1.42,
+    "total_r": 70.3,
+    "worst_dip_r": -8.6,
+    "sharpe": 1.07
+   },
+   "d1922": {
+    "trades": 207,
+    "win": 0.565,
+    "avg_r": 0.158,
+    "lo90": 0.027,
+    "hi90": 0.292,
+    "p": 0.0261,
+    "pf": 1.37,
+    "total_r": 32.7,
+    "worst_dip_r": -7.9,
+    "sharpe": 0.98
+   },
+   "d2326": {
+    "trades": 191,
+    "win": 0.576,
+    "avg_r": 0.197,
+    "lo90": 0.059,
+    "hi90": 0.336,
+    "p": 0.0096,
+    "pf": 1.48,
+    "total_r": 37.6,
+    "worst_dip_r": -8.6,
+    "sharpe": 1.17
+   },
+   "sent": false
+  },
+  {
+   "base": "A",
+   "idea": "after +1R, trail the stop 0.5R behind",
+   "dev": {
+    "trades": 398,
+    "win": 0.575,
+    "avg_r": 0.121,
+    "lo90": 0.036,
+    "hi90": 0.207,
+    "p": 0.01,
+    "pf": 1.29,
+    "total_r": 48.0,
+    "worst_dip_r": -9.1,
+    "sharpe": 0.83
+   },
+   "d1922": {
+    "trades": 207,
+    "win": 0.57,
+    "avg_r": 0.093,
+    "lo90": -0.023,
+    "hi90": 0.21,
+    "p": 0.0945,
+    "pf": 1.22,
+    "total_r": 19.3,
+    "worst_dip_r": -9.1,
+    "sharpe": 0.65
+   },
+   "d2326": {
+    "trades": 191,
+    "win": 0.581,
+    "avg_r": 0.15,
+    "lo90": 0.028,
+    "hi90": 0.274,
+    "p": 0.0218,
+    "pf": 1.37,
+    "total_r": 28.7,
+    "worst_dip_r": -8.6,
+    "sharpe": 1.01
+   },
+   "sent": false
+  },
+  {
+   "base": "A",
+   "idea": "take half at +1R, hold the rest",
+   "dev": {
+    "trades": 398,
+    "win": 0.513,
+    "avg_r": 0.169,
+    "lo90": 0.08,
+    "hi90": 0.258,
+    "p": 0.0006,
+    "pf": 1.4,
+    "total_r": 67.1,
+    "worst_dip_r": -8.5,
+    "sharpe": 1.1
+   },
+   "d1922": {
+    "trades": 207,
+    "win": 0.522,
+    "avg_r": 0.156,
+    "lo90": 0.033,
+    "hi90": 0.281,
+    "p": 0.019,
+    "pf": 1.36,
+    "total_r": 32.4,
+    "worst_dip_r": -7.1,
+    "sharpe": 1.04
+   },
+   "d2326": {
+    "trades": 191,
+    "win": 0.503,
+    "avg_r": 0.182,
+    "lo90": 0.053,
+    "hi90": 0.311,
+    "p": 0.01,
+    "pf": 1.44,
+    "total_r": 34.7,
+    "worst_dip_r": -8.5,
+    "sharpe": 1.16
+   },
+   "sent": false
+  },
+  {
+   "base": "A",
+   "idea": "take half at +1R, rest at breakeven",
+   "dev": {
+    "trades": 398,
+    "win": 0.575,
+    "avg_r": 0.143,
+    "lo90": 0.058,
+    "hi90": 0.23,
+    "p": 0.0027,
+    "pf": 1.34,
+    "total_r": 57.1,
+    "worst_dip_r": -8.0,
+    "sharpe": 0.97
+   },
+   "d1922": {
+    "trades": 207,
+    "win": 0.57,
+    "avg_r": 0.132,
+    "lo90": 0.013,
+    "hi90": 0.253,
+    "p": 0.0357,
+    "pf": 1.31,
+    "total_r": 27.4,
+    "worst_dip_r": -8.0,
+    "sharpe": 0.91
+   },
+   "d2326": {
+    "trades": 191,
+    "win": 0.581,
+    "avg_r": 0.155,
+    "lo90": 0.031,
+    "hi90": 0.279,
+    "p": 0.0181,
+    "pf": 1.38,
+    "total_r": 29.7,
+    "worst_dip_r": -8.0,
+    "sharpe": 1.04
+   },
+   "sent": false
+  },
+  {
+   "base": "A",
+   "idea": "take half at +0.5R, hold the rest",
+   "dev": {
+    "trades": 398,
+    "win": 0.518,
+    "avg_r": 0.142,
+    "lo90": 0.07,
+    "hi90": 0.217,
+    "p": 0.0005,
+    "pf": 1.42,
+    "total_r": 56.6,
+    "worst_dip_r": -7.3,
+    "sharpe": 1.12
+   },
+   "d1922": {
+    "trades": 207,
+    "win": 0.522,
+    "avg_r": 0.123,
+    "lo90": 0.018,
+    "hi90": 0.226,
+    "p": 0.0252,
+    "pf": 1.35,
+    "total_r": 25.4,
+    "worst_dip_r": -6.0,
+    "sharpe": 0.98
+   },
+   "d2326": {
+    "trades": 191,
+    "win": 0.513,
+    "avg_r": 0.163,
+    "lo90": 0.058,
+    "hi90": 0.268,
+    "p": 0.005,
+    "pf": 1.51,
+    "total_r": 31.2,
+    "worst_dip_r": -7.3,
+    "sharpe": 1.28
+   },
+   "sent": false
+  },
+  {
+   "base": "A",
+   "idea": "overnight gap agrees with the trade",
+   "dev": {
+    "trades": 214,
+    "win": 0.519,
+    "avg_r": 0.251,
+    "lo90": 0.106,
+    "hi90": 0.397,
+    "p": 0.0026,
+    "pf": 1.53,
+    "total_r": 53.7,
+    "worst_dip_r": -8.9,
+    "sharpe": 1.0
+   },
+   "d1922": {
+    "trades": 115,
+    "win": 0.513,
+    "avg_r": 0.224,
+    "lo90": 0.031,
+    "hi90": 0.42,
+    "p": 0.0307,
+    "pf": 1.47,
+    "total_r": 25.7,
+    "worst_dip_r": -7.7,
+    "sharpe": 0.94
+   },
+   "d2326": {
+    "trades": 99,
+    "win": 0.525,
+    "avg_r": 0.283,
+    "lo90": 0.071,
+    "hi90": 0.498,
+    "p": 0.0147,
+    "pf": 1.6,
+    "total_r": 28.0,
+    "worst_dip_r": -8.9,
+    "sharpe": 1.07
+   },
+   "sent": false
+  },
+  {
+   "base": "A",
+   "idea": "fair value gap our way since 9:30",
+   "dev": {
+    "trades": 172,
+    "win": 0.523,
+    "avg_r": 0.261,
+    "lo90": 0.101,
+    "hi90": 0.424,
+    "p": 0.0039,
+    "pf": 1.56,
+    "total_r": 44.8,
+    "worst_dip_r": -7.9,
+    "sharpe": 0.93
+   },
+   "d1922": {
+    "trades": 97,
+    "win": 0.505,
+    "avg_r": 0.208,
+    "lo90": -0.003,
+    "hi90": 0.421,
+    "p": 0.0544,
+    "pf": 1.43,
+    "total_r": 20.2,
+    "worst_dip_r": -7.9,
+    "sharpe": 0.79
+   },
+   "d2326": {
+    "trades": 75,
+    "win": 0.547,
+    "avg_r": 0.329,
+    "lo90": 0.087,
+    "hi90": 0.572,
+    "p": 0.0126,
+    "pf": 1.77,
+    "total_r": 24.7,
+    "worst_dip_r": -4.0,
+    "sharpe": 1.1
+   },
+   "sent": false
+  },
+  {
+   "base": "A",
+   "idea": "RSI (5-min) on our side of 50",
+   "dev": {
+    "trades": 359,
+    "win": 0.513,
+    "avg_r": 0.248,
+    "lo90": 0.137,
+    "hi90": 0.359,
+    "p": 0.0003,
+    "pf": 1.52,
+    "total_r": 89.0,
+    "worst_dip_r": -10.1,
+    "sharpe": 1.28
+   },
+   "d1922": {
+    "trades": 189,
+    "win": 0.519,
+    "avg_r": 0.243,
+    "lo90": 0.092,
+    "hi90": 0.394,
+    "p": 0.0039,
+    "pf": 1.52,
+    "total_r": 45.8,
+    "worst_dip_r": -10.1,
+    "sharpe": 1.29
+   },
+   "d2326": {
+    "trades": 170,
+    "win": 0.506,
+    "avg_r": 0.254,
+    "lo90": 0.091,
+    "hi90": 0.418,
+    "p": 0.0059,
+    "pf": 1.53,
+    "total_r": 43.2,
+    "worst_dip_r": -6.2,
+    "sharpe": 1.27
+   },
+   "sent": true,
+   "old": {
+    "trades": 310,
+    "win": 0.413,
+    "avg_r": 0.037,
+    "lo90": -0.081,
+    "hi90": 0.157,
+    "p": 0.3024,
+    "pf": 1.07,
+    "total_r": 11.6,
+    "worst_dip_r": -24.2,
+    "sharpe": 0.18
+   },
+   "passes": false
+  },
+  {
+   "base": "A",
+   "idea": "no sweep of the other side first",
+   "dev": {
+    "trades": 288,
+    "win": 0.5,
+    "avg_r": 0.223,
+    "lo90": 0.099,
+    "hi90": 0.348,
+    "p": 0.0017,
+    "pf": 1.46,
+    "total_r": 64.2,
+    "worst_dip_r": -10.2,
+    "sharpe": 1.03
+   },
+   "d1922": {
+    "trades": 155,
+    "win": 0.497,
+    "avg_r": 0.175,
+    "lo90": 0.01,
+    "hi90": 0.343,
+    "p": 0.0428,
+    "pf": 1.36,
+    "total_r": 27.2,
+    "worst_dip_r": -10.1,
+    "sharpe": 0.86
+   },
+   "d2326": {
+    "trades": 133,
+    "win": 0.504,
+    "avg_r": 0.279,
+    "lo90": 0.09,
+    "hi90": 0.471,
+    "p": 0.0083,
+    "pf": 1.57,
+    "total_r": 37.1,
+    "worst_dip_r": -10.2,
+    "sharpe": 1.2
+   },
+   "sent": false
+  },
+  {
+   "base": "A",
+   "idea": "already beyond the overnight high/low",
+   "dev": {
+    "trades": 195,
+    "win": 0.528,
+    "avg_r": 0.253,
+    "lo90": 0.106,
+    "hi90": 0.4,
+    "p": 0.0026,
+    "pf": 1.55,
+    "total_r": 49.3,
+    "worst_dip_r": -6.2,
+    "sharpe": 0.98
+   },
+   "d1922": {
+    "trades": 110,
+    "win": 0.518,
+    "avg_r": 0.204,
+    "lo90": 0.007,
+    "hi90": 0.4,
+    "p": 0.0432,
+    "pf": 1.43,
+    "total_r": 22.4,
+    "worst_dip_r": -6.2,
+    "sharpe": 0.85
+   },
+   "d2326": {
+    "trades": 85,
+    "win": 0.541,
+    "avg_r": 0.316,
+    "lo90": 0.093,
+    "hi90": 0.545,
+    "p": 0.0112,
+    "pf": 1.72,
+    "total_r": 26.9,
+    "worst_dip_r": -5.9,
+    "sharpe": 1.12
+   },
+   "sent": false
+  },
+  {
+   "base": "A",
+   "idea": "VIX 15 or higher",
+   "dev": {
+    "trades": 309,
+    "win": 0.508,
+    "avg_r": 0.279,
+    "lo90": 0.154,
+    "hi90": 0.403,
+    "p": 0.0001,
+    "pf": 1.58,
+    "total_r": 86.3,
+    "worst_dip_r": -7.9,
+    "sharpe": 1.3
+   },
+   "d1922": {
+    "trades": 173,
+    "win": 0.509,
+    "avg_r": 0.265,
+    "lo90": 0.103,
+    "hi90": 0.427,
+    "p": 0.0041,
+    "pf": 1.55,
+    "total_r": 45.8,
+    "worst_dip_r": -7.7,
+    "sharpe": 1.32
+   },
+   "d2326": {
+    "trades": 136,
+    "win": 0.507,
+    "avg_r": 0.298,
+    "lo90": 0.107,
+    "hi90": 0.488,
+    "p": 0.0043,
+    "pf": 1.62,
+    "total_r": 40.5,
+    "worst_dip_r": -7.9,
+    "sharpe": 1.29
+   },
+   "sent": true,
+   "old": {
+    "trades": 187,
+    "win": 0.369,
+    "avg_r": -0.042,
+    "lo90": -0.198,
+    "hi90": 0.119,
+    "p": 0.6655,
+    "pf": 0.93,
+    "total_r": -7.8,
+    "worst_dip_r": -19.4,
+    "sharpe": -0.15
+   },
+   "passes": false
+  },
+  {
+   "base": "A",
+   "idea": "daily range at least 1% of price",
+   "dev": {
+    "trades": 359,
+    "win": 0.504,
+    "avg_r": 0.239,
+    "lo90": 0.125,
+    "hi90": 0.352,
+    "p": 0.0004,
+    "pf": 1.49,
+    "total_r": 85.8,
+    "worst_dip_r": -9.2,
+    "sharpe": 1.22
+   },
+   "d1922": {
+    "trades": 181,
+    "win": 0.508,
+    "avg_r": 0.237,
+    "lo90": 0.082,
+    "hi90": 0.395,
+    "p": 0.0071,
+    "pf": 1.49,
+    "total_r": 42.9,
+    "worst_dip_r": -7.7,
+    "sharpe": 1.23
+   },
+   "d2326": {
+    "trades": 178,
+    "win": 0.5,
+    "avg_r": 0.241,
+    "lo90": 0.079,
+    "hi90": 0.404,
+    "p": 0.0071,
+    "pf": 1.49,
+    "total_r": 42.9,
+    "worst_dip_r": -9.2,
+    "sharpe": 1.22
+   },
+   "sent": false
+  },
+  {
+   "base": "A",
+   "idea": "daily range at least 1.25% of price",
+   "dev": {
+    "trades": 279,
+    "win": 0.509,
+    "avg_r": 0.267,
+    "lo90": 0.138,
+    "hi90": 0.396,
+    "p": 0.0003,
+    "pf": 1.56,
+    "total_r": 74.6,
+    "worst_dip_r": -7.2,
+    "sharpe": 1.19
+   },
+   "d1922": {
+    "trades": 153,
+    "win": 0.516,
+    "avg_r": 0.282,
+    "lo90": 0.106,
+    "hi90": 0.455,
+    "p": 0.0039,
+    "pf": 1.59,
+    "total_r": 43.1,
+    "worst_dip_r": -6.7,
+    "sharpe": 1.31
+   },
+   "d2326": {
+    "trades": 126,
+    "win": 0.5,
+    "avg_r": 0.25,
+    "lo90": 0.054,
+    "hi90": 0.444,
+    "p": 0.0175,
+    "pf": 1.51,
+    "total_r": 31.5,
+    "worst_dip_r": -7.2,
+    "sharpe": 1.06
+   },
+   "sent": false
+  },
+  {
+   "base": "A",
+   "idea": "longs only",
+   "dev": {
+    "trades": 301,
+    "win": 0.495,
+    "avg_r": 0.168,
+    "lo90": 0.049,
+    "hi90": 0.289,
+    "p": 0.0118,
+    "pf": 1.34,
+    "total_r": 50.5,
+    "worst_dip_r": -8.0,
+    "sharpe": 0.82
+   },
+   "d1922": {
+    "trades": 158,
+    "win": 0.513,
+    "avg_r": 0.2,
+    "lo90": 0.037,
+    "hi90": 0.367,
+    "p": 0.0249,
+    "pf": 1.42,
+    "total_r": 31.6,
+    "worst_dip_r": -8.0,
+    "sharpe": 1.0
+   },
+   "d2326": {
+    "trades": 143,
+    "win": 0.476,
+    "avg_r": 0.132,
+    "lo90": -0.04,
+    "hi90": 0.308,
+    "p": 0.1086,
+    "pf": 1.26,
+    "total_r": 18.9,
+    "worst_dip_r": -8.0,
+    "sharpe": 0.63
+   },
+   "sent": false
+  },
+  {
+   "base": "A",
+   "idea": "shorts only",
+   "dev": {
+    "trades": 97,
+    "win": 0.515,
+    "avg_r": 0.407,
+    "lo90": 0.175,
+    "hi90": 0.647,
+    "p": 0.0029,
+    "pf": 1.86,
+    "total_r": 39.5,
+    "worst_dip_r": -7.8,
+    "sharpe": 0.98
+   },
+   "d1922": {
+    "trades": 49,
+    "win": 0.49,
+    "avg_r": 0.309,
+    "lo90": -0.019,
+    "hi90": 0.637,
+    "p": 0.0612,
+    "pf": 1.61,
+    "total_r": 15.1,
+    "worst_dip_r": -7.8,
+    "sharpe": 0.76
+   },
+   "d2326": {
+    "trades": 48,
+    "win": 0.542,
+    "avg_r": 0.508,
+    "lo90": 0.178,
+    "hi90": 0.841,
+    "p": 0.0057,
+    "pf": 2.16,
+    "total_r": 24.4,
+    "worst_dip_r": -6.1,
+    "sharpe": 1.2
+   },
+   "sent": false
+  },
+  {
+   "base": "A7",
+   "idea": "plain rule",
+   "dev": {
+    "trades": 535,
+    "win": 0.505,
+    "avg_r": 0.27,
+    "lo90": 0.176,
+    "hi90": 0.366,
+    "p": 0.0,
+    "pf": 1.57,
+    "total_r": 144.4,
+    "worst_dip_r": -10.8,
+    "sharpe": 1.63
+   },
+   "d1922": {
+    "trades": 280,
+    "win": 0.514,
+    "avg_r": 0.262,
+    "lo90": 0.132,
+    "hi90": 0.391,
+    "p": 0.0004,
+    "pf": 1.56,
+    "total_r": 73.3,
+    "worst_dip_r": -7.6,
+    "sharpe": 1.65
+   },
+   "d2326": {
+    "trades": 255,
+    "win": 0.494,
+    "avg_r": 0.279,
+    "lo90": 0.141,
+    "hi90": 0.42,
+    "p": 0.0003,
+    "pf": 1.59,
+    "total_r": 71.1,
+    "worst_dip_r": -10.8,
+    "sharpe": 1.62
+   },
+   "sent": false,
+   "old": {
+    "trades": 475,
+    "win": 0.402,
+    "avg_r": 0.002,
+    "lo90": -0.093,
+    "hi90": 0.1,
+    "p": 0.484,
+    "pf": 1.0,
+    "total_r": 1.0,
+    "worst_dip_r": -28.4,
+    "sharpe": 0.01
+   },
+   "passes": false
+  },
+  {
+   "base": "A7",
+   "idea": "out when a 5-min bar closes back inside the range",
+   "dev": {
+    "trades": 535,
+    "win": 0.232,
+    "avg_r": 0.137,
+    "lo90": 0.069,
+    "hi90": 0.208,
+    "p": 0.0007,
+    "pf": 1.5,
+    "total_r": 73.4,
+    "worst_dip_r": -7.0,
+    "sharpe": 1.15
+   },
+   "d1922": {
+    "trades": 280,
+    "win": 0.236,
+    "avg_r": 0.152,
+    "lo90": 0.06,
+    "hi90": 0.247,
+    "p": 0.0042,
+    "pf": 1.58,
+    "total_r": 42.7,
+    "worst_dip_r": -5.7,
+    "sharpe": 1.33
+   },
+   "d2326": {
+    "trades": 255,
+    "win": 0.227,
+    "avg_r": 0.121,
+    "lo90": 0.02,
+    "hi90": 0.225,
+    "p": 0.0305,
+    "pf": 1.42,
+    "total_r": 30.8,
+    "worst_dip_r": -7.0,
+    "sharpe": 0.97
+   },
+   "sent": false
+  },
+  {
+   "base": "A7",
+   "idea": "out when a 5-min bar closes past the middle of the range",
+   "dev": {
+    "trades": 535,
+    "win": 0.45,
+    "avg_r": 0.239,
+    "lo90": 0.148,
+    "hi90": 0.331,
+    "p": 0.0001,
+    "pf": 1.53,
+    "total_r": 127.6,
+    "worst_dip_r": -10.2,
+    "sharpe": 1.5
+   },
+   "d1922": {
+    "trades": 280,
+    "win": 0.457,
+    "avg_r": 0.254,
+    "lo90": 0.13,
+    "hi90": 0.38,
+    "p": 0.0003,
+    "pf": 1.57,
+    "total_r": 71.2,
+    "worst_dip_r": -6.3,
+    "sharpe": 1.65
+   },
+   "d2326": {
+    "trades": 255,
+    "win": 0.443,
+    "avg_r": 0.221,
+    "lo90": 0.088,
+    "hi90": 0.356,
+    "p": 0.0034,
+    "pf": 1.48,
+    "total_r": 56.4,
+    "worst_dip_r": -10.2,
+    "sharpe": 1.35
+   },
+   "sent": false
+  },
+  {
+   "base": "A7",
+   "idea": "out after 30 min if not in profit",
+   "dev": {
+    "trades": 535,
+    "win": 0.37,
+    "avg_r": 0.182,
+    "lo90": 0.098,
+    "hi90": 0.268,
+    "p": 0.0001,
+    "pf": 1.46,
+    "total_r": 97.4,
+    "worst_dip_r": -9.9,
+    "sharpe": 1.24
+   },
+   "d1922": {
+    "trades": 280,
+    "win": 0.375,
+    "avg_r": 0.192,
+    "lo90": 0.076,
+    "hi90": 0.31,
+    "p": 0.0034,
+    "pf": 1.49,
+    "total_r": 53.7,
+    "worst_dip_r": -5.1,
+    "sharpe": 1.34
+   },
+   "d2326": {
+    "trades": 255,
+    "win": 0.365,
+    "avg_r": 0.171,
+    "lo90": 0.05,
+    "hi90": 0.297,
+    "p": 0.0127,
+    "pf": 1.42,
+    "total_r": 43.7,
+    "worst_dip_r": -9.9,
+    "sharpe": 1.14
+   },
+   "sent": false
+  },
+  {
+   "base": "A7",
+   "idea": "out after 60 min if not in profit",
+   "dev": {
+    "trades": 535,
+    "win": 0.415,
+    "avg_r": 0.232,
+    "lo90": 0.144,
+    "hi90": 0.32,
+    "p": 0.0001,
+    "pf": 1.56,
+    "total_r": 123.9,
+    "worst_dip_r": -7.9,
+    "sharpe": 1.5
+   },
+   "d1922": {
+    "trades": 280,
+    "win": 0.411,
+    "avg_r": 0.234,
+    "lo90": 0.112,
+    "hi90": 0.355,
+    "p": 0.0008,
+    "pf": 1.58,
+    "total_r": 65.5,
+    "worst_dip_r": -7.0,
+    "sharpe": 1.58
+   },
+   "d2326": {
+    "trades": 255,
+    "win": 0.42,
+    "avg_r": 0.229,
+    "lo90": 0.099,
+    "hi90": 0.363,
+    "p": 0.0022,
+    "pf": 1.53,
+    "total_r": 58.4,
+    "worst_dip_r": -7.9,
+    "sharpe": 1.42
+   },
+   "sent": false
+  },
+  {
+   "base": "A7",
+   "idea": "out after 120 min if not in profit",
+   "dev": {
+    "trades": 535,
+    "win": 0.441,
+    "avg_r": 0.25,
+    "lo90": 0.157,
+    "hi90": 0.344,
+    "p": 0.0001,
+    "pf": 1.56,
+    "total_r": 133.7,
+    "worst_dip_r": -10.5,
+    "sharpe": 1.55
+   },
+   "d1922": {
+    "trades": 280,
+    "win": 0.454,
+    "avg_r": 0.262,
+    "lo90": 0.137,
+    "hi90": 0.389,
+    "p": 0.0003,
+    "pf": 1.6,
+    "total_r": 73.3,
+    "worst_dip_r": -7.6,
+    "sharpe": 1.69
+   },
+   "d2326": {
+    "trades": 255,
+    "win": 0.427,
+    "avg_r": 0.237,
+    "lo90": 0.102,
+    "hi90": 0.374,
+    "p": 0.0021,
+    "pf": 1.51,
+    "total_r": 60.4,
+    "worst_dip_r": -10.5,
+    "sharpe": 1.42
+   },
+   "sent": false
+  },
+  {
+   "base": "A7",
+   "idea": "after +1R, trail the stop 1R behind",
+   "dev": {
+    "trades": 535,
+    "win": 0.574,
+    "avg_r": 0.197,
+    "lo90": 0.115,
+    "hi90": 0.28,
+    "p": 0.0001,
+    "pf": 1.49,
+    "total_r": 105.4,
+    "worst_dip_r": -7.7,
+    "sharpe": 1.38
+   },
+   "d1922": {
+    "trades": 280,
+    "win": 0.564,
+    "avg_r": 0.165,
+    "lo90": 0.051,
+    "hi90": 0.281,
+    "p": 0.0091,
+    "pf": 1.39,
+    "total_r": 46.2,
+    "worst_dip_r": -7.2,
+    "sharpe": 1.18
+   },
+   "d2326": {
+    "trades": 255,
+    "win": 0.584,
+    "avg_r": 0.232,
+    "lo90": 0.113,
+    "hi90": 0.35,
+    "p": 0.0006,
+    "pf": 1.6,
+    "total_r": 59.1,
+    "worst_dip_r": -7.7,
+    "sharpe": 1.59
+   },
+   "sent": false
+  },
+  {
+   "base": "A7",
+   "idea": "after +1R, trail the stop 0.5R behind",
+   "dev": {
+    "trades": 535,
+    "win": 0.579,
+    "avg_r": 0.134,
+    "lo90": 0.062,
+    "hi90": 0.206,
+    "p": 0.0014,
+    "pf": 1.33,
+    "total_r": 71.7,
+    "worst_dip_r": -9.0,
+    "sharpe": 1.08
+   },
+   "d1922": {
+    "trades": 280,
+    "win": 0.568,
+    "avg_r": 0.085,
+    "lo90": -0.015,
+    "hi90": 0.184,
+    "p": 0.0777,
+    "pf": 1.2,
+    "total_r": 23.8,
+    "worst_dip_r": -8.9,
+    "sharpe": 0.71
+   },
+   "d2326": {
+    "trades": 255,
+    "win": 0.592,
+    "avg_r": 0.188,
+    "lo90": 0.082,
+    "hi90": 0.293,
+    "p": 0.0014,
+    "pf": 1.49,
+    "total_r": 47.9,
+    "worst_dip_r": -9.0,
+    "sharpe": 1.46
+   },
+   "sent": false
+  },
+  {
+   "base": "A7",
+   "idea": "take half at +1R, hold the rest",
+   "dev": {
+    "trades": 535,
+    "win": 0.518,
+    "avg_r": 0.195,
+    "lo90": 0.118,
+    "hi90": 0.272,
+    "p": 0.0001,
+    "pf": 1.48,
+    "total_r": 104.3,
+    "worst_dip_r": -10.0,
+    "sharpe": 1.46
+   },
+   "d1922": {
+    "trades": 280,
+    "win": 0.525,
+    "avg_r": 0.171,
+    "lo90": 0.064,
+    "hi90": 0.277,
+    "p": 0.004,
+    "pf": 1.4,
+    "total_r": 47.9,
+    "worst_dip_r": -6.6,
+    "sharpe": 1.31
+   },
+   "d2326": {
+    "trades": 255,
+    "win": 0.51,
+    "avg_r": 0.221,
+    "lo90": 0.11,
+    "hi90": 0.333,
+    "p": 0.0004,
+    "pf": 1.57,
+    "total_r": 56.4,
+    "worst_dip_r": -10.0,
+    "sharpe": 1.61
+   },
+   "sent": false
+  },
+  {
+   "base": "A7",
+   "idea": "take half at +1R, rest at breakeven",
+   "dev": {
+    "trades": 535,
+    "win": 0.579,
+    "avg_r": 0.165,
+    "lo90": 0.09,
+    "hi90": 0.239,
+    "p": 0.0001,
+    "pf": 1.41,
+    "total_r": 88.1,
+    "worst_dip_r": -8.8,
+    "sharpe": 1.29
+   },
+   "d1922": {
+    "trades": 280,
+    "win": 0.568,
+    "avg_r": 0.137,
+    "lo90": 0.034,
+    "hi90": 0.24,
+    "p": 0.0155,
+    "pf": 1.33,
+    "total_r": 38.5,
+    "worst_dip_r": -8.5,
+    "sharpe": 1.09
+   },
+   "d2326": {
+    "trades": 255,
+    "win": 0.592,
+    "avg_r": 0.195,
+    "lo90": 0.087,
+    "hi90": 0.301,
+    "p": 0.001,
+    "pf": 1.5,
+    "total_r": 49.6,
+    "worst_dip_r": -8.8,
+    "sharpe": 1.49
+   },
+   "sent": false
+  },
+  {
+   "base": "A7",
+   "idea": "take half at +0.5R, hold the rest",
+   "dev": {
+    "trades": 535,
+    "win": 0.536,
+    "avg_r": 0.168,
+    "lo90": 0.103,
+    "hi90": 0.232,
+    "p": 0.0,
+    "pf": 1.51,
+    "total_r": 89.9,
+    "worst_dip_r": -8.1,
+    "sharpe": 1.5
+   },
+   "d1922": {
+    "trades": 280,
+    "win": 0.536,
+    "avg_r": 0.139,
+    "lo90": 0.049,
+    "hi90": 0.229,
+    "p": 0.0052,
+    "pf": 1.4,
+    "total_r": 39.0,
+    "worst_dip_r": -5.6,
+    "sharpe": 1.26
+   },
+   "d2326": {
+    "trades": 255,
+    "win": 0.537,
+    "avg_r": 0.199,
+    "lo90": 0.108,
+    "hi90": 0.292,
+    "p": 0.0001,
+    "pf": 1.66,
+    "total_r": 50.9,
+    "worst_dip_r": -8.1,
+    "sharpe": 1.76
+   },
+   "sent": false
+  },
+  {
+   "base": "A7",
+   "idea": "overnight gap agrees with the trade",
+   "dev": {
+    "trades": 279,
+    "win": 0.523,
+    "avg_r": 0.311,
+    "lo90": 0.18,
+    "hi90": 0.444,
+    "p": 0.0001,
+    "pf": 1.68,
+    "total_r": 86.8,
+    "worst_dip_r": -10.2,
+    "sharpe": 1.34
+   },
+   "d1922": {
+    "trades": 154,
+    "win": 0.513,
+    "avg_r": 0.257,
+    "lo90": 0.084,
+    "hi90": 0.43,
+    "p": 0.0085,
+    "pf": 1.54,
+    "total_r": 39.5,
+    "worst_dip_r": -7.2,
+    "sharpe": 1.2
+   },
+   "d2326": {
+    "trades": 125,
+    "win": 0.536,
+    "avg_r": 0.378,
+    "lo90": 0.173,
+    "hi90": 0.585,
+    "p": 0.0017,
+    "pf": 1.86,
+    "total_r": 47.3,
+    "worst_dip_r": -10.2,
+    "sharpe": 1.49
+   },
+   "sent": false
+  },
+  {
+   "base": "A7",
+   "idea": "fair value gap our way since 9:30",
+   "dev": {
+    "trades": 277,
+    "win": 0.534,
+    "avg_r": 0.374,
+    "lo90": 0.24,
+    "hi90": 0.511,
+    "p": 0.0,
+    "pf": 1.88,
+    "total_r": 103.5,
+    "worst_dip_r": -6.1,
+    "sharpe": 1.56
+   },
+   "d1922": {
+    "trades": 150,
+    "win": 0.527,
+    "avg_r": 0.318,
+    "lo90": 0.14,
+    "hi90": 0.505,
+    "p": 0.0023,
+    "pf": 1.71,
+    "total_r": 47.8,
+    "worst_dip_r": -6.1,
+    "sharpe": 1.42
+   },
+   "d2326": {
+    "trades": 127,
+    "win": 0.543,
+    "avg_r": 0.439,
+    "lo90": 0.235,
+    "hi90": 0.645,
+    "p": 0.0002,
+    "pf": 2.1,
+    "total_r": 55.8,
+    "worst_dip_r": -4.9,
+    "sharpe": 1.72
+   },
+   "sent": false
+  },
+  {
+   "base": "A7",
+   "idea": "RSI (5-min) on our side of 50",
+   "dev": {
+    "trades": 483,
+    "win": 0.516,
+    "avg_r": 0.291,
+    "lo90": 0.192,
+    "hi90": 0.391,
+    "p": 0.0,
+    "pf": 1.63,
+    "total_r": 140.5,
+    "worst_dip_r": -9.4,
+    "sharpe": 1.68
+   },
+   "d1922": {
+    "trades": 256,
+    "win": 0.52,
+    "avg_r": 0.26,
+    "lo90": 0.128,
+    "hi90": 0.394,
+    "p": 0.0006,
+    "pf": 1.56,
+    "total_r": 66.6,
+    "worst_dip_r": -9.4,
+    "sharpe": 1.58
+   },
+   "d2326": {
+    "trades": 227,
+    "win": 0.511,
+    "avg_r": 0.326,
+    "lo90": 0.177,
+    "hi90": 0.474,
+    "p": 0.0001,
+    "pf": 1.71,
+    "total_r": 73.9,
+    "worst_dip_r": -7.9,
+    "sharpe": 1.77
+   },
+   "sent": true,
+   "old": {
+    "trades": 421,
+    "win": 0.404,
+    "avg_r": -0.011,
+    "lo90": -0.111,
+    "hi90": 0.092,
+    "p": 0.5661,
+    "pf": 0.98,
+    "total_r": -4.6,
+    "worst_dip_r": -33.2,
+    "sharpe": -0.06
+   },
+   "passes": false
+  },
+  {
+   "base": "A7",
+   "idea": "no sweep of the other side first",
+   "dev": {
+    "trades": 385,
+    "win": 0.509,
+    "avg_r": 0.274,
+    "lo90": 0.164,
+    "hi90": 0.387,
+    "p": 0.0001,
+    "pf": 1.59,
+    "total_r": 105.7,
+    "worst_dip_r": -7.1,
+    "sharpe": 1.41
+   },
+   "d1922": {
+    "trades": 207,
+    "win": 0.498,
+    "avg_r": 0.186,
+    "lo90": 0.039,
+    "hi90": 0.334,
+    "p": 0.0208,
+    "pf": 1.38,
+    "total_r": 38.6,
+    "worst_dip_r": -7.1,
+    "sharpe": 1.04
+   },
+   "d2326": {
+    "trades": 178,
+    "win": 0.522,
+    "avg_r": 0.377,
+    "lo90": 0.205,
+    "hi90": 0.548,
+    "p": 0.0003,
+    "pf": 1.84,
+    "total_r": 67.1,
+    "worst_dip_r": -6.3,
+    "sharpe": 1.76
+   },
+   "sent": false
+  },
+  {
+   "base": "A7",
+   "idea": "already beyond the overnight high/low",
+   "dev": {
+    "trades": 291,
+    "win": 0.526,
+    "avg_r": 0.312,
+    "lo90": 0.183,
+    "hi90": 0.443,
+    "p": 0.0001,
+    "pf": 1.7,
+    "total_r": 90.9,
+    "worst_dip_r": -7.6,
+    "sharpe": 1.39
+   },
+   "d1922": {
+    "trades": 165,
+    "win": 0.509,
+    "avg_r": 0.239,
+    "lo90": 0.074,
+    "hi90": 0.407,
+    "p": 0.0095,
+    "pf": 1.5,
+    "total_r": 39.5,
+    "worst_dip_r": -7.6,
+    "sharpe": 1.16
+   },
+   "d2326": {
+    "trades": 126,
+    "win": 0.548,
+    "avg_r": 0.408,
+    "lo90": 0.209,
+    "hi90": 0.608,
+    "p": 0.0009,
+    "pf": 2.0,
+    "total_r": 51.4,
+    "worst_dip_r": -6.9,
+    "sharpe": 1.62
+   },
+   "sent": false
+  },
+  {
+   "base": "A7",
+   "idea": "VIX 15 or higher",
+   "dev": {
+    "trades": 410,
+    "win": 0.51,
+    "avg_r": 0.311,
+    "lo90": 0.199,
+    "hi90": 0.422,
+    "p": 0.0,
+    "pf": 1.66,
+    "total_r": 127.5,
+    "worst_dip_r": -12.4,
+    "sharpe": 1.61
+   },
+   "d1922": {
+    "trades": 231,
+    "win": 0.519,
+    "avg_r": 0.303,
+    "lo90": 0.159,
+    "hi90": 0.447,
+    "p": 0.0003,
+    "pf": 1.65,
+    "total_r": 69.9,
+    "worst_dip_r": -7.6,
+    "sharpe": 1.7
+   },
+   "d2326": {
+    "trades": 179,
+    "win": 0.497,
+    "avg_r": 0.322,
+    "lo90": 0.15,
+    "hi90": 0.496,
+    "p": 0.0012,
+    "pf": 1.68,
+    "total_r": 57.6,
+    "worst_dip_r": -12.4,
+    "sharpe": 1.51
+   },
+   "sent": false
+  },
+  {
+   "base": "A7",
+   "idea": "daily range at least 1% of price",
+   "dev": {
+    "trades": 473,
+    "win": 0.51,
+    "avg_r": 0.287,
+    "lo90": 0.186,
+    "hi90": 0.389,
+    "p": 0.0,
+    "pf": 1.62,
+    "total_r": 136.0,
+    "worst_dip_r": -13.3,
+    "sharpe": 1.62
+   },
+   "d1922": {
+    "trades": 236,
+    "win": 0.517,
+    "avg_r": 0.28,
+    "lo90": 0.138,
+    "hi90": 0.423,
+    "p": 0.0009,
+    "pf": 1.6,
+    "total_r": 66.1,
+    "worst_dip_r": -8.1,
+    "sharpe": 1.6
+   },
+   "d2326": {
+    "trades": 237,
+    "win": 0.502,
+    "avg_r": 0.295,
+    "lo90": 0.15,
+    "hi90": 0.442,
+    "p": 0.0006,
+    "pf": 1.63,
+    "total_r": 69.9,
+    "worst_dip_r": -13.3,
+    "sharpe": 1.64
+   },
+   "sent": false
+  },
+  {
+   "base": "A7",
+   "idea": "daily range at least 1.25% of price",
+   "dev": {
+    "trades": 354,
+    "win": 0.517,
+    "avg_r": 0.314,
+    "lo90": 0.193,
+    "hi90": 0.433,
+    "p": 0.0,
+    "pf": 1.68,
+    "total_r": 111.0,
+    "worst_dip_r": -8.2,
+    "sharpe": 1.51
+   },
+   "d1922": {
+    "trades": 194,
+    "win": 0.526,
+    "avg_r": 0.303,
+    "lo90": 0.147,
+    "hi90": 0.46,
+    "p": 0.0008,
+    "pf": 1.65,
+    "total_r": 58.8,
+    "worst_dip_r": -7.6,
+    "sharpe": 1.57
+   },
+   "d2326": {
+    "trades": 160,
+    "win": 0.506,
+    "avg_r": 0.326,
+    "lo90": 0.145,
+    "hi90": 0.512,
+    "p": 0.0022,
+    "pf": 1.7,
+    "total_r": 52.2,
+    "worst_dip_r": -8.2,
+    "sharpe": 1.45
+   },
+   "sent": false
+  },
+  {
+   "base": "A7",
+   "idea": "longs only",
+   "dev": {
+    "trades": 391,
+    "win": 0.494,
+    "avg_r": 0.165,
+    "lo90": 0.063,
+    "hi90": 0.269,
+    "p": 0.005,
+    "pf": 1.34,
+    "total_r": 64.7,
+    "worst_dip_r": -8.8,
+    "sharpe": 0.93
+   },
+   "d1922": {
+    "trades": 203,
+    "win": 0.512,
+    "avg_r": 0.201,
+    "lo90": 0.059,
+    "hi90": 0.347,
+    "p": 0.0112,
+    "pf": 1.43,
+    "total_r": 40.9,
+    "worst_dip_r": -6.1,
+    "sharpe": 1.15
+   },
+   "d2326": {
+    "trades": 188,
+    "win": 0.473,
+    "avg_r": 0.126,
+    "lo90": -0.023,
+    "hi90": 0.275,
+    "p": 0.0793,
+    "pf": 1.25,
+    "total_r": 23.8,
+    "worst_dip_r": -8.8,
+    "sharpe": 0.7
+   },
+   "sent": false
+  },
+  {
+   "base": "A7",
+   "idea": "shorts only",
+   "dev": {
+    "trades": 144,
+    "win": 0.535,
+    "avg_r": 0.554,
+    "lo90": 0.345,
+    "hi90": 0.768,
+    "p": 0.0,
+    "pf": 2.24,
+    "total_r": 79.7,
+    "worst_dip_r": -7.1,
+    "sharpe": 1.45
+   },
+   "d1922": {
+    "trades": 77,
+    "win": 0.519,
+    "avg_r": 0.421,
+    "lo90": 0.143,
+    "hi90": 0.7,
+    "p": 0.0067,
+    "pf": 1.87,
+    "total_r": 32.4,
+    "worst_dip_r": -7.1,
+    "sharpe": 1.2
+   },
+   "d2326": {
+    "trades": 67,
+    "win": 0.552,
+    "avg_r": 0.706,
+    "lo90": 0.389,
+    "hi90": 1.028,
+    "p": 0.0003,
+    "pf": 2.73,
+    "total_r": 47.3,
+    "worst_dip_r": -5.3,
+    "sharpe": 1.69
+   },
+   "sent": false
+  }
+ ],
+ "sent": 3
+}

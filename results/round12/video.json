@@ -1,0 +1,61 @@
+{
+ "days": 497,
+ "our_best": "30m range, stop 1.4x, target 4.0x, out 2:30, both",
+ "our_best_usd": 151693.5,
+ "his_settings_usd": 149691.5,
+ "his_rank": 16,
+ "his_sharpe": 2.1518660611655838,
+ "checks_vs_video": {
+  "30m 2.0x 2.5 2:30 both": [
+   149691.5,
+   154186
+  ],
+  "25m 2.0x 2.5 2:30 both": [
+   125797.0,
+   130107
+  ],
+  "25m 1.8x 2.5 12:30 both": [
+   111731.0,
+   108458
+  ],
+  "40m 0.6x 2 12:30 long": [
+   39471.5,
+   36378
+  ],
+  "65m 1.0x 9 2:30 short": [
+   540.5,
+   790
+  ]
+ },
+ "pbo": {
+  "pbo": 0.1581973581973582,
+  "median_rank": 0.8967535324646754,
+  "oos_loss_share": 0.11460761460761461,
+  "distinct_picks": 431
+ },
+ "reality_check": {
+  "mine": 149691.5,
+  "luck_typical": 86763.53125,
+  "p": 0.031
+ },
+ "luck_sharpe_100k": 4.567538692718445,
+ "share_profitable_search": 0.70814,
+ "locked 2025-26": {
+  "his_usd": 28853.5,
+  "his_rank": 23939,
+  "share_of_versions_profitable": 0.58747,
+  "median_usd": 6052.75
+ },
+ "unseen 2010-18": {
+  "his_usd": -58743.0,
+  "his_rank": 98711,
+  "share_of_versions_profitable": 0.123,
+  "median_usd": -11288.0
+ },
+ "2019-22": {
+  "his_usd": -24326.5,
+  "his_rank": 88305,
+  "share_of_versions_profitable": 0.56942,
+  "median_usd": 3897.5
+ }
+}

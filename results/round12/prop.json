@@ -1,0 +1,485 @@
+{
+ "others": {
+  "B": {
+   "2010-18 (never seen)": {
+    "trades": 273,
+    "win": 0.535,
+    "pf": 1.1,
+    "p": 0.2516,
+    "sharpe": 0.23
+   },
+   "2019-22 (picked on)": {
+    "trades": 238,
+    "win": 0.63,
+    "pf": 1.65,
+    "p": 0.0004,
+    "sharpe": 1.62
+   },
+   "2023-26 (looked at often)": {
+    "trades": 196,
+    "win": 0.582,
+    "pf": 1.63,
+    "p": 0.0024,
+    "sharpe": 1.42
+   },
+   "last 12 months": {
+    "trades": 51,
+    "win": 0.725,
+    "pf": 2.98,
+    "p": 0.0006,
+    "sharpe": 2.98
+   }
+  },
+  "C": {
+   "2010-18 (never seen)": {
+    "trades": 280,
+    "win": 0.396,
+    "pf": 0.91,
+    "p": 0.7027,
+    "sharpe": -0.19
+   },
+   "2019-22 (picked on)": {
+    "trades": 145,
+    "win": 0.49,
+    "pf": 1.63,
+    "p": 0.0266,
+    "sharpe": 0.98
+   },
+   "2023-26 (looked at often)": {
+    "trades": 158,
+    "win": 0.506,
+    "pf": 2.19,
+    "p": 0.0013,
+    "sharpe": 1.56
+   },
+   "last 12 months": {
+    "trades": 36,
+    "win": 0.556,
+    "pf": 2.44,
+    "p": 0.0684,
+    "sharpe": 1.54
+   }
+  }
+ },
+ "cross": {
+  "best_2010_18": [
+   "45m range, stop 0.5x, target 2.0x, out 16:00, candle+calm, cut big ranges",
+   1.063724047660538,
+   0.9640649394889498
+  ],
+  "best_2019_26": [
+   "15m range, stop 1.0x, target 2.0x, out 16:00, trend+calm, cut big ranges",
+   1.6931797555563433,
+   -0.01816067322757941
+  ],
+  "top100_of_2019_26_mean_sharpe_in_2010_18": 0.18205943354687001,
+  "all_versions_mean_2010_18": 0.08088262736146488,
+  "rank_correlation": 0.3137280641358227
+ },
+ "monthly": {
+  "A 25K 2010-18 (never seen)": {
+   "n": 99,
+   "pass": 0.242,
+   "blown": 0.758,
+   "open": 0.0,
+   "days_to_pass": 57.0,
+   "got_paid": 0.03,
+   "net_per_eval": -38
+  },
+  "A 25K 2019-22 (picked on)": {
+   "n": 48,
+   "pass": 0.396,
+   "blown": 0.604,
+   "open": 0.0,
+   "days_to_pass": 52.0,
+   "got_paid": 0.271,
+   "net_per_eval": 430
+  },
+  "A 25K 2023-26 (looked at often)": {
+   "n": 45,
+   "pass": 0.6,
+   "blown": 0.356,
+   "open": 0.044,
+   "days_to_pass": 75.0,
+   "got_paid": 0.378,
+   "net_per_eval": 248
+  },
+  "A 25K last 12 months": {
+   "n": 9,
+   "pass": 0.222,
+   "blown": 0.556,
+   "open": 0.222,
+   "days_to_pass": 74.5,
+   "got_paid": 0.0,
+   "net_per_eval": -53
+  },
+  "A 50K 2010-18 (never seen)": {
+   "n": 99,
+   "pass": 0.202,
+   "blown": 0.798,
+   "open": 0.0,
+   "days_to_pass": 62.0,
+   "got_paid": 0.081,
+   "net_per_eval": -28
+  },
+  "A 50K 2019-22 (picked on)": {
+   "n": 48,
+   "pass": 0.396,
+   "blown": 0.604,
+   "open": 0.0,
+   "days_to_pass": 59.0,
+   "got_paid": 0.354,
+   "net_per_eval": 702
+  },
+  "A 50K 2023-26 (looked at often)": {
+   "n": 45,
+   "pass": 0.556,
+   "blown": 0.4,
+   "open": 0.044,
+   "days_to_pass": 93.0,
+   "got_paid": 0.4,
+   "net_per_eval": 450
+  },
+  "A 50K last 12 months": {
+   "n": 9,
+   "pass": 0.111,
+   "blown": 0.667,
+   "open": 0.222,
+   "days_to_pass": 76.0,
+   "got_paid": 0.0,
+   "net_per_eval": -89
+  },
+  "A7 25K 2010-18 (never seen)": {
+   "n": 99,
+   "pass": 0.202,
+   "blown": 0.778,
+   "open": 0.02,
+   "days_to_pass": 47.0,
+   "got_paid": 0.051,
+   "net_per_eval": -28
+  },
+  "A7 25K 2019-22 (picked on)": {
+   "n": 48,
+   "pass": 0.375,
+   "blown": 0.625,
+   "open": 0.0,
+   "days_to_pass": 52.0,
+   "got_paid": 0.25,
+   "net_per_eval": 156
+  },
+  "A7 25K 2023-26 (looked at often)": {
+   "n": 45,
+   "pass": 0.556,
+   "blown": 0.444,
+   "open": 0.0,
+   "days_to_pass": 51.0,
+   "got_paid": 0.378,
+   "net_per_eval": 725
+  },
+  "A7 25K last 12 months": {
+   "n": 9,
+   "pass": 0.222,
+   "blown": 0.778,
+   "open": 0.0,
+   "days_to_pass": 26.0,
+   "got_paid": 0.0,
+   "net_per_eval": -53
+  },
+  "A7 50K 2010-18 (never seen)": {
+   "n": 99,
+   "pass": 0.202,
+   "blown": 0.778,
+   "open": 0.02,
+   "days_to_pass": 59.5,
+   "got_paid": 0.071,
+   "net_per_eval": -18
+  },
+  "A7 50K 2019-22 (picked on)": {
+   "n": 48,
+   "pass": 0.375,
+   "blown": 0.625,
+   "open": 0.0,
+   "days_to_pass": 52.0,
+   "got_paid": 0.271,
+   "net_per_eval": 360
+  },
+  "A7 50K 2023-26 (looked at often)": {
+   "n": 45,
+   "pass": 0.556,
+   "blown": 0.444,
+   "open": 0.0,
+   "days_to_pass": 51.0,
+   "got_paid": 0.444,
+   "net_per_eval": 1264
+  },
+  "A7 50K last 12 months": {
+   "n": 9,
+   "pass": 0.222,
+   "blown": 0.778,
+   "open": 0.0,
+   "days_to_pass": 26.0,
+   "got_paid": 0.0,
+   "net_per_eval": -89
+  }
+ },
+ "daily": {
+  "A 25K 2010-18 (never seen)": {
+   "n": 2052,
+   "pass": 0.242,
+   "blown": 0.745,
+   "open": 0.013,
+   "days_to_pass": 57.0,
+   "got_paid": 0.031,
+   "net_per_eval": -36
+  },
+  "A 25K 2019-22 (picked on)": {
+   "n": 1001,
+   "pass": 0.484,
+   "blown": 0.516,
+   "open": 0.0,
+   "days_to_pass": 51.0,
+   "got_paid": 0.29,
+   "net_per_eval": 390
+  },
+  "A 25K 2023-26 (looked at often)": {
+   "n": 929,
+   "pass": 0.612,
+   "blown": 0.339,
+   "open": 0.048,
+   "days_to_pass": 74.0,
+   "got_paid": 0.368,
+   "net_per_eval": 255
+  },
+  "A 25K last 12 months": {
+   "n": 189,
+   "pass": 0.302,
+   "blown": 0.46,
+   "open": 0.238,
+   "days_to_pass": 55.0,
+   "got_paid": 0.0,
+   "net_per_eval": -53
+  },
+  "A 50K 2010-18 (never seen)": {
+   "n": 2052,
+   "pass": 0.219,
+   "blown": 0.765,
+   "open": 0.017,
+   "days_to_pass": 72.0,
+   "got_paid": 0.09,
+   "net_per_eval": -26
+  },
+  "A 50K 2019-22 (picked on)": {
+   "n": 1001,
+   "pass": 0.493,
+   "blown": 0.507,
+   "open": 0.0,
+   "days_to_pass": 61.0,
+   "got_paid": 0.359,
+   "net_per_eval": 576
+  },
+  "A 50K 2023-26 (looked at often)": {
+   "n": 929,
+   "pass": 0.575,
+   "blown": 0.377,
+   "open": 0.048,
+   "days_to_pass": 89.5,
+   "got_paid": 0.382,
+   "net_per_eval": 376
+  },
+  "A 50K last 12 months": {
+   "n": 189,
+   "pass": 0.196,
+   "blown": 0.566,
+   "open": 0.238,
+   "days_to_pass": 75.0,
+   "got_paid": 0.0,
+   "net_per_eval": -89
+  },
+  "A7 25K 2010-18 (never seen)": {
+   "n": 2052,
+   "pass": 0.221,
+   "blown": 0.759,
+   "open": 0.02,
+   "days_to_pass": 49.0,
+   "got_paid": 0.049,
+   "net_per_eval": -26
+  },
+  "A7 25K 2019-22 (picked on)": {
+   "n": 1001,
+   "pass": 0.477,
+   "blown": 0.522,
+   "open": 0.001,
+   "days_to_pass": 47.0,
+   "got_paid": 0.242,
+   "net_per_eval": 216
+  },
+  "A7 25K 2023-26 (looked at often)": {
+   "n": 929,
+   "pass": 0.551,
+   "blown": 0.449,
+   "open": 0.0,
+   "days_to_pass": 48.0,
+   "got_paid": 0.405,
+   "net_per_eval": 731
+  },
+  "A7 25K last 12 months": {
+   "n": 189,
+   "pass": 0.217,
+   "blown": 0.783,
+   "open": 0.0,
+   "days_to_pass": 23.0,
+   "got_paid": 0.085,
+   "net_per_eval": 8
+  },
+  "A7 50K 2010-18 (never seen)": {
+   "n": 2052,
+   "pass": 0.211,
+   "blown": 0.769,
+   "open": 0.02,
+   "days_to_pass": 59.0,
+   "got_paid": 0.059,
+   "net_per_eval": -32
+  },
+  "A7 50K 2019-22 (picked on)": {
+   "n": 1001,
+   "pass": 0.486,
+   "blown": 0.513,
+   "open": 0.001,
+   "days_to_pass": 52.0,
+   "got_paid": 0.309,
+   "net_per_eval": 520
+  },
+  "A7 50K 2023-26 (looked at often)": {
+   "n": 929,
+   "pass": 0.548,
+   "blown": 0.452,
+   "open": 0.0,
+   "days_to_pass": 54.0,
+   "got_paid": 0.468,
+   "net_per_eval": 1282
+  },
+  "A7 50K last 12 months": {
+   "n": 189,
+   "pass": 0.217,
+   "blown": 0.783,
+   "open": 0.0,
+   "days_to_pass": 23.0,
+   "got_paid": 0.085,
+   "net_per_eval": 33
+  }
+ },
+ "redrawn": {
+  "A 25K edge as in 2019-26": {
+   "avg_r": 0.226,
+   "pass": 0.594,
+   "blown": 0.401,
+   "got_paid": 0.385,
+   "net_per_eval": 522
+  },
+  "A 25K 2010-26 average edge": {
+   "avg_r": 0.14,
+   "pass": 0.469,
+   "blown": 0.526,
+   "got_paid": 0.247,
+   "net_per_eval": 249
+  },
+  "A 25K half the 2019-26 edge": {
+   "avg_r": 0.113,
+   "pass": 0.426,
+   "blown": 0.569,
+   "got_paid": 0.213,
+   "net_per_eval": 187
+  },
+  "A 25K no edge": {
+   "avg_r": 0.0,
+   "pass": 0.288,
+   "blown": 0.708,
+   "got_paid": 0.1,
+   "net_per_eval": 34
+  },
+  "A 50K edge as in 2019-26": {
+   "avg_r": 0.226,
+   "pass": 0.576,
+   "blown": 0.415,
+   "got_paid": 0.413,
+   "net_per_eval": 950
+  },
+  "A 50K 2010-26 average edge": {
+   "avg_r": 0.14,
+   "pass": 0.438,
+   "blown": 0.551,
+   "got_paid": 0.278,
+   "net_per_eval": 420
+  },
+  "A 50K half the 2019-26 edge": {
+   "avg_r": 0.113,
+   "pass": 0.396,
+   "blown": 0.594,
+   "got_paid": 0.238,
+   "net_per_eval": 319
+  },
+  "A 50K no edge": {
+   "avg_r": 0.0,
+   "pass": 0.242,
+   "blown": 0.748,
+   "got_paid": 0.113,
+   "net_per_eval": 56
+  },
+  "A7 25K edge as in 2019-26": {
+   "avg_r": 0.27,
+   "pass": 0.573,
+   "blown": 0.424,
+   "got_paid": 0.377,
+   "net_per_eval": 728
+  },
+  "A7 25K 2010-26 average edge": {
+   "avg_r": 0.144,
+   "pass": 0.422,
+   "blown": 0.571,
+   "got_paid": 0.203,
+   "net_per_eval": 260
+  },
+  "A7 25K half the 2019-26 edge": {
+   "avg_r": 0.135,
+   "pass": 0.41,
+   "blown": 0.583,
+   "got_paid": 0.193,
+   "net_per_eval": 240
+  },
+  "A7 25K no edge": {
+   "avg_r": 0.0,
+   "pass": 0.245,
+   "blown": 0.746,
+   "got_paid": 0.08,
+   "net_per_eval": 42
+  },
+  "A7 50K edge as in 2019-26": {
+   "avg_r": 0.27,
+   "pass": 0.57,
+   "blown": 0.427,
+   "got_paid": 0.405,
+   "net_per_eval": 1367
+  },
+  "A7 50K 2010-26 average edge": {
+   "avg_r": 0.144,
+   "pass": 0.414,
+   "blown": 0.579,
+   "got_paid": 0.233,
+   "net_per_eval": 498
+  },
+  "A7 50K half the 2019-26 edge": {
+   "avg_r": 0.135,
+   "pass": 0.404,
+   "blown": 0.589,
+   "got_paid": 0.223,
+   "net_per_eval": 468
+  },
+  "A7 50K no edge": {
+   "avg_r": 0.0,
+   "pass": 0.233,
+   "blown": 0.757,
+   "got_paid": 0.095,
+   "net_per_eval": 92
+  }
+ }
+}
