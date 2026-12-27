@@ -1,0 +1,1086 @@
+{
+ "quotes": {
+  "QQQ": {
+   "mid": 27964.805,
+   "spread": 1.45,
+   "swap": 7.1021
+  },
+  "SPY": {
+   "mid": 7426.6,
+   "spread": 0.6,
+   "swap": 1.8806
+  }
+ },
+ "financing_per_year": {
+  "QQQ": 0.0927,
+  "SPY": 0.0924
+ },
+ "day": [
+  {
+   "account": "FTMO 2-Step Swing 10K",
+   "strategy": "D",
+   "size": 0.5,
+   "assumed": {
+    "pass": 0.698,
+    "days": 206.0,
+    "paid_share": 0.653,
+    "first_pay_days": 236.0,
+    "paid": 1263,
+    "fees": 104,
+    "value": 1159,
+    "se": 21,
+    "open": 0.062
+   },
+   "real": {
+    "pass": 0.689,
+    "days": 206.0,
+    "paid_share": 0.642,
+    "first_pay_days": 237.0,
+    "paid": 1226,
+    "fees": 104,
+    "value": 1122,
+    "se": 21,
+    "open": 0.065
+   },
+   "real_coin": {
+    "pass": 0.267,
+    "days": 224.0,
+    "paid_share": 0.211,
+    "first_pay_days": 256.0,
+    "paid": 204,
+    "fees": 104,
+    "value": 100,
+    "se": 8,
+    "open": 0.091
+   }
+  },
+  {
+   "account": "FTMO 2-Step Swing 10K",
+   "strategy": "B half",
+   "size": 0.5,
+   "assumed": {
+    "pass": 0.017,
+    "days": 423.0,
+    "paid_share": 0.015,
+    "first_pay_days": 485.5,
+    "paid": 9,
+    "fees": 104,
+    "value": -95,
+    "se": 1,
+    "open": 0.915
+   },
+   "real": {
+    "pass": 0.015,
+    "days": 423.0,
+    "paid_share": 0.014,
+    "first_pay_days": 480.0,
+    "paid": 8,
+    "fees": 104,
+    "value": -96,
+    "se": 1,
+    "open": 0.914
+   },
+   "real_coin": {
+    "pass": 0.008,
+    "days": 421.5,
+    "paid_share": 0.006,
+    "first_pay_days": 464.0,
+    "paid": 3,
+    "fees": 104,
+    "value": -101,
+    "se": 1,
+    "open": 0.876
+   }
+  },
+  {
+   "account": "FTMO 2-Step Swing 10K",
+   "strategy": "D",
+   "size": 1.0,
+   "assumed": {
+    "pass": 0.494,
+    "days": 70.0,
+    "paid_share": 0.407,
+    "first_pay_days": 86.0,
+    "paid": 745,
+    "fees": 104,
+    "value": 641,
+    "se": 22,
+    "open": 0.0
+   },
+   "real": {
+    "pass": 0.487,
+    "days": 70.0,
+    "paid_share": 0.401,
+    "first_pay_days": 86.0,
+    "paid": 722,
+    "fees": 104,
+    "value": 618,
+    "se": 21,
+    "open": 0.0
+   },
+   "real_coin": {
+    "pass": 0.256,
+    "days": 69.0,
+    "paid_share": 0.187,
+    "first_pay_days": 86.0,
+    "paid": 202,
+    "fees": 104,
+    "value": 98,
+    "se": 9,
+    "open": 0.0
+   }
+  },
+  {
+   "account": "FTMO 2-Step Swing 10K",
+   "strategy": "B half",
+   "size": 1.0,
+   "assumed": {
+    "pass": 0.23,
+    "days": 302.0,
+    "paid_share": 0.204,
+    "first_pay_days": 343.0,
+    "paid": 194,
+    "fees": 104,
+    "value": 90,
+    "se": 7,
+    "open": 0.236
+   },
+   "real": {
+    "pass": 0.224,
+    "days": 302.0,
+    "paid_share": 0.199,
+    "first_pay_days": 342.5,
+    "paid": 187,
+    "fees": 104,
+    "value": 83,
+    "se": 7,
+    "open": 0.235
+   },
+   "real_coin": {
+    "pass": 0.16,
+    "days": 310.0,
+    "paid_share": 0.136,
+    "first_pay_days": 349.0,
+    "paid": 108,
+    "fees": 104,
+    "value": 4,
+    "se": 5,
+    "open": 0.236
+   }
+  },
+  {
+   "account": "FTMO 2-Step Swing 50K",
+   "strategy": "D",
+   "size": 2.5,
+   "assumed": {
+    "pass": 0.698,
+    "days": 206.0,
+    "paid_share": 0.653,
+    "first_pay_days": 236.0,
+    "paid": 6241,
+    "fees": 404,
+    "value": 5837,
+    "se": 105,
+    "open": 0.062
+   },
+   "real": {
+    "pass": 0.689,
+    "days": 206.0,
+    "paid_share": 0.642,
+    "first_pay_days": 237.0,
+    "paid": 6055,
+    "fees": 404,
+    "value": 5652,
+    "se": 104,
+    "open": 0.065
+   },
+   "real_coin": {
+    "pass": 0.267,
+    "days": 224.0,
+    "paid_share": 0.211,
+    "first_pay_days": 256.0,
+    "paid": 996,
+    "fees": 404,
+    "value": 592,
+    "se": 40,
+    "open": 0.091
+   }
+  },
+  {
+   "account": "FTMO 2-Step Swing 50K",
+   "strategy": "B half",
+   "size": 2.5,
+   "assumed": {
+    "pass": 0.017,
+    "days": 423.0,
+    "paid_share": 0.015,
+    "first_pay_days": 485.5,
+    "paid": 42,
+    "fees": 404,
+    "value": -361,
+    "se": 6,
+    "open": 0.915
+   },
+   "real": {
+    "pass": 0.015,
+    "days": 423.0,
+    "paid_share": 0.014,
+    "first_pay_days": 480.0,
+    "paid": 38,
+    "fees": 404,
+    "value": -366,
+    "se": 6,
+    "open": 0.914
+   },
+   "real_coin": {
+    "pass": 0.008,
+    "days": 421.5,
+    "paid_share": 0.006,
+    "first_pay_days": 464.0,
+    "paid": 13,
+    "fees": 404,
+    "value": -390,
+    "se": 3,
+    "open": 0.876
+   }
+  },
+  {
+   "account": "FTMO 2-Step Swing 50K",
+   "strategy": "D",
+   "size": 5.0,
+   "assumed": {
+    "pass": 0.494,
+    "days": 70.0,
+    "paid_share": 0.407,
+    "first_pay_days": 86.0,
+    "paid": 3678,
+    "fees": 404,
+    "value": 3274,
+    "se": 108,
+    "open": 0.0
+   },
+   "real": {
+    "pass": 0.487,
+    "days": 70.0,
+    "paid_share": 0.401,
+    "first_pay_days": 86.0,
+    "paid": 3564,
+    "fees": 404,
+    "value": 3160,
+    "se": 106,
+    "open": 0.0
+   },
+   "real_coin": {
+    "pass": 0.256,
+    "days": 69.0,
+    "paid_share": 0.187,
+    "first_pay_days": 86.0,
+    "paid": 988,
+    "fees": 404,
+    "value": 585,
+    "se": 43,
+    "open": 0.0
+   }
+  },
+  {
+   "account": "FTMO 2-Step Swing 50K",
+   "strategy": "B half",
+   "size": 5.0,
+   "assumed": {
+    "pass": 0.23,
+    "days": 302.0,
+    "paid_share": 0.204,
+    "first_pay_days": 343.0,
+    "paid": 947,
+    "fees": 404,
+    "value": 543,
+    "se": 37,
+    "open": 0.236
+   },
+   "real": {
+    "pass": 0.224,
+    "days": 302.0,
+    "paid_share": 0.199,
+    "first_pay_days": 342.5,
+    "paid": 911,
+    "fees": 404,
+    "value": 507,
+    "se": 36,
+    "open": 0.235
+   },
+   "real_coin": {
+    "pass": 0.16,
+    "days": 310.0,
+    "paid_share": 0.136,
+    "first_pay_days": 349.0,
+    "paid": 525,
+    "fees": 404,
+    "value": 121,
+    "se": 26,
+    "open": 0.236
+   }
+  },
+  {
+   "account": "FTMO 2-Step Swing 100K",
+   "strategy": "D",
+   "size": 5.0,
+   "assumed": {
+    "pass": 0.698,
+    "days": 206.0,
+    "paid_share": 0.653,
+    "first_pay_days": 236.0,
+    "paid": 12368,
+    "fees": 632,
+    "value": 11736,
+    "se": 209,
+    "open": 0.062
+   },
+   "real": {
+    "pass": 0.689,
+    "days": 206.0,
+    "paid_share": 0.642,
+    "first_pay_days": 237.0,
+    "paid": 11998,
+    "fees": 632,
+    "value": 11366,
+    "se": 207,
+    "open": 0.065
+   },
+   "real_coin": {
+    "pass": 0.267,
+    "days": 224.0,
+    "paid_share": 0.211,
+    "first_pay_days": 256.0,
+    "paid": 1955,
+    "fees": 632,
+    "value": 1323,
+    "se": 79,
+    "open": 0.091
+   }
+  },
+  {
+   "account": "FTMO 2-Step Swing 100K",
+   "strategy": "B half",
+   "size": 5.0,
+   "assumed": {
+    "pass": 0.017,
+    "days": 423.0,
+    "paid_share": 0.015,
+    "first_pay_days": 485.5,
+    "paid": 82,
+    "fees": 632,
+    "value": -550,
+    "se": 12,
+    "open": 0.915
+   },
+   "real": {
+    "pass": 0.015,
+    "days": 423.0,
+    "paid_share": 0.014,
+    "first_pay_days": 480.0,
+    "paid": 73,
+    "fees": 632,
+    "value": -559,
+    "se": 11,
+    "open": 0.914
+   },
+   "real_coin": {
+    "pass": 0.008,
+    "days": 421.5,
+    "paid_share": 0.006,
+    "first_pay_days": 464.0,
+    "paid": 25,
+    "fees": 632,
+    "value": -606,
+    "se": 6,
+    "open": 0.876
+   }
+  },
+  {
+   "account": "FTMO 2-Step Swing 100K",
+   "strategy": "D",
+   "size": 10.0,
+   "assumed": {
+    "pass": 0.494,
+    "days": 70.0,
+    "paid_share": 0.407,
+    "first_pay_days": 86.0,
+    "paid": 7284,
+    "fees": 632,
+    "value": 6653,
+    "se": 215,
+    "open": 0.0
+   },
+   "real": {
+    "pass": 0.487,
+    "days": 70.0,
+    "paid_share": 0.401,
+    "first_pay_days": 86.0,
+    "paid": 7057,
+    "fees": 632,
+    "value": 6425,
+    "se": 210,
+    "open": 0.0
+   },
+   "real_coin": {
+    "pass": 0.256,
+    "days": 69.0,
+    "paid_share": 0.187,
+    "first_pay_days": 86.0,
+    "paid": 1944,
+    "fees": 632,
+    "value": 1312,
+    "se": 86,
+    "open": 0.0
+   }
+  },
+  {
+   "account": "FTMO 2-Step Swing 100K",
+   "strategy": "B half",
+   "size": 10.0,
+   "assumed": {
+    "pass": 0.23,
+    "days": 302.0,
+    "paid_share": 0.204,
+    "first_pay_days": 343.0,
+    "paid": 1858,
+    "fees": 632,
+    "value": 1226,
+    "se": 73,
+    "open": 0.236
+   },
+   "real": {
+    "pass": 0.224,
+    "days": 302.0,
+    "paid_share": 0.199,
+    "first_pay_days": 342.5,
+    "paid": 1787,
+    "fees": 632,
+    "value": 1155,
+    "se": 71,
+    "open": 0.235
+   },
+   "real_coin": {
+    "pass": 0.16,
+    "days": 310.0,
+    "paid_share": 0.136,
+    "first_pay_days": 349.0,
+    "paid": 1025,
+    "fees": 632,
+    "value": 394,
+    "se": 51,
+    "open": 0.236
+   }
+  },
+  {
+   "account": "FTMO 1-Step 100K",
+   "strategy": "D",
+   "size": 5.0,
+   "assumed": {
+    "pass": 0.707,
+    "days": 111.0,
+    "paid_share": 0.573,
+    "first_pay_days": 189.0,
+    "paid": 10548,
+    "fees": 584,
+    "value": 9964,
+    "se": 196,
+    "open": 0.003
+   },
+   "real": {
+    "pass": 0.7,
+    "days": 111.0,
+    "paid_share": 0.564,
+    "first_pay_days": 189.5,
+    "paid": 10267,
+    "fees": 584,
+    "value": 9684,
+    "se": 194,
+    "open": 0.003
+   },
+   "real_coin": {
+    "pass": 0.353,
+    "days": 115.0,
+    "paid_share": 0.192,
+    "first_pay_days": 187.0,
+    "paid": 1839,
+    "fees": 584,
+    "value": 1255,
+    "se": 74,
+    "open": 0.003
+   }
+  },
+  {
+   "account": "FTMO 1-Step 100K",
+   "strategy": "B half",
+   "size": 5.0,
+   "assumed": {
+    "pass": 0.148,
+    "days": 362.5,
+    "paid_share": 0.12,
+    "first_pay_days": 450.5,
+    "paid": 565,
+    "fees": 584,
+    "value": -19,
+    "se": 29,
+    "open": 0.714
+   },
+   "real": {
+    "pass": 0.142,
+    "days": 364.0,
+    "paid_share": 0.117,
+    "first_pay_days": 452.5,
+    "paid": 534,
+    "fees": 584,
+    "value": -49,
+    "se": 28,
+    "open": 0.717
+   },
+   "real_coin": {
+    "pass": 0.089,
+    "days": 369.0,
+    "paid_share": 0.06,
+    "first_pay_days": 460.5,
+    "paid": 247,
+    "fees": 584,
+    "value": -337,
+    "se": 18,
+    "open": 0.713
+   }
+  },
+  {
+   "account": "FTMO 1-Step 100K",
+   "strategy": "D",
+   "size": 10.0,
+   "assumed": {
+    "pass": 0.303,
+    "days": 28.0,
+    "paid_share": 0.102,
+    "first_pay_days": 53.0,
+    "paid": 1369,
+    "fees": 584,
+    "value": 785,
+    "se": 75,
+    "open": 0.0
+   },
+   "real": {
+    "pass": 0.302,
+    "days": 28.0,
+    "paid_share": 0.101,
+    "first_pay_days": 53.0,
+    "paid": 1351,
+    "fees": 584,
+    "value": 767,
+    "se": 75,
+    "open": 0.0
+   },
+   "real_coin": {
+    "pass": 0.165,
+    "days": 24.0,
+    "paid_share": 0.039,
+    "first_pay_days": 48.0,
+    "paid": 414,
+    "fees": 584,
+    "value": -170,
+    "se": 36,
+    "open": 0.0
+   }
+  },
+  {
+   "account": "FTMO 1-Step 100K",
+   "strategy": "B half",
+   "size": 10.0,
+   "assumed": {
+    "pass": 0.16,
+    "days": 140.0,
+    "paid_share": 0.076,
+    "first_pay_days": 195.0,
+    "paid": 433,
+    "fees": 584,
+    "value": -151,
+    "se": 29,
+    "open": 0.002
+   },
+   "real": {
+    "pass": 0.158,
+    "days": 140.0,
+    "paid_share": 0.075,
+    "first_pay_days": 198.0,
+    "paid": 421,
+    "fees": 584,
+    "value": -163,
+    "se": 28,
+    "open": 0.001
+   },
+   "real_coin": {
+    "pass": 0.113,
+    "days": 141.0,
+    "paid_share": 0.046,
+    "first_pay_days": 184.0,
+    "paid": 227,
+    "fees": 584,
+    "value": -357,
+    "se": 20,
+    "open": 0.001
+   }
+  }
+ ],
+ "dips": [
+  {
+   "account": "FTMO 2-Step Swing 10K",
+   "strategy": "dips QQQ",
+   "size": "1x",
+   "assumed": {
+    "pass": 0.179,
+    "days": 373.0,
+    "paid_share": 0.158,
+    "first_pay_days": 427.0,
+    "paid": 141,
+    "fees": 104,
+    "value": 37,
+    "se": 6,
+    "open": 0.36
+   },
+   "real": {
+    "pass": 0.164,
+    "days": 378.0,
+    "paid_share": 0.142,
+    "first_pay_days": 426.5,
+    "paid": 125,
+    "fees": 104,
+    "value": 21,
+    "se": 6,
+    "open": 0.366
+   },
+   "real_coin": {
+    "pass": 0.034,
+    "days": 388.0,
+    "paid_share": 0.026,
+    "first_pay_days": 451.0,
+    "paid": 16,
+    "fees": 104,
+    "value": -88,
+    "se": 2,
+    "open": 0.358
+   }
+  },
+  {
+   "account": "FTMO 2-Step Swing 10K",
+   "strategy": "dips QQQ",
+   "size": "2x",
+   "assumed": {
+    "pass": 0.182,
+    "days": 172.5,
+    "paid_share": 0.132,
+    "first_pay_days": 204.0,
+    "paid": 127,
+    "fees": 104,
+    "value": 23,
+    "se": 7,
+    "open": 0.002
+   },
+   "real": {
+    "pass": 0.175,
+    "days": 173.0,
+    "paid_share": 0.126,
+    "first_pay_days": 205.5,
+    "paid": 119,
+    "fees": 104,
+    "value": 15,
+    "se": 6,
+    "open": 0.002
+   },
+   "real_coin": {
+    "pass": 0.092,
+    "days": 191.0,
+    "paid_share": 0.061,
+    "first_pay_days": 234.0,
+    "paid": 44,
+    "fees": 104,
+    "value": -60,
+    "se": 3,
+    "open": 0.004
+   }
+  },
+  {
+   "account": "FTMO 2-Step Swing 50K",
+   "strategy": "dips QQQ",
+   "size": "1x",
+   "assumed": {
+    "pass": 0.179,
+    "days": 373.0,
+    "paid_share": 0.158,
+    "first_pay_days": 427.0,
+    "paid": 687,
+    "fees": 404,
+    "value": 284,
+    "se": 29,
+    "open": 0.36
+   },
+   "real": {
+    "pass": 0.164,
+    "days": 378.0,
+    "paid_share": 0.142,
+    "first_pay_days": 426.5,
+    "paid": 609,
+    "fees": 404,
+    "value": 205,
+    "se": 27,
+    "open": 0.366
+   },
+   "real_coin": {
+    "pass": 0.034,
+    "days": 388.0,
+    "paid_share": 0.026,
+    "first_pay_days": 451.0,
+    "paid": 76,
+    "fees": 404,
+    "value": -328,
+    "se": 9,
+    "open": 0.358
+   }
+  },
+  {
+   "account": "FTMO 2-Step Swing 50K",
+   "strategy": "dips QQQ",
+   "size": "2x",
+   "assumed": {
+    "pass": 0.182,
+    "days": 172.5,
+    "paid_share": 0.132,
+    "first_pay_days": 204.0,
+    "paid": 620,
+    "fees": 404,
+    "value": 216,
+    "se": 33,
+    "open": 0.002
+   },
+   "real": {
+    "pass": 0.175,
+    "days": 173.0,
+    "paid_share": 0.126,
+    "first_pay_days": 205.5,
+    "paid": 581,
+    "fees": 404,
+    "value": 177,
+    "se": 31,
+    "open": 0.002
+   },
+   "real_coin": {
+    "pass": 0.092,
+    "days": 191.0,
+    "paid_share": 0.061,
+    "first_pay_days": 234.0,
+    "paid": 212,
+    "fees": 404,
+    "value": -192,
+    "se": 17,
+    "open": 0.004
+   }
+  },
+  {
+   "account": "FTMO 2-Step Swing 100K",
+   "strategy": "dips QQQ",
+   "size": "1x",
+   "assumed": {
+    "pass": 0.179,
+    "days": 373.0,
+    "paid_share": 0.158,
+    "first_pay_days": 427.0,
+    "paid": 1347,
+    "fees": 632,
+    "value": 715,
+    "se": 58,
+    "open": 0.36
+   },
+   "real": {
+    "pass": 0.164,
+    "days": 378.0,
+    "paid_share": 0.142,
+    "first_pay_days": 426.5,
+    "paid": 1193,
+    "fees": 632,
+    "value": 561,
+    "se": 54,
+    "open": 0.366
+   },
+   "real_coin": {
+    "pass": 0.034,
+    "days": 388.0,
+    "paid_share": 0.026,
+    "first_pay_days": 451.0,
+    "paid": 147,
+    "fees": 632,
+    "value": -485,
+    "se": 17,
+    "open": 0.358
+   }
+  },
+  {
+   "account": "FTMO 2-Step Swing 100K",
+   "strategy": "dips QQQ",
+   "size": "2x",
+   "assumed": {
+    "pass": 0.182,
+    "days": 172.5,
+    "paid_share": 0.132,
+    "first_pay_days": 204.0,
+    "paid": 1216,
+    "fees": 632,
+    "value": 585,
+    "se": 65,
+    "open": 0.002
+   },
+   "real": {
+    "pass": 0.175,
+    "days": 173.0,
+    "paid_share": 0.126,
+    "first_pay_days": 205.5,
+    "paid": 1139,
+    "fees": 632,
+    "value": 508,
+    "se": 62,
+    "open": 0.002
+   },
+   "real_coin": {
+    "pass": 0.092,
+    "days": 191.0,
+    "paid_share": 0.061,
+    "first_pay_days": 234.0,
+    "paid": 413,
+    "fees": 632,
+    "value": -219,
+    "se": 33,
+    "open": 0.004
+   }
+  },
+  {
+   "account": "FTMO 2-Step Swing 10K",
+   "strategy": "dips SPY",
+   "size": "1x",
+   "assumed": {
+    "pass": 0.126,
+    "days": 401.0,
+    "paid_share": 0.117,
+    "first_pay_days": 458.0,
+    "paid": 101,
+    "fees": 104,
+    "value": -3,
+    "se": 5,
+    "open": 0.684
+   },
+   "real": {
+    "pass": 0.11,
+    "days": 401.0,
+    "paid_share": 0.102,
+    "first_pay_days": 463.0,
+    "paid": 83,
+    "fees": 104,
+    "value": -21,
+    "se": 4,
+    "open": 0.695
+   },
+   "real_coin": {
+    "pass": 0.016,
+    "days": 418.0,
+    "paid_share": 0.014,
+    "first_pay_days": 473.0,
+    "paid": 8,
+    "fees": 104,
+    "value": -96,
+    "se": 1,
+    "open": 0.678
+   }
+  },
+  {
+   "account": "FTMO 2-Step Swing 10K",
+   "strategy": "dips SPY",
+   "size": "2x",
+   "assumed": {
+    "pass": 0.302,
+    "days": 262.0,
+    "paid_share": 0.255,
+    "first_pay_days": 290.0,
+    "paid": 304,
+    "fees": 104,
+    "value": 199,
+    "se": 10,
+    "open": 0.051
+   },
+   "real": {
+    "pass": 0.286,
+    "days": 264.0,
+    "paid_share": 0.237,
+    "first_pay_days": 296.0,
+    "paid": 277,
+    "fees": 104,
+    "value": 173,
+    "se": 10,
+    "open": 0.056
+   },
+   "real_coin": {
+    "pass": 0.096,
+    "days": 295.0,
+    "paid_share": 0.071,
+    "first_pay_days": 341.5,
+    "paid": 53,
+    "fees": 104,
+    "value": -51,
+    "se": 4,
+    "open": 0.074
+   }
+  },
+  {
+   "account": "FTMO 2-Step Swing 50K",
+   "strategy": "dips SPY",
+   "size": "1x",
+   "assumed": {
+    "pass": 0.126,
+    "days": 401.0,
+    "paid_share": 0.117,
+    "first_pay_days": 458.0,
+    "paid": 490,
+    "fees": 404,
+    "value": 87,
+    "se": 24,
+    "open": 0.684
+   },
+   "real": {
+    "pass": 0.11,
+    "days": 401.0,
+    "paid_share": 0.102,
+    "first_pay_days": 463.0,
+    "paid": 405,
+    "fees": 404,
+    "value": 1,
+    "se": 22,
+    "open": 0.695
+   },
+   "real_coin": {
+    "pass": 0.016,
+    "days": 418.0,
+    "paid_share": 0.014,
+    "first_pay_days": 473.0,
+    "paid": 40,
+    "fees": 404,
+    "value": -363,
+    "se": 6,
+    "open": 0.678
+   }
+  },
+  {
+   "account": "FTMO 2-Step Swing 50K",
+   "strategy": "dips SPY",
+   "size": "2x",
+   "assumed": {
+    "pass": 0.302,
+    "days": 262.0,
+    "paid_share": 0.255,
+    "first_pay_days": 290.0,
+    "paid": 1488,
+    "fees": 404,
+    "value": 1084,
+    "se": 51,
+    "open": 0.051
+   },
+   "real": {
+    "pass": 0.286,
+    "days": 264.0,
+    "paid_share": 0.237,
+    "first_pay_days": 296.0,
+    "paid": 1357,
+    "fees": 404,
+    "value": 953,
+    "se": 49,
+    "open": 0.056
+   },
+   "real_coin": {
+    "pass": 0.096,
+    "days": 295.0,
+    "paid_share": 0.071,
+    "first_pay_days": 341.5,
+    "paid": 257,
+    "fees": 404,
+    "value": -146,
+    "se": 18,
+    "open": 0.074
+   }
+  },
+  {
+   "account": "FTMO 2-Step Swing 100K",
+   "strategy": "dips SPY",
+   "size": "1x",
+   "assumed": {
+    "pass": 0.126,
+    "days": 401.0,
+    "paid_share": 0.117,
+    "first_pay_days": 458.0,
+    "paid": 960,
+    "fees": 632,
+    "value": 328,
+    "se": 48,
+    "open": 0.684
+   },
+   "real": {
+    "pass": 0.11,
+    "days": 401.0,
+    "paid_share": 0.102,
+    "first_pay_days": 463.0,
+    "paid": 792,
+    "fees": 632,
+    "value": 161,
+    "se": 43,
+    "open": 0.695
+   },
+   "real_coin": {
+    "pass": 0.016,
+    "days": 418.0,
+    "paid_share": 0.014,
+    "first_pay_days": 473.0,
+    "paid": 78,
+    "fees": 632,
+    "value": -553,
+    "se": 12,
+    "open": 0.678
+   }
+  },
+  {
+   "account": "FTMO 2-Step Swing 100K",
+   "strategy": "dips SPY",
+   "size": "2x",
+   "assumed": {
+    "pass": 0.302,
+    "days": 262.0,
+    "paid_share": 0.255,
+    "first_pay_days": 290.0,
+    "paid": 2931,
+    "fees": 632,
+    "value": 2299,
+    "se": 101,
+    "open": 0.051
+   },
+   "real": {
+    "pass": 0.286,
+    "days": 264.0,
+    "paid_share": 0.237,
+    "first_pay_days": 296.0,
+    "paid": 2672,
+    "fees": 632,
+    "value": 2040,
+    "se": 96,
+    "open": 0.056
+   },
+   "real_coin": {
+    "pass": 0.096,
+    "days": 295.0,
+    "paid_share": 0.071,
+    "first_pay_days": 341.5,
+    "paid": 502,
+    "fees": 632,
+    "value": -130,
+    "se": 35,
+    "open": 0.074
+   }
+  }
+ ]
+}

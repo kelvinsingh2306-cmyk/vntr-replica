@@ -53,3 +53,5 @@ python src/export_dashboard.py  # JSON row files for the dashboard
 - `src/round14.py` – every strategy on every account, against a coin-flip copy of the same trades (`results/round14/firms.json`)
 - `src/round14_cuts.py` – rule cuts, pairs, money rules and stress tests (`results/round14/cuts.json`); `python src/round14_cuts.py stress` reruns only the last part
 - Needs `data/etf_{open,high,low,close}.csv` and `data/rates_index.csv` (free Yahoo daily bars for the round 13 ETFs, ^IRX, ^GSPC, ^NDX)
+- `src/round14_bhalf.py` – B with its target cut to half (from round 15) on the same accounts (`results/round14/bhalf.json`)
+- `src/round14_ftmo.py` – D, B half target and the dips with the charges on FTMO's symbols page, read Dec 26 2026 (`results/round14/ftmo.json`)
