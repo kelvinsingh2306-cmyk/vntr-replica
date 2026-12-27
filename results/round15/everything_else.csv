@@ -1,0 +1,598 @@
+family,setting,unit,trades,per_year,win,win_lo90,win_hi90,avg_win,avg_loss,breakeven_win,avg,net,pf,worst_drop,p
+B closer target,target at 0.125 of the usual distance,1 MNQ,276,55.2,0.9022,0.868,0.928,23.1,185.3,0.889,2.7,746,1.15,-1183,0.2571
+A closer target,target at 0.125 of the usual distance,1 MNQ,246,49.2,0.8455,0.804,0.88,39.0,173.9,0.817,6.07,1493,1.23,-957,0.1262
+A7 closer target,target at 0.125 of the usual distance,1 MNQ,329,65.8,0.8419,0.806,0.872,45.9,198.1,0.812,7.31,2406,1.23,-1402,0.0882
+B closer target,target at 0.25 of the usual distance,1 MNQ,276,55.2,0.837,0.797,0.87,48.6,165.7,0.773,13.66,3769,1.51,-835,0.0036
+D closer target,target at 0.125 of the usual distance,1 MNQ,523,104.6,0.8126,0.783,0.839,34.7,157.3,0.819,-1.28,-671,0.96,-2295,0.6394
+dips SPY idea,sell the first close in profit,"$10,000 per trade",51,10.2,0.7843,0.676,0.864,79.2,119.5,0.601,36.36,1854,2.41,-420,0.0044
+dips QQQ idea,sell the first close in profit,"$10,000 per trade",46,9.2,0.7826,0.667,0.867,85.0,139.2,0.621,36.29,1670,2.2,-468,0.0239
+B closer target,target at 0.375 of the usual distance,1 MNQ,276,55.2,0.7681,0.724,0.807,71.7,155.1,0.684,19.11,5275,1.53,-1261,0.0012
+dips SPY idea,only when the 200-day average is rising,"$10,000 per trade",46,9.2,0.7391,0.621,0.831,113.5,123.3,0.521,51.75,2381,2.61,-334,0.0012
+A closer target,target at 0.25 of the usual distance,1 MNQ,246,49.2,0.7358,0.687,0.779,80.2,170.8,0.681,13.86,3411,1.31,-1512,0.03
+A7 closer target,target at 0.25 of the usual distance,1 MNQ,329,65.8,0.7356,0.694,0.774,94.8,185.4,0.662,20.72,6816,1.42,-1362,0.0029
+dips SPY idea,out after 5 days at most,"$10,000 per trade",48,9.6,0.7292,0.613,0.821,112.0,137.8,0.552,44.36,2129,2.19,-579,0.0107
+dips SPY idea,stop loss 3%,"$10,000 per trade",47,9.4,0.7234,0.606,0.817,113.5,140.6,0.553,43.24,2032,2.11,-463,0.0134
+dips QQQ idea,only when the 200-day average is rising,"$10,000 per trade",43,8.6,0.7209,0.597,0.819,144.7,142.7,0.496,64.5,2774,2.62,-468,0.0016
+dips on other ETFs,EFA,"$10,000 per trade",39,7.8,0.7179,0.588,0.82,106.6,139.1,0.566,37.29,1454,1.95,-926,0.0502
+B closer target,target at 0.5 of the usual distance,1 MNQ,276,55.2,0.7138,0.667,0.756,93.7,144.1,0.606,25.64,7075,1.62,-1410,0.0004
+dips QQQ idea,out after 5 days at most,"$10,000 per trade",44,8.8,0.7045,0.582,0.804,144.7,177.8,0.551,49.43,2175,1.94,-634,0.0311
+dips QQQ idea,stop loss 3%,"$10,000 per trade",44,8.8,0.7045,0.582,0.804,144.7,196.9,0.576,43.79,1927,1.75,-1029,0.0652
+D closer target,target at 0.25 of the usual distance,1 MNQ,523,104.6,0.7036,0.67,0.735,71.3,150.5,0.678,5.59,2925,1.13,-1688,0.1296
+scalp: ORB re-entry,range 9:30-9:45 | stop 1x range | target 0.5R | max 1/day | until 12:00 | trend side only,1 MNQ,747,149.4,0.6975,0.669,0.724,95.2,193.8,0.671,7.74,5779,1.13,-4178,0.0794
+scalp: ORB re-entry,range 9:30-9:45 | stop 0.5x range | target 0.5R | max 1/day | until 11:00 | trend side only,1 MNQ,667,133.4,0.6972,0.667,0.726,46.3,102.9,0.69,1.12,750,1.04,-1927,0.3542
+scalp: ORB re-entry,range 9:30-9:45 | stop 0.5x range | target 0.5R | max 3/day | until 11:00 | trend side only,1 MNQ,1635,327.0,0.6966,0.678,0.715,46.0,99.7,0.684,1.8,2938,1.06,-2440,0.1658
+scalp: ORB re-entry,range 9:30-9:45 | stop 0.5x range | target 0.5R | max 1/day | until 12:00 | trend side only,1 MNQ,747,149.4,0.6961,0.668,0.723,47.0,101.8,0.684,1.8,1345,1.06,-2112,0.2595
+scalp: ORB re-entry,range 9:30-9:45 | stop 1x range | target 0.5R | max 1/day | until 11:00 | trend side only,1 MNQ,667,133.4,0.6957,0.666,0.724,94.7,194.5,0.673,6.68,4456,1.11,-4500,0.1212
+scalp: ORB re-entry,range 9:30-9:45 | stop 0.5x range | target 0.5R | max 3/day | until 12:00 | trend side only,1 MNQ,1927,385.4,0.6949,0.677,0.712,46.4,98.9,0.681,2.08,4003,1.07,-2332,0.1114
+dips on other ETFs,IWM,"$10,000 per trade",36,7.2,0.6944,0.558,0.804,124.6,191.6,0.606,28.02,1009,1.48,-996,0.2014
+scalp: ORB re-entry,range 9:30-9:45 | stop 1x range | target 0.5R | max 3/day | until 11:00 | trend side only,1 MNQ,1226,245.2,0.69,0.668,0.711,92.2,186.5,0.669,5.82,7138,1.1,-3359,0.0809
+scalp: ORB re-entry,range 9:30-9:35 | stop 0.5x range | target 0.5R | max 1/day | until 12:00 | trend side only,1 MNQ,866,173.2,0.6894,0.663,0.715,30.5,70.2,0.697,-0.75,-649,0.97,-1853,0.6605
+scalp: ORB re-entry,range 9:30-9:35 | stop 0.5x range | target 0.5R | max 3/day | until 12:00 | trend side only,1 MNQ,2340,468.0,0.6876,0.672,0.703,29.9,69.8,0.7,-1.24,-2894,0.94,-3713,0.8768
+scalp: ORB re-entry,range 9:30-9:45 | stop 1x range | target 0.5R | max 3/day | until 12:00 | trend side only,1 MNQ,1568,313.6,0.6875,0.668,0.706,91.5,183.7,0.667,5.52,8654,1.1,-5218,0.0651
+scalp: ORB re-entry,range 9:30-9:35 | stop 0.5x range | target 0.5R | max 3/day | until 11:00 | trend side only,1 MNQ,2112,422.4,0.6875,0.671,0.704,29.9,70.2,0.701,-1.4,-2955,0.94,-3382,0.8925
+scalp: ORB re-entry,range 9:30-9:35 | stop 0.5x range | target 0.5R | max 1/day | until 11:00 | trend side only,1 MNQ,806,161.2,0.6873,0.66,0.714,30.5,70.4,0.698,-1.05,-848,0.95,-2333,0.7208
+scalp: ORB re-entry,range 9:30-9:35 | stop 1x range | target 0.5R | max 3/day | until 12:00 | trend side only,1 MNQ,2133,426.6,0.6868,0.67,0.703,61.7,134.2,0.685,0.38,814,1.01,-3311,0.4315
+scalp: ORB re-entry,range 9:30-9:35 | stop 1x range | target 0.5R | max 3/day | until 11:00 | trend side only,1 MNQ,1858,371.6,0.6862,0.668,0.704,61.4,134.8,0.687,-0.19,-350,1.0,-3397,0.5329
+scalp: ORB re-entry,range 9:30-9:35 | stop 1x range | target 0.5R | max 1/day | until 12:00 | trend side only,1 MNQ,866,173.2,0.6813,0.655,0.707,63.3,137.7,0.685,-0.72,-627,0.98,-3249,0.5804
+B filter,no sweep of the other side first,1 MNQ,150,30.0,0.68,0.615,0.739,133.1,121.3,0.477,51.69,7753,2.33,-791,0.0001
+scalp: ORB re-entry,range 9:30-9:45 | stop 0.5x range | target 0.5R | max 3/day | until 11:00 | both sides,1 MNQ,3132,626.4,0.6798,0.666,0.693,46.9,101.5,0.684,-0.62,-1932,0.98,-5261,0.67
+scalp: ORB re-entry,range 9:30-9:45 | stop 0.5x range | target 0.5R | max 1/day | until 11:00 | both sides,1 MNQ,1195,239.0,0.6795,0.657,0.701,48.3,103.6,0.682,-0.35,-423,0.99,-3343,0.5564
+scalp: ORB re-entry,range 9:30-9:45 | stop 0.5x range | target 0.5R | max 1/day | until 12:00 | both sides,1 MNQ,1228,245.6,0.6792,0.657,0.701,48.8,103.7,0.68,-0.17,-208,0.99,-3406,0.5306
+scalp: ORB re-entry,range 9:30-9:45 | stop 0.5x range | target 0.5R | max 3/day | until 12:00 | both sides,1 MNQ,3458,691.6,0.6778,0.665,0.691,47.7,101.8,0.681,-0.46,-1605,0.99,-4559,0.6427
+scalp: ORB re-entry,range 9:30-9:35 | stop 0.5x range | target 0.5R | max 3/day | until 11:00 | both sides,1 MNQ,3634,726.8,0.6764,0.663,0.689,31.0,70.1,0.693,-1.68,-6117,0.93,-7228,0.9721
+scalp: ORB re-entry,range 9:30-9:35 | stop 1x range | target 0.5R | max 1/day | until 11:00 | trend side only,1 MNQ,806,161.2,0.6762,0.649,0.703,63.2,139.2,0.688,-2.35,-1895,0.95,-3507,0.7361
+scalp: ORB re-entry,range 9:30-9:35 | stop 0.5x range | target 0.5R | max 3/day | until 12:00 | both sides,1 MNQ,3695,739.0,0.6758,0.663,0.688,31.2,70.3,0.692,-1.68,-6209,0.93,-7320,0.9719
+scalp: ORB re-entry,range 9:30-9:35 | stop 1x range | target 0.5R | max 3/day | until 11:00 | both sides,1 MNQ,3380,676.0,0.6731,0.66,0.686,62.9,136.7,0.685,-2.38,-8054,0.95,-8678,0.9078
+scalp: ORB re-entry,range 9:30-9:35 | stop 1x range | target 0.5R | max 3/day | until 12:00 | both sides,1 MNQ,3572,714.4,0.673,0.66,0.686,63.4,137.3,0.684,-2.25,-8033,0.95,-8818,0.8946
+scalp: ORB re-entry,range 9:30-9:45 | stop 1x range | target 0.5R | max 1/day | until 11:00 | both sides,1 MNQ,1195,239.0,0.672,0.649,0.694,95.6,201.9,0.679,-1.96,-2337,0.97,-6017,0.6589
+scalp: ORB re-entry,range 9:30-9:45 | stop 1x range | target 0.5R | max 3/day | until 11:00 | both sides,1 MNQ,2444,488.8,0.6702,0.654,0.686,91.7,189.0,0.673,-0.91,-2212,0.99,-6659,0.6177
+scalp: ORB re-entry,range 9:30-9:35 | stop 0.5x range | target 0.5R | max 1/day | until 11:00 | both sides,1 MNQ,1236,247.2,0.6699,0.648,0.692,31.8,68.8,0.684,-1.45,-1798,0.94,-3654,0.8355
+scalp: ORB re-entry,range 9:30-9:35 | stop 0.5x range | target 0.5R | max 1/day | until 12:00 | both sides,1 MNQ,1241,248.2,0.6696,0.647,0.691,31.8,69.1,0.685,-1.57,-1949,0.93,-3679,0.8514
+scalp: ORB re-entry,range 9:30-9:35 | stop 1x range | target 0.5R | max 1/day | until 11:00 | both sides,1 MNQ,1236,247.2,0.6683,0.646,0.69,64.5,139.3,0.684,-3.11,-3844,0.93,-4193,0.8398
+scalp: ORB re-entry,range 9:30-9:35 | stop 1x range | target 0.5R | max 1/day | until 12:00 | both sides,1 MNQ,1241,248.2,0.6664,0.644,0.688,64.5,139.4,0.684,-3.52,-4370,0.92,-4630,0.8662
+scalp: ORB re-entry,range 9:30-9:45 | stop 1x range | target 0.5R | max 1/day | until 12:00 | both sides,1 MNQ,1228,245.6,0.6661,0.644,0.688,95.9,201.6,0.678,-3.45,-4231,0.95,-6355,0.7731
+scalp: ORB re-entry,range 9:30-9:45 | stop 1x range | target 0.5R | max 3/day | until 12:00 | both sides,1 MNQ,2971,594.2,0.6617,0.647,0.676,92.0,186.7,0.67,-2.25,-6688,0.96,-9928,0.7948
+B filter,already beyond the overnight high/low,1 MNQ,198,39.6,0.6566,0.599,0.71,145.0,136.8,0.486,48.19,9542,2.03,-1104,0.0001
+dip buying on MNQ,"held until the bounce, out 4:45-6 PM",1 MNQ,40,8.0,0.65,0.52,0.761,553.3,559.2,0.503,163.94,6558,1.84,-2780,0.0663
+B exit,"take half at +0.5R, hold the rest",1 MNQ,276,55.2,0.6449,0.596,0.691,114.8,124.1,0.519,29.96,8269,1.68,-1638,0.0001
+B filter,overnight gap agrees with the trade,1 MNQ,135,27.0,0.6444,0.574,0.709,130.5,134.2,0.507,36.39,4912,1.76,-929,0.004
+A7 closer target,target at 0.375 of the usual distance,1 MNQ,329,65.8,0.6383,0.594,0.681,142.1,173.3,0.55,28.0,9213,1.45,-1903,0.002
+A closer target,target at 0.375 of the usual distance,1 MNQ,246,49.2,0.6382,0.587,0.687,121.2,164.1,0.575,18.0,4427,1.3,-2266,0.0288
+B closer target,target at 0.75 of the usual distance,1 MNQ,276,55.2,0.6377,0.589,0.684,126.1,140.9,0.528,29.36,8104,1.58,-1923,0.0008
+ICT Silver Bullet (FVG 10-11am after sweep),"('prior_day', 1.0, 1.0, True)",1 MNQ,57,11.4,0.6316,0.523,0.729,75.0,111.8,0.598,6.2,354,1.15,-616,0.3266
+dips on other ETFs,EEM,"$10,000 per trade",34,6.8,0.6176,0.476,0.741,173.9,100.7,0.367,68.91,2343,2.79,-393,0.0162
+D closer target,target at 0.375 of the usual distance,1 MNQ,523,104.6,0.6119,0.576,0.646,107.2,145.4,0.576,9.16,4790,1.16,-1701,0.0643
+mean reversion: failed ORB breakout,target range middle | max 1/day | until 12:00 | max stop 0.35x range,1 MNQ,814,162.8,0.6057,0.577,0.633,63.3,94.2,0.598,1.19,968,1.03,-3598,0.3543
+B filter,shorts only,1 MNQ,109,21.8,0.6055,0.527,0.679,219.1,168.3,0.434,66.28,7224,2.0,-888,0.0009
+B filter,VIX 15 or higher,1 MNQ,276,55.2,0.6051,0.556,0.652,147.3,138.9,0.485,34.28,9462,1.63,-2243,0.0006
+B filter,RSI (5-min) on our side of 50,1 MNQ,276,55.2,0.6051,0.556,0.652,147.3,138.9,0.485,34.28,9462,1.63,-2243,0.0006
+B exit,"take half at +1R, rest at breakeven",1 MNQ,276,55.2,0.6051,0.556,0.652,147.3,138.9,0.485,34.28,9462,1.63,-2243,0.0006
+B exit,out when a 5-min bar closes past the middle of the range,1 MNQ,276,55.2,0.6051,0.556,0.652,147.3,138.9,0.485,34.28,9462,1.63,-2243,0.0006
+B exit,"after +1R, trail the stop 1R behind",1 MNQ,276,55.2,0.6051,0.556,0.652,147.3,138.9,0.485,34.28,9462,1.63,-2243,0.0006
+B exit,"take half at +1R, hold the rest",1 MNQ,276,55.2,0.6051,0.556,0.652,147.3,138.9,0.485,34.28,9462,1.63,-2243,0.0006
+B exit,"after +1R, trail the stop 0.5R behind",1 MNQ,276,55.2,0.6051,0.556,0.652,147.3,138.9,0.485,34.28,9462,1.63,-2243,0.0006
+B filter,longs only,1 MNQ,167,33.4,0.6048,0.541,0.665,100.4,119.7,0.544,13.4,2238,1.28,-1934,0.0819
+B filter,fair value gap our way since 9:30,1 MNQ,275,55.0,0.6036,0.554,0.651,147.2,138.9,0.485,33.79,9293,1.61,-2412,0.0008
+B filter,daily range at least 1% of price,1 MNQ,262,52.4,0.6031,0.553,0.651,151.0,140.0,0.481,35.45,9287,1.64,-2352,0.0006
+B filter,daily range at least 1.25% of price,1 MNQ,226,45.2,0.6018,0.547,0.654,155.3,145.5,0.484,35.52,8028,1.61,-2046,0.002
+mean reversion: failed ORB breakout,target range middle | max 2/day | until 12:00 | max stop 0.35x range,1 MNQ,1153,230.6,0.601,0.577,0.625,62.9,93.5,0.598,0.46,530,1.01,-3958,0.432
+A7 exit,"take half at +1R, rest at breakeven",1 MNQ,329,65.8,0.5927,0.548,0.636,184.1,172.7,0.484,38.78,12760,1.55,-1875,0.0008
+A7 exit,"after +1R, trail the stop 0.5R behind",1 MNQ,329,65.8,0.5927,0.548,0.636,178.5,172.7,0.492,35.46,11666,1.5,-1952,0.0009
+A7 exit,"after +1R, trail the stop 1R behind",1 MNQ,329,65.8,0.5866,0.541,0.63,198.5,170.2,0.462,46.11,15169,1.66,-1556,0.0003
+mean reversion: failed ORB breakout,target range middle | max 1/day | until 15:00 | max stop 0.35x range,1 MNQ,923,184.6,0.5861,0.559,0.613,63.9,91.3,0.588,-0.34,-315,0.99,-4775,0.5423
+ICT Silver Bullet (FVG 10-11am after sweep),"('prior_day', 1.0, 3.0, True)",1 MNQ,41,8.2,0.5854,0.457,0.703,82.1,105.8,0.563,4.2,172,1.1,-481,0.4012
+A closer target,target at 0.5 of the usual distance,1 MNQ,246,49.2,0.5854,0.533,0.636,157.5,164.9,0.511,23.82,5860,1.35,-2136,0.0165
+A exit,"after +1R, trail the stop 0.5R behind",1 MNQ,246,49.2,0.5854,0.533,0.636,167.4,164.9,0.496,29.61,7284,1.43,-2137,0.0076
+A exit,"take half at +1R, rest at breakeven",1 MNQ,246,49.2,0.5854,0.533,0.636,170.2,164.9,0.492,31.21,7678,1.46,-1953,0.0052
+turn of month,QQQ,"$10,000 per trade",60,12.0,0.5833,0.477,0.682,190.9,211.4,0.525,23.3,1398,1.26,-919,0.2453
+ORB 9:00-11:00 (current),"(1.0, 1.0, True)",1 MNQ,441,88.2,0.5828,0.544,0.621,161.0,149.7,0.482,31.4,13848,1.5,-2412,0.0011
+A exit,"after +1R, trail the stop 1R behind",1 MNQ,246,49.2,0.5813,0.529,0.632,185.5,163.3,0.468,39.46,9708,1.58,-1854,0.0023
+A7 closer target,target at 0.5 of the usual distance,1 MNQ,329,65.8,0.5775,0.532,0.621,177.3,173.1,0.494,29.24,9619,1.4,-3093,0.0043
+mean reversion: failed ORB breakout,target range middle | max 2/day | until 15:00 | max stop 0.35x range,1 MNQ,1501,300.2,0.5743,0.553,0.595,64.6,88.7,0.579,-0.66,-990,0.98,-5804,0.6125
+ORB from 9:30 open,"(30, 1.0, 1.0, True)",1 MNQ,531,106.2,0.5725,0.537,0.607,208.1,220.7,0.515,24.77,13152,1.26,-4982,0.0112
+ORB 9:00-11:00 (current),"(1.0, 2.0, True)",1 MNQ,441,88.2,0.5714,0.532,0.61,165.8,151.6,0.478,29.76,13125,1.46,-3512,0.0024
+ORB 9:00-11:00 (current),"(1.0, 1.5, True)",1 MNQ,441,88.2,0.5714,0.532,0.61,163.8,151.6,0.481,28.59,12610,1.44,-3512,0.0037
+ORB 9:00-11:00 (current),"(0.5, 1.0, True)",1 MNQ,441,88.2,0.5692,0.53,0.607,142.0,129.7,0.477,24.96,11006,1.45,-1940,0.0011
+scalp: ORB re-entry,range 9:30-9:45 | stop 1x range | target 1R | max 1/day | until 12:00 | trend side only,1 MNQ,747,149.4,0.5622,0.532,0.592,173.7,185.3,0.516,16.54,12356,1.2,-4182,0.0135
+ORB from 9:30 open,"(15, 1.0, 1.0, True)",1 MNQ,573,114.6,0.562,0.528,0.596,176.9,182.8,0.508,19.33,11076,1.24,-3397,0.012
+scalp: ORB re-entry,range 9:30-9:45 | stop 1x range | target 1R | max 1/day | until 11:00 | trend side only,1 MNQ,667,133.4,0.5577,0.526,0.589,175.6,184.1,0.512,16.52,11020,1.2,-3952,0.0199
+A7 filter,overnight gap agrees with the trade,1 MNQ,157,31.4,0.5541,0.489,0.618,275.7,166.7,0.377,78.41,12310,2.05,-2005,0.0004
+A filter,shorts only,1 MNQ,74,14.8,0.5541,0.459,0.646,325.3,200.2,0.381,90.95,6730,2.02,-1521,0.004
+A filter,fair value gap our way since 9:30,1 MNQ,105,21.0,0.5524,0.472,0.63,257.3,164.5,0.39,68.5,7192,1.93,-991,0.0024
+A7 filter,shorts only,1 MNQ,107,21.4,0.5514,0.472,0.628,392.3,217.0,0.356,118.96,12729,2.22,-1540,0.0006
+ICT Silver Bullet (FVG 10-11am after sweep),"('prior_day', 1.0, 1.0, False)",1 MNQ,118,23.6,0.5508,0.475,0.624,75.4,93.9,0.554,-0.61,-72,0.99,-893,0.5283
+turn of month,SPY,"$10,000 per trade",60,12.0,0.55,0.444,0.651,140.0,138.1,0.497,14.84,890,1.24,-942,0.2661
+scalp: ORB re-entry,range 9:30-9:45 | stop 1x range | target 1R | max 3/day | until 11:00 | trend side only,1 MNQ,908,181.6,0.5496,0.522,0.577,173.5,176.6,0.505,15.76,14310,1.2,-4454,0.0084
+scalp: ORB re-entry,range 9:30-9:45 | stop 1x range | target 1R | max 3/day | until 12:00 | trend side only,1 MNQ,1187,237.4,0.5493,0.525,0.573,171.5,174.7,0.505,15.46,18354,1.2,-4372,0.0048
+ORB 9:00-11:00 (current),"(0.5, 1.5, True)",1 MNQ,441,88.2,0.5465,0.507,0.585,159.5,131.6,0.452,27.48,12119,1.46,-2136,0.0012
+A filter,overnight gap agrees with the trade,1 MNQ,123,24.6,0.5447,0.471,0.617,234.1,159.6,0.405,54.85,6746,1.75,-1628,0.0027
+scalp: ORB re-entry,range 9:30-9:45 | stop 0.5x range | target 1R | max 1/day | until 11:00 | trend side only,1 MNQ,667,133.4,0.5442,0.512,0.576,95.1,101.7,0.517,5.43,3622,1.12,-2062,0.1026
+A7 exit,"take half at +0.5R, hold the rest",1 MNQ,329,65.8,0.5441,0.499,0.589,171.9,123.8,0.419,37.07,12195,1.66,-1965,0.0003
+A7 filter,fair value gap our way since 9:30,1 MNQ,171,34.2,0.5439,0.481,0.605,311.5,175.2,0.36,89.49,15303,2.12,-1340,0.0001
+scalp: ORB re-entry,range 9:30-9:45 | stop 0.5x range | target 1R | max 1/day | until 12:00 | trend side only,1 MNQ,747,149.4,0.5435,0.513,0.573,96.3,101.4,0.513,6.05,4522,1.13,-2142,0.0726
+ORB 9:00-11:00 (current),"(1.0, 1.0, False)",1 MNQ,827,165.4,0.5417,0.513,0.57,160.9,157.5,0.495,14.97,12380,1.21,-2993,0.0249
+D exit,"after +1R, trail the stop 0.5R behind",1 MNQ,523,104.6,0.5411,0.505,0.577,137.7,139.6,0.503,10.47,5475,1.16,-1887,0.0696
+D exit,"take half at +1R, rest at breakeven",1 MNQ,523,104.6,0.5411,0.505,0.577,141.5,139.6,0.497,12.5,6540,1.2,-1840,0.0389
+B exit,out after 120 min if not in profit,1 MNQ,276,55.2,0.5399,0.49,0.589,149.1,118.2,0.442,26.08,7198,1.48,-2442,0.0057
+ORB 9:00-11:00 (current),"(0.5, 2.0, True)",1 MNQ,441,88.2,0.5397,0.501,0.578,166.3,132.6,0.444,28.73,12670,1.47,-2083,0.0012
+ORB from 9:30 open,"(15, 0.5, 1.0, True)",1 MNQ,573,114.6,0.5393,0.505,0.573,97.4,101.0,0.509,5.99,3434,1.13,-1632,0.0998
+D closer target,target at 0.5 of the usual distance,1 MNQ,523,104.6,0.5392,0.503,0.575,142.1,139.9,0.496,12.13,6346,1.19,-2161,0.0411
+A filter,already beyond the overnight high/low,1 MNQ,115,23.0,0.5391,0.463,0.614,232.5,157.5,0.404,52.75,6066,1.73,-1126,0.0076
+mean reversion: failed ORB breakout,target range middle | max 1/day | until 12:00 | max stop 0.2x range,1 MNQ,640,128.0,0.5391,0.507,0.571,63.2,74.6,0.541,-0.33,-214,0.99,-3106,0.5423
+A7 filter,already beyond the overnight high/low,1 MNQ,169,33.8,0.5385,0.475,0.6,278.7,168.2,0.376,72.44,12242,1.93,-1382,0.0011
+mean reversion: failed ORB breakout,target range middle | max 2/day | until 12:00 | max stop 0.2x range,1 MNQ,860,172.0,0.5384,0.51,0.566,61.6,73.3,0.543,-0.67,-574,0.98,-2927,0.5965
+ORB 9:00-11:00 (current),"(0.5, 1.0, False)",1 MNQ,827,165.4,0.5381,0.509,0.566,143.1,135.0,0.485,14.65,12112,1.23,-2156,0.0076
+D exit,"after +1R, trail the stop 1R behind",1 MNQ,523,104.6,0.5354,0.499,0.571,146.3,137.9,0.485,14.23,7442,1.22,-2297,0.0329
+ICT Silver Bullet (FVG 10-11am after sweep),"('or15', 1.0, 1.0, True)",1 MNQ,99,19.8,0.5354,0.453,0.616,78.1,91.4,0.539,-0.67,-66,0.98,-900,0.5288
+Noise-area momentum (Zarattini et al.),"(2.0, 60, True)",1 MNQ,142,28.4,0.5352,0.466,0.603,184.6,127.0,0.408,39.76,5646,1.67,-1168,0.0242
+mean reversion: VWAP stretch fade,stretch 0.15x range | stop 0.25x range | max 1/day | no confirm | from 10:00,1 MNQ,1236,247.2,0.5348,0.511,0.558,122.8,143.3,0.539,-1.01,-1245,0.98,-6344,0.5957
+ORB 9:00-11:00 (current),"(1.0, 1.5, False)",1 MNQ,827,165.4,0.532,0.503,0.56,163.7,157.5,0.49,13.39,11075,1.18,-4212,0.0442
+ORB 9:00-11:00 (current),"(1.0, 2.0, False)",1 MNQ,827,165.4,0.5308,0.502,0.559,165.1,157.2,0.488,13.9,11494,1.19,-4212,0.0392
+ICT liquidity sweep reversal,"('prior_day', 1.0, False, True)",1 MNQ,249,49.8,0.5301,0.478,0.582,146.8,124.3,0.459,19.39,4827,1.33,-2432,0.049
+scalp: ORB re-entry,range 9:30-9:45 | stop 0.5x range | target 1R | max 3/day | until 11:00 | trend side only,1 MNQ,1394,278.8,0.5287,0.507,0.551,93.5,98.3,0.513,3.1,4318,1.07,-3074,0.1482
+A7 filter,no sweep of the other side first,1 MNQ,227,45.4,0.5286,0.474,0.582,282.7,164.4,0.368,71.96,16334,1.93,-1490,0.0001
+ORB from 9:30 open,"(30, 1.0, 1.0, False)",1 MNQ,1037,207.4,0.5284,0.503,0.554,204.3,218.0,0.516,5.17,5363,1.05,-6300,0.2585
+ICT Silver Bullet (FVG 10-11am after sweep),"('prior_day', 1.0, 3.0, False)",1 MNQ,89,17.8,0.5281,0.441,0.613,78.4,94.0,0.545,-2.96,-263,0.93,-738,0.6103
+scalp: ORB re-entry,range 9:30-9:45 | stop 0.5x range | target 1R | max 3/day | until 12:00 | trend side only,1 MNQ,1749,349.8,0.5272,0.507,0.547,93.4,98.2,0.512,2.82,4926,1.06,-2530,0.1421
+scalp: ORB re-entry,range 9:30-9:35 | stop 0.5x range | target 1R | max 3/day | until 11:00 | trend side only,1 MNQ,2002,400.4,0.5265,0.508,0.545,62.2,68.3,0.523,0.42,839,1.01,-2681,0.4001
+Gap fade,"(0.1, 0.6, 1.0, 120, False)",1 MNQ,718,143.6,0.5265,0.496,0.557,133.6,152.3,0.533,-1.81,-1298,0.97,-4223,0.6101
+scalp: ORB re-entry,range 9:30-9:35 | stop 0.5x range | target 1R | max 1/day | until 11:00 | trend side only,1 MNQ,806,161.2,0.5261,0.497,0.555,63.4,69.7,0.523,0.34,277,1.01,-2139,0.4537
+Noise-area momentum (Zarattini et al.),"(1.0, 60, True)",1 MNQ,413,82.6,0.5254,0.485,0.566,190.2,134.6,0.414,36.06,14892,1.56,-2972,0.0011
+scalp: ORB re-entry,range 9:30-9:35 | stop 1x range | target 1R | max 1/day | until 12:00 | trend side only,1 MNQ,866,173.2,0.5254,0.497,0.553,124.8,138.5,0.526,-0.14,-118,1.0,-3316,0.5144
+A exit,"take half at +0.5R, hold the rest",1 MNQ,246,49.2,0.5244,0.472,0.576,159.6,112.9,0.414,29.97,7373,1.56,-1675,0.0021
+A closer target,target at 0.75 of the usual distance,1 MNQ,246,49.2,0.5244,0.472,0.576,217.5,162.0,0.427,37.01,9104,1.48,-2236,0.0036
+scalp: ORB re-entry,range 9:30-9:35 | stop 0.5x range | target 1R | max 1/day | until 12:00 | trend side only,1 MNQ,866,173.2,0.5242,0.496,0.552,63.5,69.4,0.522,0.29,254,1.01,-2258,0.4533
+scalp: ORB re-entry,range 9:30-9:35 | stop 0.5x range | target 1R | max 3/day | until 12:00 | trend side only,1 MNQ,2253,450.6,0.5242,0.507,0.541,62.5,68.2,0.522,0.3,685,1.01,-3659,0.4265
+A filter,VIX 15 or higher,1 MNQ,191,38.2,0.5236,0.464,0.582,273.6,176.7,0.392,59.04,11278,1.7,-1874,0.0006
+clock trades,9:30 AM to 4 PM,1 MNQ,1244,248.8,0.5233,0.5,0.547,304.7,339.7,0.527,-2.46,-3057,0.98,-14844,0.5716
+scalp: ORB re-entry,range 9:30-9:35 | stop 1x range | target 1R | max 3/day | until 12:00 | trend side only,1 MNQ,1838,367.6,0.5218,0.503,0.541,121.0,130.6,0.519,0.67,1234,1.01,-3906,0.4245
+ORB from 9:30 open,"(30, 1.0, 2.0, True)",1 MNQ,531,106.2,0.5217,0.486,0.557,258.4,213.5,0.452,32.66,17342,1.32,-5172,0.0056
+A7 filter,daily range at least 1.25% of price,1 MNQ,234,46.8,0.5214,0.468,0.575,304.4,185.8,0.379,69.8,16333,1.79,-2544,0.0001
+scalp: ORB re-entry,range 9:30-9:35 | stop 1x range | target 1R | max 1/day | until 11:00 | trend side only,1 MNQ,806,161.2,0.5211,0.492,0.55,125.5,139.5,0.526,-1.39,-1124,0.98,-2680,0.6087
+mean reversion: VWAP stretch fade,stretch 0.15x range | stop 0.25x range | max 1/day | reversal bar | from 10:00,1 MNQ,1189,237.8,0.5206,0.497,0.544,126.8,139.1,0.523,-0.67,-791,0.99,-8258,0.5656
+scalp: ORB re-entry,range 9:30-9:45 | stop 1x range | target 1R | max 1/day | until 11:00 | both sides,1 MNQ,1195,239.0,0.5205,0.497,0.544,178.8,188.4,0.513,2.71,3241,1.03,-6852,0.3281
+ORB from 9:30 open,"(15, 1.0, 1.0, False)",1 MNQ,1195,239.0,0.5205,0.497,0.544,178.8,188.4,0.513,2.71,3241,1.03,-6852,0.3281
+A filter,RSI (5-min) on our side of 50,1 MNQ,221,44.2,0.5204,0.465,0.575,243.2,156.9,0.392,51.31,11339,1.68,-1221,0.0005
+A7 closer target,target at 0.75 of the usual distance,1 MNQ,329,65.8,0.5198,0.474,0.565,242.5,170.6,0.413,44.07,14500,1.54,-3301,0.0011
+ORB from 9:30 open,"(30, 0.5, 1.0, True)",1 MNQ,531,106.2,0.5198,0.484,0.555,124.5,127.4,0.506,3.53,1874,1.06,-1674,0.2831
+A7 exit,"take half at +1R, hold the rest",1 MNQ,329,65.8,0.5198,0.474,0.565,218.8,146.8,0.402,43.19,14208,1.61,-2322,0.0003
+Gap fade,"(0.1, 0.6, 1.0, 415, False)",1 MNQ,718,143.6,0.5195,0.489,0.55,156.9,172.7,0.524,-1.45,-1044,0.98,-4570,0.5764
+clock trades,overnight 6 PM to 9:30 AM,1 MNQ,1244,248.8,0.5193,0.496,0.543,217.7,225.1,0.508,4.81,5978,1.04,-8532,0.2993
+A filter,daily range at least 1.25% of price,1 MNQ,181,36.2,0.5193,0.458,0.58,270.3,177.7,0.397,54.96,9947,1.64,-1782,0.0029
+scalp: ORB re-entry,range 9:30-9:35 | stop 1x range | target 1R | max 3/day | until 11:00 | trend side only,1 MNQ,1552,310.4,0.5187,0.498,0.539,121.4,131.9,0.521,-0.52,-800,0.99,-4450,0.5606
+A7 filter,RSI (5-min) on our side of 50,1 MNQ,295,59.0,0.5186,0.471,0.566,278.5,167.2,0.375,63.98,18875,1.8,-1988,0.0001
+scalp: ORB re-entry,range 9:30-9:45 | stop 1x range | target 1R | max 1/day | until 12:00 | both sides,1 MNQ,1228,245.6,0.5179,0.494,0.541,178.6,188.5,0.513,1.64,2018,1.02,-8146,0.3912
+mean reversion: VWAP stretch fade,stretch 0.15x range | stop 0.25x range | max 1/day | no confirm | from 11:30,1 MNQ,1208,241.6,0.5174,0.494,0.541,119.5,136.2,0.533,-3.9,-4711,0.94,-8394,0.8284
+scalp: ORB re-entry,range 9:30-9:45 | stop 0.5x range | target 1R | max 3/day | until 11:00 | both sides,1 MNQ,2749,549.8,0.5173,0.502,0.533,93.5,99.3,0.515,0.47,1298,1.01,-4189,0.4153
+Gap fade,"(0.1, 0.6, 1.0, 120, True)",1 MNQ,348,69.6,0.5172,0.473,0.561,140.0,163.2,0.538,-6.39,-2224,0.92,-4666,0.7442
+A exit,"take half at +1R, hold the rest",1 MNQ,246,49.2,0.5163,0.464,0.568,200.5,141.7,0.414,34.95,8598,1.51,-1953,0.0024
+mean reversion: failed ORB breakout,target range middle | max 1/day | until 15:00 | max stop 0.2x range,1 MNQ,795,159.0,0.5157,0.487,0.545,65.0,73.9,0.532,-2.25,-1788,0.94,-4670,0.785
+scalp: ORB re-entry,range 9:30-9:35 | stop 0.5x range | target 1R | max 3/day | until 11:00 | both sides,1 MNQ,3539,707.8,0.5154,0.502,0.529,64.2,69.0,0.518,-0.39,-1370,0.99,-3686,0.6186
+A filter,daily range at least 1% of price,1 MNQ,233,46.6,0.515,0.461,0.568,248.5,164.3,0.398,48.34,11264,1.61,-2206,0.0017
+scalp: ORB re-entry,range 9:30-9:35 | stop 0.5x range | target 1R | max 3/day | until 12:00 | both sides,1 MNQ,3656,731.2,0.515,0.501,0.529,64.7,69.4,0.518,-0.33,-1205,0.99,-4168,0.6046
+A filter,no sweep of the other side first,1 MNQ,171,34.2,0.5146,0.452,0.577,242.0,158.4,0.396,47.68,8154,1.62,-1712,0.0032
+A7 filter,daily range at least 1% of price,1 MNQ,311,62.2,0.5145,0.468,0.561,278.7,172.7,0.383,59.53,18513,1.71,-3424,0.0003
+ORB from 9:30 open,"(30, 0.5, 1.0, False)",1 MNQ,1037,207.4,0.514,0.488,0.539,127.0,130.3,0.506,1.97,2046,1.03,-2412,0.3372
+scalp: ORB re-entry,range 9:30-9:45 | stop 1x range | target 1R | max 3/day | until 12:00 | both sides,1 MNQ,2354,470.8,0.514,0.497,0.531,169.8,175.6,0.508,1.93,4548,1.02,-6590,0.3206
+ORB from 9:30 open,"(15, 0.5, 1.0, False)",1 MNQ,1195,239.0,0.5138,0.49,0.538,97.9,104.9,0.517,-0.68,-812,0.99,-4212,0.5786
+A7 filter,VIX 15 or higher,1 MNQ,253,50.6,0.5138,0.462,0.565,305.2,185.8,0.378,66.49,16821,1.74,-3237,0.0001
+scalp: ORB re-entry,range 9:30-9:45 | stop 0.5x range | target 1R | max 1/day | until 11:00 | both sides,1 MNQ,1195,239.0,0.5138,0.49,0.538,97.9,104.9,0.517,-0.68,-812,0.99,-4212,0.5786
+scalp: ORB re-entry,range 9:30-9:45 | stop 1x range | target 1R | max 3/day | until 11:00 | both sides,1 MNQ,1861,372.2,0.5137,0.495,0.533,172.1,179.1,0.51,1.29,2394,1.01,-6508,0.3972
+Gap fade,"(0.25, 0.6, 1.0, 120, False)",1 MNQ,421,84.2,0.5131,0.473,0.553,163.0,186.3,0.533,-7.08,-2981,0.92,-4164,0.7611
+scalp: ORB re-entry,range 9:30-9:45 | stop 0.5x range | target 1R | max 3/day | until 12:00 | both sides,1 MNQ,3237,647.4,0.5128,0.498,0.527,94.4,100.1,0.514,-0.32,-1036,0.99,-4906,0.5592
+scalp: ORB re-entry,range 9:30-9:45 | stop 0.5x range | target 1R | max 1/day | until 12:00 | both sides,1 MNQ,1228,245.6,0.5114,0.488,0.535,98.3,105.3,0.517,-1.2,-1472,0.98,-4668,0.6396
+Gap fade,"(0.1, 1.0, 1.0, 415, True)",1 MNQ,450,90.0,0.5111,0.472,0.55,205.6,205.8,0.5,4.43,1994,1.04,-3639,0.3575
+Gap fade,"(0.1, 1.0, 1.0, 415, False)",1 MNQ,910,182.0,0.511,0.484,0.538,187.7,200.5,0.517,-2.16,-1968,0.98,-4824,0.6097
+Gap fade,"(0.1, 1.0, 1.0, 120, False)",1 MNQ,910,182.0,0.5099,0.483,0.537,154.3,163.9,0.515,-1.61,-1466,0.98,-4458,0.6007
+scalp: ORB re-entry,range 9:30-9:35 | stop 1x range | target 1R | max 1/day | until 11:00 | both sides,1 MNQ,1236,247.2,0.5097,0.486,0.533,129.8,136.8,0.513,-0.93,-1146,0.99,-5278,0.5868
+scalp: ORB re-entry,range 9:30-9:35 | stop 0.5x range | target 1R | max 1/day | until 11:00 | both sides,1 MNQ,1236,247.2,0.5081,0.485,0.531,65.1,70.5,0.52,-1.6,-1972,0.95,-4348,0.7678
+scalp: ORB re-entry,range 9:30-9:35 | stop 1x range | target 1R | max 1/day | until 12:00 | both sides,1 MNQ,1241,248.2,0.5077,0.484,0.531,129.8,136.7,0.513,-1.44,-1786,0.98,-5700,0.63
+ORB from 9:30 open,"(5, 0.5, 1.0, False)",1 MNQ,1243,248.6,0.5076,0.484,0.531,66.4,69.6,0.512,-0.57,-711,0.98,-3450,0.598
+ICT Silver Bullet (FVG 10-11am after sweep),"('overnight', 1.0, 1.0, True)",1 MNQ,69,13.8,0.5072,0.41,0.604,72.3,97.7,0.575,-11.5,-794,0.76,-1148,0.8298
+ORB from 9:30 open,"(5, 1.0, 1.0, False)",1 MNQ,1243,248.6,0.5068,0.484,0.53,132.0,135.9,0.507,-0.08,-96,1.0,-5274,0.4996
+scalp: ORB re-entry,range 9:30-9:35 | stop 0.5x range | target 1R | max 1/day | until 12:00 | both sides,1 MNQ,1241,248.2,0.5068,0.484,0.53,65.1,70.5,0.52,-1.8,-2234,0.95,-4384,0.7947
+ORB 9:00-11:00 (current),"(0.5, 1.5, False)",1 MNQ,827,165.4,0.5067,0.478,0.535,159.5,134.3,0.457,14.55,12035,1.22,-2430,0.0132
+Gap fade,"(0.1, 1.0, 1.0, 120, True)",1 MNQ,450,90.0,0.5067,0.468,0.545,166.7,168.3,0.502,1.44,648,1.02,-2778,0.4435
+ICT Silver Bullet (FVG 10-11am after sweep),"('or15', 1.0, 3.0, True)",1 MNQ,79,15.8,0.5063,0.415,0.597,84.2,84.9,0.502,0.73,58,1.02,-556,0.4828
+ICT Silver Bullet (FVG 10-11am after sweep),"('or15', 1.0, 1.0, False)",1 MNQ,166,33.2,0.506,0.443,0.569,77.1,93.6,0.548,-7.21,-1196,0.84,-2321,0.8263
+mean reversion: failed ORB breakout,target range middle | max 2/day | until 15:00 | max stop 0.2x range,1 MNQ,1222,244.4,0.5057,0.482,0.529,64.0,70.2,0.523,-2.3,-2808,0.93,-5055,0.852
+Gap fade,"(0.1, 0.6, 1.0, 415, True)",1 MNQ,348,69.6,0.5057,0.462,0.55,167.9,182.5,0.521,-5.3,-1844,0.94,-5454,0.6836
+scalp: ORB re-entry,range 9:30-9:35 | stop 1x range | target 1R | max 3/day | until 11:00 | both sides,1 MNQ,2953,590.6,0.5056,0.49,0.521,123.8,133.3,0.519,-3.33,-9825,0.95,-11772,0.8958
+scalp: ORB re-entry,range 9:30-9:35 | stop 1x range | target 1R | max 3/day | until 12:00 | both sides,1 MNQ,3284,656.8,0.5052,0.491,0.52,124.2,132.9,0.517,-3.05,-10032,0.95,-12966,0.8868
+mean reversion: failed ORB breakout,target 1R | max 2/day | until 12:00 | max stop 0.35x range,1 MNQ,1129,225.8,0.5049,0.48,0.529,101.6,110.7,0.521,-3.52,-3976,0.94,-8327,0.8292
+ICT FVG in 9:30-11 killzone,"(1.0, 1.0, False)",1 MNQ,266,53.2,0.5038,0.454,0.554,94.9,113.8,0.545,-8.67,-2307,0.85,-2590,0.8778
+clock trades,2 to 3 AM,1 MNQ,1244,248.8,0.5032,0.48,0.527,45.5,46.5,0.505,-0.19,-237,0.99,-4236,0.5379
+ICT FVG in 9:30-11 killzone,"(1.0, 3.0, False)",1 MNQ,233,46.6,0.5021,0.449,0.556,100.1,116.3,0.537,-7.64,-1781,0.87,-2334,0.8196
+Intraday momentum (Gao et al.),"(0.0, 0.5, True)",1 MNQ,604,120.8,0.5017,0.468,0.535,76.3,80.5,0.513,-1.82,-1099,0.95,-2610,0.6539
+mean reversion: failed ORB breakout,target 1R | max 2/day | until 12:00 | max stop 0.2x range,1 MNQ,859,171.8,0.5017,0.474,0.53,75.9,80.0,0.513,-1.81,-1557,0.95,-3084,0.7216
+Gap fade,"(0.25, 0.6, 1.0, 415, False)",1 MNQ,421,84.2,0.5012,0.461,0.541,203.1,217.5,0.517,-6.73,-2833,0.94,-4580,0.7181
+mean reversion: failed ORB breakout,target 1R | max 2/day | until 15:00 | max stop 0.35x range,1 MNQ,1463,292.6,0.4997,0.478,0.521,98.5,105.4,0.517,-3.53,-5163,0.93,-10103,0.8743
+ICT liquidity sweep reversal,"('prior_day', 1.0, False, False)",1 MNQ,602,120.4,0.4983,0.465,0.532,135.6,133.8,0.497,0.45,271,1.01,-3354,0.4682
+ORB 9:00-11:00 (current),"(0.5, 2.0, False)",1 MNQ,827,165.4,0.4982,0.47,0.527,165.6,134.5,0.448,15.0,12402,1.22,-2450,0.017
+Gap fade,"(0.25, 1.0, 1.0, 415, True)",1 MNQ,322,64.4,0.4969,0.451,0.543,251.4,242.1,0.491,3.09,996,1.03,-3246,0.421
+mean reversion: failed ORB breakout,target 1R | max 2/day | until 15:00 | max stop 0.2x range,1 MNQ,1224,244.8,0.4967,0.473,0.52,72.4,76.2,0.513,-2.35,-2872,0.94,-4677,0.8358
+mean reversion: failed ORB breakout,target 1R | max 1/day | until 12:00 | max stop 0.35x range,1 MNQ,822,164.4,0.4964,0.468,0.525,104.0,108.9,0.511,-3.22,-2649,0.94,-7268,0.7756
+Gap fade,"(0.25, 0.6, 1.0, 120, True)",1 MNQ,220,44.0,0.4955,0.44,0.551,166.2,194.1,0.539,-15.58,-3427,0.84,-4634,0.8593
+mean reversion: failed ORB breakout,target 1R | max 1/day | until 15:00 | max stop 0.2x range,1 MNQ,797,159.4,0.4944,0.465,0.523,74.7,79.3,0.515,-3.16,-2521,0.92,-4533,0.8473
+Gap fade,"(0.25, 1.0, 1.0, 415, False)",1 MNQ,613,122.6,0.4943,0.461,0.527,236.2,243.0,0.507,-6.13,-3757,0.95,-5481,0.7006
+mean reversion: failed ORB breakout,target 1R | max 1/day | until 12:00 | max stop 0.2x range,1 MNQ,644,128.8,0.4938,0.461,0.526,76.8,80.5,0.512,-2.81,-1812,0.93,-3564,0.7931
+Intraday momentum (Gao et al.),"(0.0, 0.25, True)",1 MNQ,604,120.8,0.4934,0.46,0.527,75.7,74.8,0.497,-0.51,-310,0.99,-2936,0.5484
+dip buying on MNQ,9:30 AM to 4 PM only,1 MNQ,148,29.6,0.4932,0.426,0.56,342.1,420.3,0.551,-44.24,-6548,0.79,-9898,0.8354
+video: structure + key-level retest,stop last swing | target 1R | am | swing levels on | limit lasts 60 min,1 MNQ,576,115.2,0.4931,0.459,0.527,110.9,109.1,0.496,-0.6,-347,0.99,-3158,0.5482
+ORB from 9:30 open,"(5, 1.0, 1.0, True)",1 MNQ,625,125.0,0.4928,0.46,0.526,128.8,139.0,0.519,-7.03,-4396,0.9,-5442,0.8817
+Gap fade,"(0.25, 1.0, 1.0, 120, False)",1 MNQ,613,122.6,0.4927,0.46,0.526,186.5,191.3,0.506,-5.14,-3149,0.95,-4574,0.7073
+mean reversion: failed ORB breakout,target 1R | max 1/day | until 15:00 | max stop 0.35x range,1 MNQ,926,185.2,0.4924,0.465,0.519,102.6,105.5,0.507,-2.99,-2768,0.94,-8000,0.7706
+mean reversion: VWAP stretch fade,stretch 0.15x range | stop 0.25x range | max 3/day | no confirm | from 10:00,1 MNQ,3165,633.0,0.4923,0.478,0.507,130.5,137.7,0.514,-5.71,-18067,0.92,-21878,0.9835
+Intraday momentum (Gao et al.),"(0.1, 0.5, True)",1 MNQ,507,101.4,0.4911,0.455,0.528,77.9,81.0,0.51,-2.95,-1498,0.93,-2721,0.7079
+mean reversion: VWAP stretch fade,stretch 0.15x range | stop 0.25x range | max 1/day | reversal bar | from 11:30,1 MNQ,1140,228.0,0.4904,0.466,0.515,122.3,134.3,0.523,-8.48,-9670,0.88,-12919,0.9782
+D filter,overnight gap agrees with the trade,1 MNQ,253,50.6,0.4901,0.439,0.542,213.3,136.2,0.39,35.08,8875,1.51,-2066,0.0043
+video: structure + key-level retest,stop 0.15x range | target 1R | am | swing levels on | limit lasts 60 min,1 MNQ,751,150.2,0.49,0.46,0.52,89.3,92.3,0.508,-3.29,-2468,0.93,-4167,0.823
+video: structure + key-level retest,stop 0.15x range | target 1R | am | swing levels on | limit lasts 30 min,1 MNQ,725,145.0,0.4897,0.459,0.52,89.6,92.4,0.508,-3.27,-2370,0.93,-4345,0.8164
+ICT Silver Bullet (FVG 10-11am after sweep),"('or15', 1.0, 3.0, False)",1 MNQ,135,27.0,0.4889,0.419,0.559,81.8,92.2,0.53,-7.15,-966,0.85,-1598,0.7907
+more trades: A7 + reversal / both sides,"A7, then one reversal after a stop-out",1 MNQ,399,79.8,0.4887,0.448,0.53,256.8,166.0,0.393,40.65,16219,1.48,-2624,0.0005
+A filter,longs only,1 MNQ,172,34.4,0.4884,0.426,0.551,207.6,145.9,0.413,26.77,4605,1.36,-1650,0.0423
+Intraday momentum (Gao et al.),"(0.25, 0.5, True)",1 MNQ,383,76.6,0.4883,0.446,0.53,79.8,86.5,0.52,-5.32,-2036,0.88,-2433,0.7907
+video: structure + key-level retest,stop last swing | target 1R | am | swing levels on | limit lasts 30 min,1 MNQ,551,110.2,0.4882,0.453,0.523,110.6,108.9,0.496,-1.71,-943,0.97,-3331,0.6272
+ICT Silver Bullet (FVG 10-11am after sweep),"('overnight', 1.0, 1.0, False)",1 MNQ,125,25.0,0.488,0.415,0.561,71.5,97.3,0.576,-14.93,-1866,0.7,-2268,0.9495
+Gap fade,"(0.25, 1.0, 1.0, 120, True)",1 MNQ,322,64.4,0.4876,0.442,0.533,196.9,190.7,0.492,-1.72,-555,0.98,-2958,0.5499
+A7 filter,longs only,1 MNQ,222,44.4,0.4865,0.432,0.541,213.9,149.3,0.411,27.39,6081,1.36,-1780,0.0255
+ORB from 9:30 open,"(5, 0.5, 1.0, True)",1 MNQ,625,125.0,0.4864,0.454,0.519,66.2,69.2,0.511,-3.38,-2112,0.91,-3142,0.8649
+ICT FVG in 9:30-11 killzone,"(1.0, 1.0, True)",1 MNQ,206,41.2,0.4854,0.429,0.543,87.5,101.8,0.538,-9.89,-2037,0.81,-2682,0.9016
+Intraday momentum (Gao et al.),"(0.1, 0.25, True)",1 MNQ,507,101.4,0.4852,0.449,0.522,76.7,75.3,0.495,-1.56,-791,0.96,-3028,0.6205
+ORB from 9:30 open,"(15, 1.0, 2.0, True)",1 MNQ,573,114.6,0.4852,0.451,0.52,271.0,178.8,0.397,39.43,22594,1.43,-3582,0.0003
+ICT liquidity sweep reversal,"('overnight', 1.0, False, False)",1 MNQ,868,173.6,0.485,0.457,0.513,108.6,108.9,0.501,-3.44,-2988,0.94,-4962,0.7711
+ICT FVG in 9:30-11 killzone,"(1.0, 6.0, False)",1 MNQ,188,37.6,0.484,0.425,0.544,104.8,122.5,0.539,-12.51,-2351,0.8,-2635,0.9042
+ICT FVG in 9:30-11 killzone,"(1.0, 6.0, True)",1 MNQ,122,24.4,0.4836,0.41,0.558,101.6,112.2,0.525,-8.82,-1076,0.85,-1683,0.788
+mean reversion: VWAP stretch fade,stretch 0.15x range | stop 0.25x range | max 3/day | no confirm | from 11:30,1 MNQ,2442,488.4,0.4828,0.466,0.499,124.8,130.6,0.511,-7.27,-17744,0.89,-19421,0.9939
+video: structure + key-level retest,stop 0.15x range | target 1R | am+pm | swing levels on | limit lasts 60 min,1 MNQ,1473,294.6,0.482,0.461,0.503,84.3,86.9,0.507,-4.36,-6415,0.9,-8219,0.9632
+Gap fade,"(0.25, 0.6, 1.0, 415, True)",1 MNQ,220,44.0,0.4818,0.427,0.537,212.2,222.3,0.512,-12.92,-2842,0.89,-5416,0.7759
+video: structure + key-level retest,stop 0.15x range | target 1R | am+pm | swing levels on | limit lasts 30 min,1 MNQ,1431,286.2,0.4815,0.46,0.503,84.7,87.2,0.507,-4.45,-6368,0.9,-8408,0.9645
+video: structure + key-level retest,stop last swing | target 1R | am+pm | swing levels on | limit lasts 30 min,1 MNQ,1155,231.0,0.4814,0.457,0.506,92.2,92.1,0.5,-3.38,-3906,0.93,-6024,0.8561
+video: structure + key-level retest,stop last swing | target 1R | am+pm | swing levels on | limit lasts 60 min,1 MNQ,1199,239.8,0.4812,0.458,0.505,92.5,92.0,0.499,-3.22,-3856,0.93,-5980,0.848
+Intraday momentum (Gao et al.),"(0.25, 0.25, True)",1 MNQ,383,76.6,0.4804,0.439,0.522,78.2,79.4,0.504,-3.69,-1414,0.91,-2704,0.732
+mean reversion: VWAP stretch fade,stretch 0.15x range | stop 0.25x range | max 3/day | reversal bar | from 10:00,1 MNQ,2637,527.4,0.4793,0.463,0.495,131.9,134.1,0.504,-6.61,-17420,0.91,-22255,0.9873
+ICT liquidity sweep reversal,"('overnight', 1.0, False, True)",1 MNQ,419,83.8,0.4773,0.437,0.517,103.0,110.6,0.518,-8.64,-3620,0.85,-4561,0.9098
+scalp: ORB re-entry,range 9:30-9:45 | stop 1x range | target 2R | max 1/day | until 12:00 | trend side only,1 MNQ,747,149.4,0.4766,0.447,0.507,259.8,179.5,0.409,29.86,22305,1.32,-4644,0.0013
+video: structure + key-level retest,stop 0.1x range | target 1R | am+pm | swing levels on | limit lasts 60 min,1 MNQ,1532,306.4,0.4752,0.454,0.496,58.1,61.7,0.515,-4.76,-7300,0.85,-7577,0.9979
+video: structure + key-level retest,stop 0.15x range | target 1R | am | swing levels off | limit lasts 60 min,1 MNQ,556,111.2,0.4748,0.44,0.51,90.3,93.3,0.508,-6.14,-3411,0.87,-4543,0.9314
+video: structure + key-level retest,stop 0.1x range | target 1R | am+pm | swing levels on | limit lasts 30 min,1 MNQ,1485,297.0,0.4747,0.453,0.496,58.4,61.8,0.514,-4.76,-7074,0.85,-7346,0.9974
+video: structure + key-level retest,stop 0.15x range | target 1R | am+pm | swing levels off | limit lasts 60 min,1 MNQ,994,198.8,0.4738,0.448,0.5,85.1,88.5,0.51,-6.21,-6171,0.87,-7376,0.981
+ORB from 9:30 open,"(30, 1.0, 2.0, False)",1 MNQ,1037,207.4,0.4725,0.447,0.498,245.1,210.0,0.461,5.03,5212,1.05,-9150,0.2904
+Noise-area momentum (Zarattini et al.),"(1.5, 60, False)",1 MNQ,508,101.6,0.4724,0.436,0.509,186.8,128.2,0.407,20.62,10474,1.3,-2684,0.0342
+video: structure + key-level retest,stop 0.15x range | target 1R | am | swing levels off | limit lasts 30 min,1 MNQ,530,106.0,0.4717,0.436,0.507,90.6,93.5,0.508,-6.63,-3514,0.87,-4571,0.9382
+video: structure + key-level retest,stop 0.15x range | target 1R | am+pm | swing levels off | limit lasts 30 min,1 MNQ,953,190.6,0.4701,0.444,0.497,85.3,88.9,0.51,-7.0,-6668,0.85,-7468,0.9895
+Intraday momentum (Gao et al.),"(0.25, 0.5, False)",1 MNQ,775,155.0,0.4697,0.44,0.499,77.4,83.9,0.52,-8.12,-6296,0.82,-6945,0.9721
+scalp: ORB re-entry,range 9:30-9:45 | stop 1x range | target 2R | max 1/day | until 11:00 | trend side only,1 MNQ,667,133.4,0.4693,0.438,0.501,268.7,179.2,0.4,30.97,20660,1.33,-4276,0.0021
+video: structure + key-level retest,stop 0.1x range | target 1R | am | swing levels on | limit lasts 30 min,1 MNQ,772,154.4,0.4689,0.44,0.499,60.5,63.1,0.51,-5.13,-3964,0.85,-4708,0.9859
+video: structure + key-level retest,stop 0.1x range | target 1R | am | swing levels on | limit lasts 60 min,1 MNQ,803,160.6,0.4682,0.439,0.497,60.4,63.2,0.512,-5.37,-4309,0.84,-4911,0.9891
+B exit,out after 60 min if not in profit,1 MNQ,276,55.2,0.4674,0.419,0.517,149.3,96.7,0.393,18.26,5040,1.35,-2020,0.0307
+Noise-area momentum (Zarattini et al.),"(1.0, 30, True)",1 MNQ,566,113.2,0.4664,0.432,0.501,188.3,102.2,0.352,33.32,18860,1.61,-2630,0.0003
+Intraday momentum (Gao et al.),"(0.25, 0.25, False)",1 MNQ,775,155.0,0.4658,0.437,0.495,76.6,77.9,0.504,-5.93,-4598,0.86,-5403,0.9353
+Intraday momentum (Gao et al.),"(0.0, 0.5, False)",1 MNQ,1243,248.6,0.4658,0.443,0.489,76.6,78.1,0.505,-6.04,-7505,0.86,-8872,0.9694
+clock trades,last half hour with the day's move,1 MNQ,1244,248.8,0.4646,0.441,0.488,76.3,78.3,0.507,-6.49,-8075,0.85,-12542,0.9801
+mean reversion: prior-day/overnight level fade,stop 0.15x range | target 1R | levels untouched by 10:00,1 MNQ,928,185.6,0.4644,0.438,0.491,87.2,88.2,0.503,-6.76,-6277,0.86,-6646,0.986
+Noise-area momentum (Zarattini et al.),"(1.5, 60, True)",1 MNQ,265,53.0,0.4642,0.414,0.515,184.4,115.1,0.384,23.92,6340,1.39,-2814,0.044
+Noise-area momentum (Zarattini et al.),"(1.0, 60, False)",1 MNQ,823,164.6,0.4642,0.436,0.493,198.9,134.7,0.404,20.13,16568,1.28,-3846,0.0197
+mean reversion: prior-day/overnight level fade,stop 0.1x range | target 1R | levels untouched by 10:00,1 MNQ,933,186.6,0.4641,0.437,0.491,57.2,61.7,0.519,-6.51,-6070,0.8,-6819,0.999
+ICT FVG in 9:30-11 killzone,"(1.0, 3.0, True)",1 MNQ,175,35.0,0.4629,0.402,0.525,95.4,100.8,0.514,-9.94,-1740,0.82,-2054,0.8758
+video: structure + key-level retest,stop last swing | target 1R | am | swing levels off | limit lasts 60 min,1 MNQ,398,79.6,0.4623,0.422,0.504,109.2,109.1,0.5,-8.18,-3256,0.86,-3636,0.9014
+scalp: ORB re-entry,range 9:30-9:45 | stop 1x range | target 2R | max 3/day | until 12:00 | trend side only,1 MNQ,915,183.0,0.4623,0.435,0.489,261.6,174.2,0.4,27.28,24964,1.29,-4976,0.0012
+Noise-area momentum (Zarattini et al.),"(2.0, 60, False)",1 MNQ,297,59.4,0.4613,0.414,0.509,191.1,126.8,0.399,19.85,5896,1.29,-1948,0.0914
+Intraday momentum (Gao et al.),"(0.1, 0.5, False)",1 MNQ,1050,210.0,0.461,0.436,0.486,78.4,78.7,0.501,-6.24,-6557,0.85,-7143,0.9619
+D exit,"take half at +0.5R, hold the rest",1 MNQ,523,104.6,0.4608,0.425,0.497,136.3,97.1,0.416,10.45,5465,1.2,-2276,0.0444
+video: structure + key-level retest,stop last swing | target 1R | am | swing levels off | limit lasts 30 min,1 MNQ,380,76.0,0.4605,0.419,0.503,107.8,109.6,0.504,-9.5,-3610,0.84,-3878,0.9295
+mean reversion: VWAP stretch fade,stretch 0.15x range | stop 0.25x range | max 3/day | reversal bar | from 11:30,1 MNQ,2075,415.0,0.4602,0.442,0.478,128.6,129.6,0.502,-10.73,-22260,0.85,-23180,0.9995
+Intraday momentum (Gao et al.),"(0.0, 0.25, False)",1 MNQ,1243,248.6,0.4602,0.437,0.483,76.5,74.3,0.493,-4.89,-6072,0.88,-7863,0.9486
+A exit,out when a 5-min bar closes past the middle of the range,1 MNQ,246,49.2,0.4593,0.408,0.512,251.6,135.4,0.35,42.39,10428,1.58,-2006,0.0019
+A exit,out after 120 min if not in profit,1 MNQ,246,49.2,0.4593,0.408,0.512,259.7,139.7,0.35,43.77,10768,1.58,-2196,0.0014
+A7 exit,out when a 5-min bar closes past the middle of the range,1 MNQ,329,65.8,0.459,0.414,0.504,284.7,145.0,0.337,52.2,17174,1.67,-2636,0.0005
+D closer target,target at 0.75 of the usual distance,1 MNQ,523,104.6,0.4589,0.423,0.495,191.2,138.1,0.419,12.98,6790,1.17,-2879,0.0575
+Noise-area momentum (Zarattini et al.),"(2.0, 30, True)",1 MNQ,207,41.4,0.4589,0.403,0.516,172.7,94.4,0.354,28.15,5826,1.55,-1598,0.0367
+video: structure + key-level retest,stop last swing | target 1R | am+pm | swing levels off | limit lasts 60 min,1 MNQ,741,148.2,0.4588,0.429,0.489,95.8,96.4,0.502,-8.24,-6105,0.84,-6857,0.9774
+scalp: ORB re-entry,range 9:30-9:45 | stop 1x range | target 2R | max 3/day | until 11:00 | trend side only,1 MNQ,745,149.0,0.4577,0.428,0.488,264.1,176.2,0.4,25.3,18848,1.26,-4703,0.0063
+mean reversion: prior-day/overnight level fade,stop 0.1x range | target 1R | levels untouched by 9:45,1 MNQ,1189,237.8,0.4575,0.434,0.481,57.7,61.4,0.515,-6.9,-8200,0.79,-9325,0.9999
+video: structure + key-level retest,stop 0.1x range | target 1R | am+pm | swing levels off | limit lasts 60 min,1 MNQ,1047,209.4,0.4575,0.432,0.483,58.7,62.2,0.514,-6.88,-7207,0.8,-7328,0.9999
+video: structure + key-level retest,stop 0.1x range | target 1R | am+pm | swing levels off | limit lasts 30 min,1 MNQ,1004,200.8,0.4572,0.431,0.483,58.6,62.4,0.516,-7.09,-7116,0.79,-7299,0.9998
+Intraday momentum (Gao et al.),"(0.1, 0.25, False)",1 MNQ,1050,210.0,0.4571,0.432,0.483,78.0,74.7,0.489,-4.89,-5136,0.88,-6079,0.9328
+mean reversion: prior-day/overnight level fade,stop 0.15x range | target 1R | levels untouched by 9:45,1 MNQ,1184,236.8,0.4569,0.433,0.481,88.2,88.1,0.5,-7.57,-8961,0.84,-11309,0.998
+video: structure + key-level retest,stop last swing | target 1R | am+pm | swing levels off | limit lasts 30 min,1 MNQ,705,141.0,0.4567,0.426,0.488,94.8,97.0,0.506,-9.38,-6613,0.82,-6974,0.9867
+mean reversion: VWAP stretch fade,stretch 0.25x range | stop 0.25x range | max 1/day | no confirm | from 10:00,1 MNQ,1077,215.4,0.4559,0.431,0.481,161.2,139.9,0.465,-2.66,-2867,0.97,-6315,0.7073
+video: structure + key-level retest,stop 0.1x range | target 1R | am | swing levels off | limit lasts 30 min,1 MNQ,567,113.4,0.4515,0.417,0.486,60.8,63.9,0.512,-7.61,-4314,0.78,-4558,0.9969
+video: structure + key-level retest,stop 0.1x range | target 1R | am | swing levels off | limit lasts 60 min,1 MNQ,599,119.8,0.4508,0.418,0.484,60.7,64.0,0.513,-7.79,-4669,0.78,-4913,0.998
+mean reversion: VWAP stretch fade,stretch 0.25x range | stop 0.25x range | max 1/day | reversal bar | from 10:00,1 MNQ,930,186.0,0.4505,0.424,0.477,159.4,134.6,0.458,-2.16,-2012,0.97,-7495,0.6632
+mean reversion: VWAP stretch fade,stretch 0.25x range | stop 0.25x range | max 1/day | no confirm | from 11:30,1 MNQ,988,197.6,0.4504,0.425,0.477,151.3,131.7,0.465,-4.27,-4214,0.94,-6944,0.8017
+ICT Silver Bullet (FVG 10-11am after sweep),"('overnight', 1.0, 3.0, False)",1 MNQ,100,20.0,0.45,0.371,0.532,73.0,96.4,0.569,-20.19,-2019,0.62,-2092,0.9755
+D exit,"take half at +1R, hold the rest",1 MNQ,523,104.6,0.4455,0.41,0.481,174.7,116.0,0.399,13.51,7065,1.21,-2160,0.0333
+A7 exit,out after 120 min if not in profit,1 MNQ,329,65.8,0.4438,0.399,0.489,294.9,142.6,0.326,51.54,16957,1.65,-2587,0.0006
+D filter,no sweep of the other side first,1 MNQ,311,62.2,0.4437,0.398,0.49,221.7,129.7,0.369,26.23,8157,1.36,-1700,0.0135
+ICT Silver Bullet (FVG 10-11am after sweep),"('overnight', 1.0, 3.0, True)",1 MNQ,52,10.4,0.4423,0.335,0.556,76.3,91.8,0.546,-17.47,-908,0.66,-1058,0.8988
+D filter,VIX 15 or higher,1 MNQ,410,82.0,0.4366,0.397,0.477,231.1,145.2,0.386,19.08,7824,1.23,-3064,0.0362
+D filter,daily range at least 1.25% of price,1 MNQ,353,70.6,0.4334,0.391,0.477,236.4,143.8,0.378,20.98,7405,1.26,-1969,0.0374
+mean reversion: prior-day/overnight level fade,stop 0.05x range | target 1R | levels untouched by 10:00,1 MNQ,938,187.6,0.4328,0.406,0.46,28.6,32.2,0.529,-5.84,-5482,0.68,-5622,1.0
+D filter,longs only,1 MNQ,275,55.0,0.4327,0.384,0.482,185.7,127.4,0.407,8.12,2232,1.11,-2428,0.2221
+D filter,fair value gap our way since 9:30,1 MNQ,465,93.0,0.4323,0.395,0.47,225.4,139.7,0.383,18.09,8410,1.23,-2911,0.0342
+mean reversion: prior-day/overnight level fade,stop 0.05x range | target 1R | levels untouched by 9:45,1 MNQ,1194,238.8,0.4305,0.407,0.454,28.9,32.1,0.527,-5.86,-6999,0.68,-7448,1.0
+D filter,already beyond the overnight high/low,1 MNQ,337,67.4,0.4303,0.387,0.475,222.4,134.8,0.377,18.87,6358,1.25,-2160,0.0478
+mean reversion: VWAP stretch fade,stretch 0.25x range | stop 0.25x range | max 3/day | no confirm | from 10:00,1 MNQ,2308,461.6,0.4281,0.411,0.445,165.9,135.2,0.449,-6.31,-14571,0.92,-16389,0.9627
+mean reversion: VWAP stretch fade,stretch 0.35x range | stop 0.25x range | max 1/day | no confirm | from 10:00,1 MNQ,782,156.4,0.4271,0.398,0.456,185.3,134.1,0.42,2.28,1783,1.03,-3215,0.3575
+A exit,out after 60 min if not in profit,1 MNQ,246,49.2,0.4268,0.376,0.479,257.5,121.6,0.321,40.2,9888,1.58,-1895,0.0028
+A7 exit,out after 60 min if not in profit,1 MNQ,329,65.8,0.4255,0.381,0.471,290.7,128.6,0.307,49.82,16390,1.67,-1928,0.0006
+D filter,daily range at least 1% of price,1 MNQ,489,97.8,0.4254,0.389,0.462,223.0,135.4,0.378,17.07,8346,1.22,-2301,0.0339
+scalp: ORB re-entry,range 9:30-9:45 | stop 1x range | target 2R | max 1/day | until 12:00 | both sides,1 MNQ,1228,245.6,0.4243,0.401,0.448,261.8,180.8,0.408,6.98,8574,1.07,-8998,0.1738
+scalp: ORB re-entry,range 9:30-9:45 | stop 1x range | target 2R | max 1/day | until 11:00 | both sides,1 MNQ,1195,239.0,0.4243,0.401,0.448,263.2,180.5,0.407,7.74,9246,1.07,-7928,0.1547
+ORB from 9:30 open,"(15, 1.0, 2.0, False)",1 MNQ,1195,239.0,0.4243,0.401,0.448,263.2,180.5,0.407,7.74,9246,1.07,-7928,0.1547
+mean reversion: VWAP stretch fade,stretch 0.25x range | stop 0.25x range | max 1/day | reversal bar | from 11:30,1 MNQ,860,172.0,0.4233,0.396,0.451,152.4,130.5,0.461,-10.73,-9229,0.86,-10515,0.9794
+D exit,out when a 5-min bar closes past the middle of the range,1 MNQ,523,104.6,0.4226,0.388,0.458,222.7,135.2,0.378,16.04,8389,1.21,-2854,0.0367
+D filter,RSI (5-min) on our side of 50,1 MNQ,502,100.4,0.4223,0.387,0.459,222.7,135.2,0.378,15.98,8021,1.2,-3094,0.0411
+more trades: A7 + reversal / both sides,"both sides, then one reversal",1 MNQ,1488,297.6,0.4214,0.4,0.443,251.1,171.5,0.406,6.53,9713,1.07,-8851,0.1459
+Noise-area momentum (Zarattini et al.),"(1.5, 30, True)",1 MNQ,380,76.0,0.4211,0.38,0.463,180.1,83.2,0.316,27.68,10518,1.57,-2594,0.0056
+mean reversion: VWAP stretch fade,stretch 0.25x range | stop 0.25x range | max 3/day | no confirm | from 11:30,1 MNQ,1755,351.0,0.4194,0.4,0.439,155.3,129.7,0.455,-10.16,-17829,0.87,-18001,0.9967
+Noise-area momentum (Zarattini et al.),"(1.0, 30, False)",1 MNQ,1166,233.2,0.4194,0.396,0.443,190.1,106.3,0.359,18.02,21008,1.29,-4368,0.0059
+mean reversion: VWAP stretch fade,stretch 0.25x range | stop 0.25x range | max 3/day | reversal bar | from 10:00,1 MNQ,1728,345.6,0.4184,0.399,0.438,163.2,132.9,0.449,-9.02,-15587,0.88,-16032,0.9889
+scalp: ORB re-entry,range 9:30-9:45 | stop 1x range | target 2R | max 3/day | until 12:00 | both sides,1 MNQ,1873,374.6,0.418,0.399,0.437,249.0,172.6,0.409,3.62,6786,1.04,-6750,0.2617
+VWAP reversion,"(1.5, 1.5, True)",1 MNQ,598,119.6,0.4164,0.384,0.45,122.3,88.6,0.42,-0.77,-458,0.99,-3019,0.5567
+Noise-area momentum (Zarattini et al.),"(2.0, 30, False)",1 MNQ,428,85.6,0.4159,0.377,0.455,172.2,99.5,0.366,13.49,5774,1.23,-3754,0.1074
+scalp: ORB re-entry,range 9:30-9:45 | stop 1x range | target 2R | max 3/day | until 11:00 | both sides,1 MNQ,1544,308.8,0.4158,0.395,0.437,256.7,176.4,0.407,3.68,5688,1.04,-8216,0.2866
+VWAP reversion,"(1.5, 1.5, False)",1 MNQ,1244,248.8,0.414,0.391,0.437,117.2,88.8,0.431,-3.48,-4330,0.93,-6053,0.8519
+B exit,out after 30 min if not in profit,1 MNQ,276,55.2,0.413,0.365,0.462,151.8,73.0,0.325,19.84,5475,1.46,-1890,0.0109
+mean reversion: VWAP stretch fade,stretch 0.15x range | stop 0.15x range | max 1/day | no confirm | from 10:00,1 MNQ,1236,247.2,0.4126,0.39,0.436,121.3,91.6,0.43,-3.77,-4665,0.93,-7852,0.8775
+D filter,shorts only,1 MNQ,248,49.6,0.4113,0.361,0.463,265.9,143.6,0.351,24.83,6158,1.29,-2191,0.048
+Noise-area momentum (Zarattini et al.),"(1.5, 30, False)",1 MNQ,744,148.8,0.4113,0.382,0.441,176.0,95.0,0.351,16.43,12222,1.29,-4272,0.0224
+mean reversion: VWAP stretch fade,stretch 0.35x range | stop 0.25x range | max 1/day | no confirm | from 11:30,1 MNQ,698,139.6,0.4069,0.377,0.438,176.7,130.7,0.425,-5.59,-3905,0.93,-4895,0.8151
+mean reversion: failed ORB breakout,target other edge | max 2/day | until 12:00 | max stop 0.35x range,1 MNQ,1123,224.6,0.4043,0.38,0.429,146.9,102.1,0.41,-1.42,-1598,0.98,-7692,0.6336
+mean reversion: failed ORB breakout,target other edge | max 1/day | until 12:00 | max stop 0.35x range,1 MNQ,822,164.4,0.4039,0.376,0.432,148.9,101.0,0.404,-0.09,-77,1.0,-7264,0.5073
+mean reversion: VWAP stretch fade,stretch 0.35x range | stop 0.25x range | max 1/day | reversal bar | from 10:00,1 MNQ,612,122.4,0.402,0.37,0.435,178.4,129.9,0.421,-5.94,-3638,0.92,-5567,0.8009
+mean reversion: VWAP stretch fade,stretch 0.15x range | stop 0.15x range | max 1/day | no confirm | from 11:30,1 MNQ,1208,241.6,0.4015,0.379,0.425,122.1,90.5,0.426,-5.12,-6187,0.91,-9295,0.9401
+mean reversion: VWAP stretch fade,stretch 0.25x range | stop 0.25x range | max 3/day | reversal bar | from 11:30,1 MNQ,1387,277.4,0.4001,0.379,0.422,156.8,128.9,0.451,-14.57,-20207,0.81,-20331,0.9999
+scalp: ORB re-entry,range 9:30-9:35 | stop 1x range | target 2R | max 3/day | until 12:00 | trend side only,1 MNQ,1475,295.0,0.4,0.379,0.421,220.9,127.4,0.366,11.93,17597,1.16,-4006,0.009
+B exit,out when a 5-min bar closes back inside the range,1 MNQ,276,55.2,0.3986,0.351,0.448,150.5,79.0,0.344,12.44,3434,1.26,-3300,0.066
+ORB from 9:30 open,"(30, 0.5, 2.0, True)",1 MNQ,531,106.2,0.3974,0.363,0.433,219.9,125.1,0.363,12.01,6376,1.16,-2600,0.0835
+mean reversion: VWAP stretch fade,stretch 0.15x range | stop 0.15x range | max 1/day | reversal bar | from 10:00,1 MNQ,1189,237.8,0.397,0.374,0.421,126.9,90.1,0.415,-3.96,-4705,0.93,-7855,0.8824
+D exit,out after 120 min if not in profit,1 MNQ,523,104.6,0.3958,0.361,0.431,225.7,118.3,0.344,17.87,9346,1.25,-2869,0.0189
+scalp: ORB re-entry,range 9:30-9:35 | stop 1x range | target 2R | max 1/day | until 12:00 | trend side only,1 MNQ,866,173.2,0.3949,0.368,0.423,222.8,135.5,0.378,5.99,5186,1.07,-3901,0.193
+ICT Silver Bullet (FVG 10-11am after sweep),"('or15', 2.0, 3.0, False)",1 MNQ,310,62.0,0.3935,0.349,0.44,130.1,83.8,0.392,0.41,126,1.01,-2336,0.4726
+mean reversion: failed ORB breakout,target other edge | max 1/day | until 15:00 | max stop 0.35x range,1 MNQ,926,185.2,0.3931,0.367,0.42,147.9,97.8,0.398,-1.19,-1099,0.98,-8677,0.5996
+mean reversion: failed ORB breakout,target other edge | max 2/day | until 15:00 | max stop 0.35x range,1 MNQ,1458,291.6,0.3896,0.369,0.411,145.1,96.9,0.4,-2.62,-3820,0.96,-10623,0.7652
+scalp: ORB re-entry,range 9:30-9:35 | stop 1x range | target 2R | max 1/day | until 11:00 | trend side only,1 MNQ,806,161.2,0.3896,0.362,0.418,224.9,136.7,0.378,4.17,3358,1.05,-3596,0.2828
+ICT Silver Bullet (FVG 10-11am after sweep),"('or15', 2.0, 1.0, False)",1 MNQ,350,70.0,0.3886,0.347,0.432,126.0,82.6,0.396,-1.56,-548,0.97,-3311,0.6003
+Gap fade,"(0.25, 1.0, 0.5, 120, False)",1 MNQ,613,122.6,0.3883,0.356,0.421,202.5,136.9,0.403,-5.09,-3118,0.94,-4806,0.7409
+scalp: ORB re-entry,range 9:30-9:35 | stop 1x range | target 2R | max 3/day | until 11:00 | trend side only,1 MNQ,1218,243.6,0.3883,0.366,0.412,223.6,130.2,0.368,7.21,8777,1.09,-4859,0.1043
+scalp: ORB re-entry,range 9:30-9:45 | stop 0.5x range | target 2R | max 3/day | until 12:00 | trend side only,1 MNQ,1434,286.8,0.3863,0.365,0.408,177.7,95.0,0.348,10.33,14820,1.18,-3938,0.0053
+mean reversion: VWAP stretch fade,stretch 0.15x range | stop 0.15x range | max 3/day | no confirm | from 10:00,1 MNQ,3419,683.8,0.3849,0.371,0.399,133.9,90.0,0.402,-3.79,-12962,0.93,-16245,0.9676
+mean reversion: VWAP stretch fade,stretch 0.35x range | stop 0.25x range | max 3/day | no confirm | from 10:00,1 MNQ,1481,296.2,0.3842,0.364,0.405,191.7,133.3,0.41,-8.43,-12484,0.9,-12687,0.9642
+ICT Silver Bullet (FVG 10-11am after sweep),"('prior_day', 2.0, 1.0, False)",1 MNQ,258,51.6,0.3837,0.335,0.435,126.3,83.5,0.398,-3.0,-773,0.94,-2972,0.6564
+ICT FVG in 9:30-11 killzone,"(2.0, 6.0, True)",1 MNQ,337,67.4,0.3828,0.34,0.427,152.7,96.5,0.387,-1.13,-380,0.98,-3060,0.5523
+mean reversion: VWAP stretch fade,stretch 0.15x range | stop 0.15x range | max 1/day | reversal bar | from 11:30,1 MNQ,1140,228.0,0.3825,0.359,0.406,126.4,88.4,0.411,-6.22,-7094,0.89,-10671,0.9674
+video: structure + key-level retest,stop last swing | target 2R | am | swing levels on | limit lasts 30 min,1 MNQ,531,106.2,0.3823,0.348,0.418,183.2,105.3,0.365,5.01,2658,1.08,-3184,0.2456
+A exit,out after 30 min if not in profit,1 MNQ,246,49.2,0.3821,0.333,0.434,250.6,107.6,0.3,29.24,7194,1.44,-1594,0.0138
+Gap fade,"(0.25, 1.0, 0.5, 120, True)",1 MNQ,322,64.4,0.382,0.339,0.427,218.4,136.5,0.385,-0.95,-306,0.99,-3334,0.5286
+ICT liquidity sweep reversal,"('prior_day', 2.0, True, True)",1 MNQ,249,49.8,0.3815,0.332,0.433,219.6,113.8,0.341,13.42,3341,1.19,-3017,0.1489
+ICT liquidity sweep reversal,"('prior_day', 1.0, True, True)",1 MNQ,249,49.8,0.3815,0.332,0.433,219.6,113.8,0.341,13.42,3341,1.19,-3017,0.1489
+VWAP reversion,"(2.0, 1.5, False)",1 MNQ,1217,243.4,0.3813,0.359,0.404,132.0,88.8,0.402,-4.64,-5648,0.92,-7567,0.9041
+VWAP reversion,"(2.0, 1.5, True)",1 MNQ,599,119.8,0.3806,0.349,0.414,132.2,88.5,0.401,-4.5,-2694,0.92,-3295,0.8175
+video: structure + key-level retest,stop last swing | target 2R | am | swing levels on | limit lasts 60 min,1 MNQ,555,111.0,0.3802,0.347,0.415,183.8,105.3,0.364,4.65,2581,1.07,-3292,0.2512
+mean reversion: VWAP stretch fade,stretch 0.35x range | stop 0.25x range | max 3/day | no confirm | from 11:30,1 MNQ,1158,231.6,0.38,0.357,0.404,177.1,130.6,0.424,-13.67,-15830,0.83,-16003,0.9961
+scalp: ORB re-entry,range 9:30-9:45 | stop 0.5x range | target 2R | max 3/day | until 11:00 | trend side only,1 MNQ,1093,218.6,0.3797,0.356,0.404,182.0,95.2,0.344,10.03,10962,1.17,-3659,0.0171
+scalp: ORB re-entry,range 9:30-9:45 | stop 0.5x range | target 2R | max 1/day | until 11:00 | trend side only,1 MNQ,667,133.4,0.3793,0.349,0.411,183.9,99.6,0.351,7.93,5287,1.13,-2874,0.0993
+Gap fade,"(0.1, 1.0, 0.5, 120, False)",1 MNQ,910,182.0,0.3791,0.353,0.406,168.5,108.8,0.392,-3.68,-3352,0.95,-5511,0.744
+mean reversion: VWAP stretch fade,stretch 0.15x range | stop 0.15x range | max 3/day | reversal bar | from 10:00,1 MNQ,2964,592.8,0.3785,0.364,0.393,133.3,89.0,0.4,-4.84,-14338,0.91,-18118,0.9862
+ICT FVG in 9:30-11 killzone,"(2.0, 1.0, True)",1 MNQ,439,87.8,0.3781,0.341,0.417,150.9,93.2,0.382,-0.9,-396,0.98,-3424,0.5484
+ICT liquidity sweep reversal,"('overnight', 2.0, True, False)",1 MNQ,868,173.6,0.3779,0.351,0.405,164.3,101.3,0.381,-0.96,-829,0.98,-3665,0.57
+ICT liquidity sweep reversal,"('overnight', 1.0, True, False)",1 MNQ,868,173.6,0.3779,0.351,0.405,164.3,101.3,0.381,-0.96,-829,0.98,-3665,0.57
+ICT liquidity sweep reversal,"('prior_day', 2.0, False, True)",1 MNQ,249,49.8,0.3775,0.329,0.429,218.2,120.7,0.356,7.25,1806,1.1,-2643,0.2843
+scalp: ORB re-entry,range 9:30-9:45 | stop 0.5x range | target 2R | max 1/day | until 12:00 | trend side only,1 MNQ,747,149.4,0.3775,0.349,0.407,184.8,100.0,0.351,7.51,5611,1.12,-2704,0.1001
+A7 exit,out after 30 min if not in profit,1 MNQ,329,65.8,0.3769,0.334,0.422,290.7,115.6,0.284,37.56,12357,1.52,-2613,0.0039
+scalp: ORB re-entry,range 9:30-9:35 | stop 1x range | target 2R | max 3/day | until 12:00 | both sides,1 MNQ,2739,547.8,0.3764,0.361,0.392,222.1,127.5,0.365,4.13,11306,1.05,-5018,0.1314
+video: structure + key-level retest,stop last swing | target 2R | am+pm | swing levels on | limit lasts 30 min,1 MNQ,1090,218.0,0.3761,0.352,0.401,146.6,90.0,0.38,-1.01,-1104,0.98,-3888,0.5968
+video: structure + key-level retest,stop last swing | target 2R | am+pm | swing levels on | limit lasts 60 min,1 MNQ,1130,226.0,0.3743,0.351,0.398,147.4,89.9,0.379,-1.06,-1194,0.98,-4280,0.5998
+ICT Silver Bullet (FVG 10-11am after sweep),"('or15', 2.0, 1.0, True)",1 MNQ,209,41.8,0.3732,0.32,0.43,122.3,82.1,0.402,-5.79,-1210,0.89,-2446,0.7717
+Gap fade,"(0.25, 0.6, 0.5, 120, False)",1 MNQ,421,84.2,0.3729,0.335,0.412,177.7,116.7,0.396,-6.9,-2906,0.91,-4834,0.8117
+ICT FVG in 9:30-11 killzone,"(2.0, 1.0, False)",1 MNQ,604,120.8,0.3725,0.341,0.405,160.6,101.0,0.386,-3.58,-2164,0.94,-4134,0.7216
+mean reversion: VWAP stretch fade,stretch 0.35x range | stop 0.25x range | max 3/day | reversal bar | from 10:00,1 MNQ,1023,204.6,0.3724,0.348,0.398,179.9,131.4,0.422,-15.46,-15818,0.81,-15839,0.9981
+ICT Silver Bullet (FVG 10-11am after sweep),"('or15', 3.0, 3.0, False)",1 MNQ,403,80.6,0.3722,0.334,0.413,143.0,78.3,0.354,4.04,1628,1.08,-1850,0.2711
+ORB from 9:30 open,"(30, 0.5, 2.0, False)",1 MNQ,1037,207.4,0.3722,0.348,0.397,220.8,127.4,0.366,2.19,2275,1.03,-5814,0.3639
+ICT FVG in 9:30-11 killzone,"(2.0, 3.0, True)",1 MNQ,398,79.6,0.3719,0.333,0.412,158.9,94.5,0.373,-0.28,-110,1.0,-2924,0.5088
+mean reversion: VWAP stretch fade,stretch 0.15x range | stop 0.15x range | max 3/day | no confirm | from 11:30,1 MNQ,2885,577.0,0.3716,0.357,0.386,131.3,87.1,0.399,-5.96,-17181,0.89,-20720,0.9966
+VWAP reversion,"(2.5, 1.5, True)",1 MNQ,549,109.8,0.3716,0.338,0.406,147.9,88.3,0.374,-0.56,-310,0.99,-2447,0.5423
+mean reversion: VWAP stretch fade,stretch 0.35x range | stop 0.25x range | max 1/day | reversal bar | from 11:30,1 MNQ,556,111.2,0.3705,0.338,0.405,168.2,127.7,0.432,-18.1,-10065,0.77,-10065,0.9961
+ORB from 9:30 open,"(15, 0.5, 2.0, True)",1 MNQ,573,114.6,0.37,0.337,0.404,188.5,99.2,0.345,7.26,4160,1.12,-3276,0.1416
+ICT FVG in 9:30-11 killzone,"(2.0, 3.0, False)",1 MNQ,565,113.0,0.3699,0.337,0.404,166.0,102.3,0.381,-3.04,-1716,0.95,-4090,0.6812
+ICT Silver Bullet (FVG 10-11am after sweep),"('prior_day', 2.0, 1.0, True)",1 MNQ,119,23.8,0.3697,0.301,0.445,114.0,89.6,0.44,-14.31,-1703,0.75,-2836,0.9189
+D exit,out after 60 min if not in profit,1 MNQ,523,104.6,0.369,0.335,0.404,228.5,105.5,0.316,17.72,9267,1.27,-2119,0.0165
+ICT FVG in 9:30-11 killzone,"(3.0, 6.0, True)",1 MNQ,429,85.8,0.3683,0.331,0.407,162.4,92.7,0.363,1.27,546,1.02,-3486,0.4264
+ORB from 9:30 open,"(5, 1.0, 2.0, True)",1 MNQ,625,125.0,0.368,0.337,0.4,239.2,137.0,0.364,1.43,892,1.02,-3226,0.4293
+scalp: ORB re-entry,range 9:30-9:35 | stop 1x range | target 2R | max 3/day | until 11:00 | both sides,1 MNQ,2365,473.0,0.3679,0.352,0.384,225.4,128.3,0.363,1.77,4177,1.02,-6447,0.3333
+Gap fade,"(0.1, 0.6, 0.5, 120, False)",1 MNQ,718,143.6,0.3677,0.339,0.398,143.3,90.3,0.386,-4.38,-3142,0.92,-5179,0.8092
+ICT FVG in 9:30-11 killzone,"(2.0, 6.0, False)",1 MNQ,502,100.4,0.3665,0.332,0.403,165.9,103.4,0.384,-4.67,-2346,0.93,-5246,0.751
+ICT Silver Bullet (FVG 10-11am after sweep),"('or15', 2.0, 3.0, True)",1 MNQ,183,36.6,0.3661,0.31,0.426,128.7,81.9,0.389,-4.75,-870,0.91,-2184,0.7125
+ICT FVG in 9:30-11 killzone,"(3.0, 3.0, True)",1 MNQ,498,99.6,0.3655,0.331,0.402,168.9,91.2,0.351,3.85,1916,1.07,-3216,0.2877
+mean reversion: failed ORB breakout,target 2R | max 2/day | until 12:00 | max stop 0.35x range,1 MNQ,1054,210.8,0.3643,0.34,0.389,189.9,106.8,0.36,1.33,1404,1.02,-6926,0.3966
+scalp: ORB re-entry,range 9:30-9:45 | stop 0.5x range | target 2R | max 3/day | until 12:00 | both sides,1 MNQ,2762,552.4,0.3639,0.349,0.379,177.6,95.5,0.35,3.89,10757,1.06,-5108,0.0865
+video: structure + key-level retest,stop last swing | target 2R | am | swing levels off | limit lasts 30 min,1 MNQ,374,74.8,0.3636,0.324,0.405,178.0,106.3,0.374,-2.94,-1100,0.96,-2450,0.6303
+Gap fade,"(0.25, 1.0, 0.5, 415, True)",1 MNQ,322,64.4,0.3634,0.321,0.408,278.7,154.1,0.356,3.17,1020,1.03,-2794,0.4081
+ICT liquidity sweep reversal,"('overnight', 2.0, False, False)",1 MNQ,868,173.6,0.3629,0.337,0.39,203.4,104.1,0.339,7.48,6492,1.11,-3303,0.1193
+mean reversion: failed ORB breakout,target 2R | max 2/day | until 15:00 | max stop 0.35x range,1 MNQ,1364,272.8,0.3622,0.341,0.384,176.9,102.4,0.367,-1.26,-1712,0.98,-9440,0.613
+VWAP reversion,"(3.0, 1.5, True)",1 MNQ,407,81.4,0.3612,0.323,0.401,160.5,87.2,0.352,2.25,917,1.04,-2067,0.3598
+video: structure + key-level retest,stop last swing | target 2R | am+pm | swing levels off | limit lasts 30 min,1 MNQ,676,135.2,0.3609,0.331,0.392,149.6,95.4,0.389,-6.99,-4728,0.89,-5936,0.899
+ICT liquidity sweep reversal,"('overnight', 2.0, False, True)",1 MNQ,419,83.8,0.3604,0.323,0.4,192.9,105.4,0.353,2.13,892,1.03,-3174,0.3942
+scalp: ORB re-entry,range 9:30-9:45 | stop 0.5x range | target 2R | max 3/day | until 11:00 | both sides,1 MNQ,2210,442.0,0.3602,0.344,0.377,181.3,95.5,0.345,4.2,9281,1.07,-4941,0.0979
+ICT Silver Bullet (FVG 10-11am after sweep),"('or15', 3.0, 3.0, True)",1 MNQ,236,47.2,0.3602,0.311,0.413,130.2,79.2,0.378,-3.77,-890,0.93,-2110,0.6867
+mean reversion: failed ORB breakout,target 2R | max 1/day | until 12:00 | max stop 0.35x range,1 MNQ,822,164.4,0.3601,0.333,0.388,192.4,105.4,0.354,1.88,1545,1.03,-7374,0.3705
+Gap fade,"(0.1, 1.0, 0.5, 120, True)",1 MNQ,450,90.0,0.36,0.324,0.398,190.6,111.4,0.369,-2.68,-1207,0.96,-3723,0.6216
+ICT FVG in 9:30-11 killzone,"(3.0, 1.0, True)",1 MNQ,542,108.4,0.3598,0.327,0.394,163.1,89.8,0.355,1.22,662,1.02,-4434,0.4187
+video: structure + key-level retest,stop last swing | target 2R | am | swing levels off | limit lasts 60 min,1 MNQ,392,78.4,0.3597,0.321,0.4,181.2,105.5,0.368,-2.39,-936,0.96,-2796,0.6076
+ORB from 9:30 open,"(5, 1.0, 2.0, False)",1 MNQ,1243,248.6,0.3596,0.338,0.382,239.2,133.5,0.358,0.53,660,1.01,-5379,0.4542
+ICT Silver Bullet (FVG 10-11am after sweep),"('or15', 3.0, 1.0, False)",1 MNQ,445,89.0,0.3596,0.323,0.398,142.1,77.2,0.352,1.67,745,1.03,-2807,0.3903
+mean reversion: VWAP stretch fade,stretch 0.35x range | stop 0.25x range | max 3/day | reversal bar | from 11:30,1 MNQ,868,173.6,0.3594,0.333,0.387,173.5,129.0,0.427,-20.31,-17631,0.75,-17762,1.0
+video: structure + key-level retest,stop last swing | target 2R | am+pm | swing levels off | limit lasts 60 min,1 MNQ,710,142.0,0.3592,0.33,0.389,151.6,94.6,0.384,-6.16,-4374,0.9,-5900,0.872
+scalp: ORB re-entry,range 9:30-9:35 | stop 1x range | target 2R | max 1/day | until 11:00 | both sides,1 MNQ,1236,247.2,0.3592,0.337,0.382,234.5,133.7,0.363,-1.43,-1768,0.98,-6773,0.6011
+ICT liquidity sweep reversal,"('overnight', 2.0, True, True)",1 MNQ,419,83.8,0.358,0.32,0.397,165.4,101.6,0.38,-5.98,-2507,0.91,-3800,0.7837
+ICT liquidity sweep reversal,"('overnight', 1.0, True, True)",1 MNQ,419,83.8,0.358,0.32,0.397,165.4,101.6,0.38,-5.98,-2507,0.91,-3800,0.7837
+scalp: ORB re-entry,range 9:30-9:35 | stop 1x range | target 2R | max 1/day | until 12:00 | both sides,1 MNQ,1241,248.2,0.3578,0.336,0.38,234.5,133.7,0.363,-1.94,-2408,0.98,-7170,0.6325
+mean reversion: failed ORB breakout,target 2R | max 1/day | until 15:00 | max stop 0.35x range,1 MNQ,926,185.2,0.3575,0.332,0.384,184.3,102.9,0.358,-0.23,-209,1.0,-8430,0.5101
+mean reversion: VWAP stretch fade,stretch 0.25x range | stop 0.15x range | max 1/day | no confirm | from 11:30,1 MNQ,988,197.6,0.3573,0.333,0.383,154.2,88.2,0.364,-1.62,-1596,0.97,-4645,0.6575
+Gap fade,"(0.1, 1.0, 0.5, 415, False)",1 MNQ,910,182.0,0.3571,0.331,0.384,206.3,119.7,0.367,-3.25,-2962,0.96,-6222,0.6919
+mean reversion: VWAP stretch fade,stretch 0.15x range | stop 0.15x range | max 3/day | reversal bar | from 11:30,1 MNQ,2466,493.2,0.3556,0.34,0.372,131.9,87.2,0.398,-9.26,-22825,0.84,-25437,1.0
+Gap fade,"(0.25, 1.0, 0.5, 415, False)",1 MNQ,613,122.6,0.3556,0.325,0.388,261.2,151.5,0.367,-4.76,-2916,0.95,-5493,0.6937
+ICT liquidity sweep reversal,"('prior_day', 2.0, False, False)",1 MNQ,602,120.4,0.3555,0.324,0.388,193.8,127.2,0.396,-13.11,-7893,0.84,-8310,0.9506
+ICT FVG in 9:30-11 killzone,"(3.0, 3.0, False)",1 MNQ,699,139.8,0.3548,0.326,0.385,182.2,97.7,0.349,1.59,1108,1.03,-4332,0.4039
+ICT Silver Bullet (FVG 10-11am after sweep),"('overnight', 2.0, 1.0, False)",1 MNQ,279,55.8,0.3548,0.309,0.403,126.6,83.4,0.397,-8.9,-2484,0.83,-3992,0.8974
+Gap fade,"(0.25, 0.6, 0.5, 120, True)",1 MNQ,220,44.0,0.3545,0.304,0.409,185.6,121.1,0.395,-12.38,-2723,0.84,-3715,0.8617
+ICT Silver Bullet (FVG 10-11am after sweep),"('prior_day', 2.0, 3.0, False)",1 MNQ,223,44.6,0.3543,0.304,0.408,126.1,84.1,0.4,-9.67,-2156,0.82,-3590,0.8946
+ICT Silver Bullet (FVG 10-11am after sweep),"('or15', 3.0, 1.0, True)",1 MNQ,263,52.6,0.3536,0.307,0.403,126.7,78.8,0.383,-6.11,-1608,0.88,-2973,0.8015
+ORB from 9:30 open,"(5, 0.5, 2.0, False)",1 MNQ,1243,248.6,0.3532,0.331,0.376,134.1,70.2,0.344,1.93,2398,1.04,-3282,0.2637
+VWAP reversion,"(2.5, 1.5, False)",1 MNQ,1089,217.8,0.3526,0.329,0.377,143.4,89.7,0.385,-7.46,-8129,0.87,-8628,0.973
+video: structure + key-level retest,stop 0.15x range | target 2R | am+pm | swing levels on | limit lasts 60 min,1 MNQ,1401,280.2,0.3526,0.332,0.374,143.8,85.7,0.373,-4.79,-6706,0.91,-9323,0.9273
+scalp: ORB re-entry,range 9:30-9:35 | stop 0.5x range | target 2R | max 1/day | until 11:00 | trend side only,1 MNQ,806,161.2,0.3524,0.325,0.38,127.1,70.0,0.355,-0.55,-443,0.99,-2732,0.5589
+Gap fade,"(0.1, 0.6, 0.5, 415, False)",1 MNQ,718,143.6,0.3524,0.324,0.382,166.4,95.8,0.365,-3.4,-2440,0.95,-4632,0.7278
+video: structure + key-level retest,stop 0.15x range | target 2R | am+pm | swing levels on | limit lasts 30 min,1 MNQ,1363,272.6,0.3522,0.331,0.374,145.0,86.0,0.372,-4.67,-6368,0.92,-9365,0.915
+ICT Silver Bullet (FVG 10-11am after sweep),"('overnight', 2.0, 1.0, True)",1 MNQ,145,29.0,0.3517,0.29,0.419,115.1,83.7,0.421,-13.81,-2002,0.75,-2620,0.9396
+scalp: ORB re-entry,range 9:30-9:35 | stop 0.5x range | target 2R | max 3/day | until 11:00 | trend side only,1 MNQ,1791,358.2,0.3512,0.333,0.37,122.9,67.6,0.355,-0.71,-1268,0.98,-4829,0.6121
+scalp: ORB re-entry,range 9:30-9:35 | stop 0.5x range | target 2R | max 1/day | until 12:00 | trend side only,1 MNQ,866,173.2,0.351,0.325,0.378,126.9,69.8,0.355,-0.73,-628,0.98,-3299,0.5847
+ICT liquidity sweep reversal,"('prior_day', 1.0, True, False)",1 MNQ,602,120.4,0.3505,0.319,0.383,206.0,120.6,0.369,-6.11,-3678,0.92,-5122,0.7783
+ICT liquidity sweep reversal,"('prior_day', 2.0, True, False)",1 MNQ,602,120.4,0.3505,0.319,0.383,206.0,120.6,0.369,-6.11,-3678,0.92,-5122,0.7783
+ICT Silver Bullet (FVG 10-11am after sweep),"('overnight', 2.0, 3.0, False)",1 MNQ,243,48.6,0.3498,0.301,0.402,131.0,84.7,0.393,-9.26,-2250,0.83,-3737,0.8817
+ICT FVG in 9:30-11 killzone,"(3.0, 1.0, False)",1 MNQ,735,147.0,0.3497,0.321,0.379,177.8,96.6,0.352,-0.63,-464,0.99,-4302,0.5356
+Gap fade,"(0.25, 0.6, 0.5, 415, False)",1 MNQ,421,84.2,0.3468,0.31,0.386,219.0,125.0,0.363,-5.69,-2394,0.93,-4286,0.7395
+Gap fade,"(0.1, 1.0, 0.5, 415, True)",1 MNQ,450,90.0,0.3467,0.311,0.384,234.8,124.2,0.346,0.27,119,1.0,-3644,0.49
+scalp: ORB re-entry,range 9:30-9:35 | stop 0.5x range | target 2R | max 3/day | until 12:00 | trend side only,1 MNQ,2070,414.0,0.3464,0.329,0.364,124.5,67.6,0.352,-1.07,-2213,0.98,-6170,0.6777
+scalp: ORB re-entry,range 9:30-9:45 | stop 0.5x range | target 2R | max 1/day | until 12:00 | both sides,1 MNQ,1228,245.6,0.3461,0.324,0.369,194.0,102.1,0.345,0.39,484,1.01,-6005,0.4638
+ORB from 9:30 open,"(15, 0.5, 2.0, False)",1 MNQ,1195,239.0,0.3456,0.323,0.369,194.0,101.5,0.344,0.62,736,1.01,-5798,0.4471
+scalp: ORB re-entry,range 9:30-9:45 | stop 0.5x range | target 2R | max 1/day | until 11:00 | both sides,1 MNQ,1195,239.0,0.3456,0.323,0.369,194.0,101.5,0.344,0.62,736,1.01,-5798,0.4471
+5-min ORB (Zarattini paper),"(2.0, False)",1 MNQ,1240,248.0,0.3452,0.323,0.368,194.9,108.5,0.358,-3.76,-4661,0.95,-6120,0.7792
+ICT FVG in 9:30-11 killzone,"(3.0, 6.0, False)",1 MNQ,626,125.2,0.345,0.315,0.377,179.9,98.5,0.354,-2.44,-1526,0.96,-6744,0.6403
+D exit,out after 30 min if not in profit,1 MNQ,523,104.6,0.3442,0.311,0.379,232.6,97.8,0.296,15.91,8322,1.25,-2137,0.0253
+video: structure + key-level retest,stop 0.15x range | target 2R | am+pm | swing levels off | limit lasts 60 min,1 MNQ,956,191.2,0.3441,0.319,0.37,153.4,87.3,0.363,-4.47,-4269,0.92,-7273,0.8649
+ORB from 9:30 open,"(5, 0.5, 2.0, True)",1 MNQ,625,125.0,0.344,0.313,0.376,130.3,70.9,0.352,-1.66,-1036,0.96,-3446,0.6461
+scalp: ORB re-entry,range 9:30-9:35 | stop 0.5x range | target 2R | max 1/day | until 11:00 | both sides,1 MNQ,1236,247.2,0.3439,0.322,0.366,132.6,69.9,0.345,-0.29,-358,0.99,-3197,0.5381
+ICT Silver Bullet (FVG 10-11am after sweep),"('overnight', 3.0, 3.0, False)",1 MNQ,318,63.6,0.3428,0.3,0.388,145.9,79.1,0.352,-1.98,-631,0.96,-2548,0.6099
+scalp: ORB re-entry,range 9:30-9:35 | stop 0.5x range | target 2R | max 1/day | until 12:00 | both sides,1 MNQ,1241,248.2,0.3425,0.321,0.365,132.6,69.9,0.345,-0.56,-696,0.99,-3310,0.5722
+video: structure + key-level retest,stop 0.15x range | target 2R | am+pm | swing levels off | limit lasts 30 min,1 MNQ,919,183.8,0.3417,0.316,0.368,154.2,87.7,0.363,-5.04,-4634,0.91,-7801,0.8893
+mean reversion: VWAP stretch fade,stretch 0.25x range | stop 0.15x range | max 1/day | no confirm | from 10:00,1 MNQ,1077,215.4,0.3417,0.318,0.366,161.7,89.2,0.356,-3.48,-3746,0.94,-6904,0.8119
+scalp: ORB re-entry,range 9:30-9:35 | stop 0.5x range | target 2R | max 3/day | until 11:00 | both sides,1 MNQ,3307,661.4,0.3414,0.328,0.355,126.8,68.5,0.351,-1.83,-6065,0.96,-9188,0.8442
+mean reversion: failed ORB breakout,target other edge | max 2/day | until 12:00 | max stop 0.2x range,1 MNQ,832,166.4,0.3413,0.315,0.369,149.4,76.5,0.339,0.63,526,1.01,-3992,0.4387
+Gap fade,"(0.25, 0.6, 0.5, 415, True)",1 MNQ,220,44.0,0.3409,0.291,0.395,227.4,127.6,0.359,-6.58,-1446,0.92,-3398,0.6902
+scalp: ORB re-entry,range 9:30-9:35 | stop 0.5x range | target 2R | max 3/day | until 12:00 | both sides,1 MNQ,3522,704.4,0.3401,0.327,0.353,127.9,68.8,0.35,-1.88,-6612,0.96,-9614,0.8514
+mean reversion: VWAP stretch fade,stretch 0.25x range | stop 0.15x range | max 1/day | reversal bar | from 10:00,1 MNQ,930,186.0,0.3398,0.315,0.366,163.7,88.7,0.351,-2.92,-2713,0.95,-7424,0.751
+ICT Silver Bullet (FVG 10-11am after sweep),"('prior_day', 3.0, 1.0, False)",1 MNQ,330,66.0,0.3394,0.298,0.383,134.2,76.6,0.363,-5.07,-1674,0.9,-3182,0.7731
+ICT Silver Bullet (FVG 10-11am after sweep),"('overnight', 3.0, 1.0, False)",1 MNQ,355,71.0,0.338,0.298,0.38,144.7,78.2,0.351,-2.88,-1022,0.94,-2814,0.6581
+video: structure + key-level retest,stop last swing | target 3R | am+pm | swing levels on | limit lasts 30 min,1 MNQ,1064,212.8,0.3374,0.314,0.362,172.6,88.7,0.339,-0.54,-578,0.99,-4769,0.5389
+5-min ORB (Zarattini paper),"(2.0, True)",1 MNQ,636,127.2,0.3365,0.306,0.368,190.2,109.4,0.365,-8.59,-5466,0.88,-6231,0.9067
+video: structure + key-level retest,stop 0.15x range | target 2R | am | swing levels on | limit lasts 30 min,1 MNQ,672,134.4,0.3363,0.307,0.367,172.6,91.5,0.346,-2.66,-1785,0.96,-4745,0.6915
+Gap fade,"(0.1, 0.6, 0.5, 120, True)",1 MNQ,348,69.6,0.3362,0.296,0.379,158.0,95.7,0.377,-10.41,-3624,0.84,-4494,0.9145
+mean reversion: failed ORB breakout,target 2R | max 1/day | until 12:00 | max stop 0.2x range,1 MNQ,644,128.8,0.3354,0.306,0.367,149.4,79.3,0.347,-2.57,-1656,0.95,-5038,0.7028
+ICT Silver Bullet (FVG 10-11am after sweep),"('overnight', 3.0, 3.0, True)",1 MNQ,161,32.2,0.3354,0.277,0.399,129.8,82.4,0.388,-11.22,-1806,0.8,-2794,0.886
+video: structure + key-level retest,stop 0.15x range | target 2R | am | swing levels on | limit lasts 60 min,1 MNQ,698,139.6,0.3352,0.307,0.365,172.3,91.2,0.346,-2.89,-2018,0.95,-4979,0.7156
+ICT Silver Bullet (FVG 10-11am after sweep),"('overnight', 3.0, 1.0, True)",1 MNQ,182,36.4,0.3352,0.28,0.395,126.3,82.1,0.394,-12.22,-2224,0.78,-2892,0.9208
+mean reversion: failed ORB breakout,target 2R | max 1/day | until 15:00 | max stop 0.2x range,1 MNQ,797,159.4,0.335,0.308,0.363,141.9,78.2,0.355,-4.47,-3566,0.91,-7102,0.8608
+mean reversion: failed ORB breakout,target 2R | max 2/day | until 12:00 | max stop 0.2x range,1 MNQ,814,162.8,0.3342,0.308,0.362,149.9,79.5,0.346,-2.83,-2303,0.95,-5816,0.7494
+video: structure + key-level retest,stop last swing | target 3R | am+pm | swing levels on | limit lasts 60 min,1 MNQ,1103,220.6,0.3336,0.311,0.357,173.8,88.5,0.337,-1.0,-1098,0.98,-5392,0.5879
+ICT Silver Bullet (FVG 10-11am after sweep),"('overnight', 2.0, 3.0, True)",1 MNQ,123,24.6,0.3333,0.268,0.406,121.0,83.6,0.408,-15.37,-1890,0.72,-2640,0.9426
+mean reversion: failed ORB breakout,target other edge | max 1/day | until 12:00 | max stop 0.2x range,1 MNQ,644,128.8,0.3323,0.303,0.363,151.1,76.4,0.336,-0.82,-526,0.98,-3858,0.5621
+ICT Silver Bullet (FVG 10-11am after sweep),"('prior_day', 3.0, 1.0, True)",1 MNQ,148,29.6,0.3311,0.271,0.397,117.2,84.4,0.419,-17.66,-2614,0.69,-3421,0.9702
+ICT Silver Bullet (FVG 10-11am after sweep),"('prior_day', 3.0, 3.0, False)",1 MNQ,294,58.8,0.3299,0.287,0.376,130.5,77.9,0.374,-9.11,-2679,0.83,-3934,0.9077
+video: structure + key-level retest,stop last swing | target 3R | am | swing levels on | limit lasts 30 min,1 MNQ,528,105.6,0.3295,0.297,0.364,224.6,102.6,0.313,5.25,2772,1.08,-3199,0.2634
+mean reversion: VWAP stretch fade,stretch 0.25x range | stop 0.15x range | max 1/day | reversal bar | from 11:30,1 MNQ,860,172.0,0.3291,0.303,0.356,158.5,87.4,0.355,-6.48,-5576,0.89,-7892,0.9346
+mean reversion: failed ORB breakout,target 2R | max 2/day | until 15:00 | max stop 0.2x range,1 MNQ,1168,233.6,0.3288,0.307,0.352,140.4,75.8,0.351,-4.73,-5520,0.91,-8997,0.9206
+VWAP reversion,"(3.0, 1.5, False)",1 MNQ,807,161.4,0.3284,0.302,0.356,157.7,87.8,0.358,-7.19,-5806,0.88,-6438,0.9365
+video: structure + key-level retest,stop 0.15x range | target 2R | am | swing levels off | limit lasts 60 min,1 MNQ,533,106.6,0.3283,0.296,0.363,177.5,91.5,0.34,-3.2,-1703,0.95,-4374,0.6973
+video: structure + key-level retest,stop 0.15x range | target 2R | am | swing levels off | limit lasts 30 min,1 MNQ,509,101.8,0.3281,0.295,0.363,178.6,91.9,0.34,-3.18,-1618,0.95,-4305,0.6951
+video: structure + key-level retest,stop last swing | target 3R | am | swing levels on | limit lasts 60 min,1 MNQ,552,110.4,0.3279,0.296,0.362,225.9,102.5,0.312,5.19,2864,1.08,-3306,0.2567
+Gap fade,"(0.1, 0.6, 0.5, 415, True)",1 MNQ,348,69.6,0.3276,0.288,0.37,184.8,100.1,0.351,-6.74,-2347,0.9,-3915,0.787
+mean reversion: VWAP stretch fade,stretch 0.25x range | stop 0.15x range | max 3/day | no confirm | from 10:00,1 MNQ,2587,517.4,0.3259,0.311,0.341,167.8,88.2,0.345,-4.78,-12360,0.92,-15334,0.9681
+mean reversion: failed ORB breakout,target other edge | max 2/day | until 15:00 | max stop 0.2x range,1 MNQ,1191,238.2,0.3233,0.301,0.346,145.0,72.8,0.334,-2.42,-2881,0.95,-5898,0.7592
+VWAP reversion,"(1.5, 1.0, False)",1 MNQ,1244,248.8,0.3232,0.302,0.345,118.4,61.4,0.341,-3.29,-4093,0.92,-5954,0.8839
+mean reversion: failed ORB breakout,target other edge | max 1/day | until 15:00 | max stop 0.2x range,1 MNQ,797,159.4,0.3212,0.295,0.349,146.4,75.4,0.34,-4.16,-3316,0.92,-6184,0.8373
+VWAP reversion,"(1.5, 1.0, True)",1 MNQ,598,119.6,0.3211,0.291,0.353,128.8,60.5,0.319,0.3,182,1.01,-2321,0.4687
+video: structure + key-level retest,stop 0.1x range | target 2R | am+pm | swing levels on | limit lasts 60 min,1 MNQ,1483,296.6,0.3189,0.299,0.339,109.8,61.2,0.358,-6.69,-9927,0.84,-10880,0.9985
+mean reversion: VWAP stretch fade,stretch 0.35x range | stop 0.15x range | max 1/day | no confirm | from 10:00,1 MNQ,782,156.4,0.3184,0.292,0.346,186.2,87.5,0.32,-0.36,-280,0.99,-2990,0.5283
+mean reversion: VWAP stretch fade,stretch 0.35x range | stop 0.15x range | max 1/day | no confirm | from 11:30,1 MNQ,698,139.6,0.3181,0.29,0.348,178.2,86.6,0.327,-2.38,-1658,0.96,-4085,0.6779
+mean reversion: VWAP stretch fade,stretch 0.25x range | stop 0.15x range | max 3/day | no confirm | from 11:30,1 MNQ,2080,416.0,0.3163,0.3,0.333,160.4,86.8,0.351,-8.61,-17905,0.85,-19473,0.9993
+video: structure + key-level retest,stop last swing | target 3R | am+pm | swing levels off | limit lasts 30 min,1 MNQ,667,133.4,0.3163,0.288,0.347,186.1,93.8,0.335,-5.27,-3512,0.92,-5842,0.7984
+video: structure + key-level retest,stop 0.1x range | target 2R | am+pm | swing levels on | limit lasts 30 min,1 MNQ,1440,288.0,0.3153,0.295,0.336,110.0,61.5,0.359,-7.45,-10732,0.82,-11608,0.9994
+ICT Silver Bullet (FVG 10-11am after sweep),"('prior_day', 2.0, 3.0, True)",1 MNQ,99,19.8,0.3131,0.242,0.394,119.2,89.1,0.428,-23.89,-2365,0.61,-2697,0.9872
+video: structure + key-level retest,stop 0.1x range | target 2R | am | swing levels on | limit lasts 30 min,1 MNQ,736,147.2,0.3125,0.285,0.341,120.1,64.0,0.347,-6.44,-4739,0.85,-5623,0.9746
+ICT Silver Bullet (FVG 10-11am after sweep),"('prior_day', 3.0, 3.0, True)",1 MNQ,128,25.6,0.3125,0.249,0.383,123.0,85.6,0.41,-20.39,-2610,0.65,-3263,0.9813
+video: structure + key-level retest,stop last swing | target 3R | am+pm | swing levels off | limit lasts 60 min,1 MNQ,701,140.2,0.3124,0.284,0.342,188.7,92.9,0.33,-4.92,-3447,0.92,-6773,0.7817
+video: structure + key-level retest,stop 0.1x range | target 2R | am | swing levels on | limit lasts 60 min,1 MNQ,765,153.0,0.3111,0.284,0.339,120.2,63.7,0.346,-6.49,-4967,0.85,-5787,0.9762
+mean reversion: VWAP stretch fade,stretch 0.25x range | stop 0.15x range | max 3/day | reversal bar | from 10:00,1 MNQ,2002,400.4,0.3107,0.294,0.328,165.1,87.8,0.347,-9.26,-18533,0.85,-18802,0.9992
+mean reversion: prior-day/overnight level fade,stop 0.1x range | target 2R | levels untouched by 10:00,1 MNQ,931,186.2,0.3104,0.286,0.336,113.1,61.5,0.352,-7.3,-6794,0.83,-7724,0.9953
+video: structure + key-level retest,stop 0.15x range | target 3R | am+pm | swing levels on | limit lasts 60 min,1 MNQ,1362,272.4,0.3098,0.29,0.331,175.2,85.1,0.327,-4.45,-6062,0.92,-10000,0.878
+mean reversion: prior-day/overnight level fade,stop 0.15x range | target 2R | levels untouched by 9:45,1 MNQ,1181,236.2,0.3091,0.287,0.332,161.8,88.7,0.354,-11.29,-13332,0.82,-15254,0.999
+mean reversion: VWAP stretch fade,stretch 0.25x range | stop 0.15x range | max 3/day | reversal bar | from 11:30,1 MNQ,1674,334.8,0.3088,0.291,0.328,158.2,86.7,0.354,-11.06,-18519,0.82,-18679,0.9999
+video: structure + key-level retest,stop 0.15x range | target 3R | am+pm | swing levels on | limit lasts 30 min,1 MNQ,1324,264.8,0.3082,0.288,0.329,176.8,85.4,0.326,-4.59,-6083,0.92,-10010,0.8811
+mean reversion: prior-day/overnight level fade,stop 0.15x range | target 2R | levels untouched by 10:00,1 MNQ,925,185.0,0.307,0.283,0.333,155.5,88.6,0.363,-13.64,-12617,0.78,-12769,0.9997
+mean reversion: prior-day/overnight level fade,stop 0.1x range | target 2R | levels untouched by 9:45,1 MNQ,1187,237.4,0.3067,0.285,0.329,115.6,61.2,0.346,-7.0,-8308,0.84,-10407,0.9974
+video: structure + key-level retest,stop last swing | target 3R | am | swing levels off | limit lasts 30 min,1 MNQ,372,74.4,0.3065,0.269,0.347,233.8,103.2,0.306,0.11,40,1.0,-2564,0.488
+video: structure + key-level retest,stop last swing | target 3R | am | swing levels off | limit lasts 60 min,1 MNQ,390,78.0,0.3,0.263,0.339,240.0,102.1,0.299,0.51,200,1.01,-3105,0.4693
+video: structure + key-level retest,stop 0.1x range | target 2R | am+pm | swing levels off | limit lasts 60 min,1 MNQ,1018,203.6,0.2976,0.275,0.322,114.3,61.6,0.35,-9.26,-9426,0.79,-9747,1.0
+video: structure + key-level retest,stop 0.1x range | target 2R | am | swing levels off | limit lasts 30 min,1 MNQ,548,109.6,0.2974,0.266,0.331,121.8,64.5,0.346,-9.07,-4968,0.8,-5503,0.9913
+video: structure + key-level retest,stop 0.1x range | target 2R | am | swing levels off | limit lasts 60 min,1 MNQ,576,115.2,0.2969,0.267,0.329,122.0,64.2,0.345,-8.95,-5154,0.8,-5689,0.9916
+mean reversion: VWAP stretch fade,stretch 0.35x range | stop 0.15x range | max 1/day | reversal bar | from 10:00,1 MNQ,612,122.4,0.2958,0.266,0.327,183.6,86.9,0.321,-6.9,-4223,0.89,-5672,0.8881
+VWAP reversion,"(2.0, 1.0, True)",1 MNQ,599,119.8,0.2955,0.266,0.327,132.9,61.2,0.315,-3.88,-2322,0.91,-3093,0.8249
+video: structure + key-level retest,stop 0.1x range | target 2R | am+pm | swing levels off | limit lasts 30 min,1 MNQ,975,195.0,0.2954,0.272,0.32,114.7,62.0,0.351,-9.77,-9529,0.78,-9850,0.9996
+VWAP reversion,"(2.0, 1.0, False)",1 MNQ,1217,243.4,0.295,0.274,0.317,133.8,61.4,0.314,-3.77,-4593,0.91,-7395,0.8992
+mean reversion: VWAP stretch fade,stretch 0.35x range | stop 0.15x range | max 3/day | no confirm | from 10:00,1 MNQ,1724,344.8,0.2923,0.275,0.311,195.4,86.8,0.308,-4.34,-7486,0.93,-7486,0.8945
+mean reversion: prior-day/overnight level fade,stop 0.05x range | target 2R | levels untouched by 9:45,1 MNQ,1193,238.6,0.2917,0.271,0.314,58.1,32.1,0.356,-5.76,-6867,0.75,-7544,1.0
+mean reversion: prior-day/overnight level fade,stop 0.05x range | target 2R | levels untouched by 10:00,1 MNQ,937,187.4,0.2914,0.268,0.316,57.8,32.1,0.357,-5.93,-5560,0.74,-5907,1.0
+mean reversion: VWAP stretch fade,stretch 0.35x range | stop 0.15x range | max 1/day | reversal bar | from 11:30,1 MNQ,556,111.2,0.2878,0.257,0.32,173.3,86.2,0.332,-11.52,-6406,0.81,-6734,0.9815
+video: structure + key-level retest,stop 0.15x range | target 3R | am+pm | swing levels off | limit lasts 60 min,1 MNQ,933,186.6,0.2862,0.262,0.311,194.3,86.5,0.308,-6.1,-5693,0.9,-9861,0.8984
+mean reversion: VWAP stretch fade,stretch 0.35x range | stop 0.15x range | max 3/day | no confirm | from 11:30,1 MNQ,1409,281.8,0.286,0.267,0.306,176.7,86.1,0.328,-10.92,-15388,0.82,-15533,0.999
+video: structure + key-level retest,stop 0.15x range | target 3R | am | swing levels on | limit lasts 60 min,1 MNQ,688,137.6,0.2834,0.256,0.313,232.3,90.1,0.28,1.26,867,1.02,-3711,0.413
+video: structure + key-level retest,stop 0.15x range | target 3R | am | swing levels on | limit lasts 30 min,1 MNQ,663,132.6,0.2821,0.254,0.312,233.3,90.4,0.279,0.92,608,1.01,-3678,0.4325
+mean reversion: VWAP stretch fade,stretch 0.15x range | stop 0.08x range | max 1/day | no confirm | from 11:30,1 MNQ,1208,241.6,0.2815,0.261,0.303,122.5,50.3,0.291,-1.7,-2050,0.95,-4195,0.7558
+video: structure + key-level retest,stop 0.15x range | target 3R | am+pm | swing levels off | limit lasts 30 min,1 MNQ,896,179.2,0.2812,0.257,0.307,195.4,86.8,0.308,-7.45,-6679,0.88,-10335,0.9332
+mean reversion: VWAP stretch fade,stretch 0.35x range | stop 0.15x range | max 3/day | reversal bar | from 10:00,1 MNQ,1205,241.0,0.2805,0.26,0.302,185.4,86.9,0.319,-10.54,-12699,0.83,-12802,0.996
+mean reversion: VWAP stretch fade,stretch 0.35x range | stop 0.15x range | max 3/day | reversal bar | from 11:30,1 MNQ,1050,210.0,0.279,0.257,0.302,176.1,86.7,0.33,-13.38,-14046,0.79,-14150,0.9992
+VWAP reversion,"(3.0, 1.0, True)",1 MNQ,407,81.4,0.2727,0.238,0.31,167.7,60.5,0.265,1.71,695,1.04,-1706,0.3717
+VWAP reversion,"(2.5, 1.0, True)",1 MNQ,549,109.8,0.2714,0.241,0.304,154.0,60.2,0.281,-2.08,-1143,0.95,-2277,0.6711
+VWAP reversion,"(2.5, 1.0, False)",1 MNQ,1089,217.8,0.2672,0.246,0.29,144.7,61.7,0.299,-6.54,-7126,0.86,-7609,0.9792
+mean reversion: VWAP stretch fade,stretch 0.15x range | stop 0.08x range | max 1/day | no confirm | from 10:00,1 MNQ,1236,247.2,0.2662,0.246,0.287,123.5,50.1,0.288,-3.86,-4769,0.89,-8004,0.9502
+5-min ORB (Zarattini paper),"(5.0, False)",1 MNQ,1240,248.0,0.2645,0.244,0.286,324.4,105.2,0.245,8.42,10444,1.11,-4754,0.1039
+video: structure + key-level retest,stop 0.1x range | target 3R | am+pm | swing levels on | limit lasts 60 min,1 MNQ,1452,290.4,0.2645,0.246,0.284,146.0,61.3,0.296,-6.45,-9360,0.86,-11023,0.9933
+5-min ORB (Zarattini paper),"(5.0, True)",1 MNQ,636,127.2,0.2642,0.236,0.294,341.8,106.4,0.237,11.99,7622,1.15,-2978,0.1155
+video: structure + key-level retest,stop 0.15x range | target 3R | am | swing levels off | limit lasts 60 min,1 MNQ,523,104.6,0.2639,0.233,0.297,245.7,90.0,0.268,-1.38,-724,0.98,-5193,0.5653
+video: structure + key-level retest,stop 0.1x range | target 3R | am+pm | swing levels on | limit lasts 30 min,1 MNQ,1411,282.2,0.2629,0.244,0.283,147.4,61.5,0.294,-6.58,-9281,0.85,-10764,0.9918
+mean reversion: VWAP stretch fade,stretch 0.15x range | stop 0.08x range | max 1/day | reversal bar | from 11:30,1 MNQ,1140,228.0,0.2614,0.241,0.283,125.9,50.1,0.285,-4.11,-4680,0.89,-5921,0.9523
+video: structure + key-level retest,stop 0.15x range | target 3R | am | swing levels off | limit lasts 30 min,1 MNQ,500,100.0,0.26,0.229,0.294,246.9,90.2,0.268,-2.55,-1273,0.96,-5341,0.634
+mean reversion: VWAP stretch fade,stretch 0.15x range | stop 0.08x range | max 3/day | no confirm | from 10:00,1 MNQ,3568,713.6,0.2573,0.245,0.27,132.0,50.0,0.275,-3.2,-11420,0.91,-14785,0.9855
+mean reversion: VWAP stretch fade,stretch 0.15x range | stop 0.08x range | max 3/day | reversal bar | from 10:00,1 MNQ,3217,643.4,0.254,0.242,0.267,134.6,50.0,0.271,-3.08,-9900,0.92,-13323,0.9762
+mean reversion: VWAP stretch fade,stretch 0.15x range | stop 0.08x range | max 1/day | reversal bar | from 10:00,1 MNQ,1189,237.8,0.2532,0.233,0.274,124.4,50.5,0.289,-6.25,-7430,0.83,-8795,0.9956
+A exit,out when a 5-min bar closes back inside the range,1 MNQ,246,49.2,0.252,0.209,0.3,278.5,61.9,0.182,23.87,5872,1.52,-1450,0.0153
+VWAP reversion,"(3.0, 1.0, False)",1 MNQ,807,161.4,0.2478,0.224,0.274,162.4,61.0,0.273,-5.65,-4556,0.88,-5321,0.9277
+5-min ORB (Zarattini paper),"(10.0, True)",1 MNQ,636,127.2,0.2453,0.218,0.274,361.1,105.2,0.226,9.18,5837,1.12,-3878,0.181
+5-min ORB (Zarattini paper),"(10.0, False)",1 MNQ,1240,248.0,0.2452,0.226,0.266,341.0,104.1,0.234,5.02,6230,1.06,-5931,0.2283
+video: structure + key-level retest,stop 0.1x range | target 3R | am+pm | swing levels off | limit lasts 60 min,1 MNQ,1003,200.6,0.2433,0.222,0.266,156.7,61.7,0.283,-8.59,-8617,0.82,-9449,0.9966
+mean reversion: VWAP stretch fade,stretch 0.15x range | stop 0.08x range | max 3/day | no confirm | from 11:30,1 MNQ,3223,644.6,0.2433,0.231,0.256,131.0,49.7,0.275,-5.72,-18421,0.85,-19779,1.0
+video: structure + key-level retest,stop 0.1x range | target 3R | am | swing levels on | limit lasts 30 min,1 MNQ,714,142.8,0.2423,0.217,0.27,174.8,63.7,0.267,-5.92,-4228,0.88,-5829,0.9217
+video: structure + key-level retest,stop 0.1x range | target 3R | am+pm | swing levels off | limit lasts 30 min,1 MNQ,961,192.2,0.2414,0.219,0.265,157.5,62.1,0.283,-9.04,-8689,0.81,-9521,0.9974
+video: structure + key-level retest,stop 0.1x range | target 3R | am | swing levels on | limit lasts 60 min,1 MNQ,743,148.6,0.2409,0.216,0.268,173.8,63.5,0.267,-6.3,-4680,0.87,-6281,0.9434
+A7 exit,out when a 5-min bar closes back inside the range,1 MNQ,329,65.8,0.2371,0.201,0.278,330.4,65.9,0.166,28.03,9222,1.56,-1438,0.01
+mean reversion: VWAP stretch fade,stretch 0.15x range | stop 0.08x range | max 3/day | reversal bar | from 11:30,1 MNQ,2856,571.2,0.2311,0.218,0.244,132.1,49.7,0.273,-7.68,-21940,0.8,-22062,1.0
+video: structure + key-level retest,stop 0.1x range | target 3R | am | swing levels off | limit lasts 30 min,1 MNQ,541,108.2,0.2311,0.203,0.262,180.3,64.0,0.262,-7.58,-4103,0.85,-5468,0.9446
+video: structure + key-level retest,stop 0.1x range | target 3R | am | swing levels off | limit lasts 60 min,1 MNQ,568,113.6,0.2306,0.203,0.261,180.7,63.8,0.261,-7.43,-4221,0.85,-5586,0.9467
+mean reversion: VWAP stretch fade,stretch 0.25x range | stop 0.08x range | max 1/day | no confirm | from 11:30,1 MNQ,988,197.6,0.2277,0.207,0.25,161.6,49.4,0.234,-1.38,-1365,0.96,-3738,0.6716
+D exit,out when a 5-min bar closes back inside the range,1 MNQ,523,104.6,0.2141,0.186,0.245,234.2,55.5,0.192,6.55,3428,1.15,-1801,0.132
+mean reversion: VWAP stretch fade,stretch 0.25x range | stop 0.08x range | max 1/day | reversal bar | from 10:00,1 MNQ,930,186.0,0.214,0.193,0.237,172.1,49.4,0.223,-1.97,-1835,0.95,-4748,0.7278
+mean reversion: VWAP stretch fade,stretch 0.25x range | stop 0.08x range | max 1/day | no confirm | from 10:00,1 MNQ,1077,215.4,0.2098,0.19,0.231,164.7,49.6,0.231,-4.63,-4985,0.88,-7432,0.9473
+mean reversion: VWAP stretch fade,stretch 0.25x range | stop 0.08x range | max 3/day | no confirm | from 10:00,1 MNQ,2841,568.2,0.2098,0.197,0.223,173.6,49.2,0.221,-2.48,-7041,0.94,-9806,0.907
+mean reversion: VWAP stretch fade,stretch 0.25x range | stop 0.08x range | max 1/day | reversal bar | from 11:30,1 MNQ,860,172.0,0.2058,0.184,0.229,161.9,49.4,0.234,-5.94,-5112,0.85,-6124,0.9734
+VWAP reversion,"(1.5, 0.5, True)",1 MNQ,598,119.6,0.2057,0.18,0.234,143.8,31.3,0.179,4.71,2818,1.19,-1617,0.0838
+mean reversion: VWAP stretch fade,stretch 0.25x range | stop 0.08x range | max 3/day | no confirm | from 11:30,1 MNQ,2415,483.0,0.2041,0.191,0.218,163.8,49.1,0.231,-5.63,-13592,0.86,-14322,0.9987
+VWAP reversion,"(1.5, 0.5, False)",1 MNQ,1244,248.8,0.2018,0.184,0.221,126.2,31.9,0.202,0.0,1,1.0,-2750,0.4945
+mean reversion: VWAP stretch fade,stretch 0.25x range | stop 0.08x range | max 3/day | reversal bar | from 10:00,1 MNQ,2250,450.0,0.1973,0.184,0.212,169.9,49.1,0.224,-5.92,-13325,0.85,-14191,0.9986
+mean reversion: VWAP stretch fade,stretch 0.25x range | stop 0.08x range | max 3/day | reversal bar | from 11:30,1 MNQ,1967,393.4,0.1967,0.182,0.212,160.6,49.1,0.234,-7.8,-15335,0.8,-15369,1.0
+mean reversion: VWAP stretch fade,stretch 0.35x range | stop 0.08x range | max 1/day | no confirm | from 11:30,1 MNQ,698,139.6,0.1934,0.17,0.219,182.0,48.5,0.21,-3.93,-2740,0.9,-4678,0.8507
+mean reversion: VWAP stretch fade,stretch 0.35x range | stop 0.08x range | max 1/day | no confirm | from 10:00,1 MNQ,782,156.4,0.1893,0.167,0.213,192.3,48.8,0.202,-3.16,-2470,0.92,-4398,0.8024
+mean reversion: VWAP stretch fade,stretch 0.35x range | stop 0.08x range | max 1/day | reversal bar | from 10:00,1 MNQ,612,122.4,0.1765,0.153,0.203,191.1,48.7,0.203,-6.36,-3890,0.84,-3897,0.9425
+mean reversion: VWAP stretch fade,stretch 0.35x range | stop 0.08x range | max 3/day | no confirm | from 10:00,1 MNQ,1935,387.0,0.1742,0.16,0.189,203.1,48.8,0.194,-4.92,-9527,0.88,-9527,0.9806
+mean reversion: VWAP stretch fade,stretch 0.35x range | stop 0.08x range | max 3/day | no confirm | from 11:30,1 MNQ,1651,330.2,0.1732,0.158,0.189,188.7,48.3,0.204,-7.25,-11971,0.82,-11971,0.9991
+mean reversion: VWAP stretch fade,stretch 0.35x range | stop 0.08x range | max 1/day | reversal bar | from 11:30,1 MNQ,556,111.2,0.1727,0.148,0.201,169.7,48.8,0.223,-11.11,-6175,0.73,-6175,0.9984
+mean reversion: VWAP stretch fade,stretch 0.35x range | stop 0.08x range | max 3/day | reversal bar | from 10:00,1 MNQ,1384,276.8,0.1727,0.157,0.19,182.5,48.8,0.211,-8.84,-12241,0.78,-12241,0.9998
+mean reversion: VWAP stretch fade,stretch 0.35x range | stop 0.08x range | max 3/day | reversal bar | from 11:30,1 MNQ,1243,248.6,0.1706,0.154,0.189,172.0,48.8,0.221,-11.15,-13856,0.72,-13856,1.0
+VWAP reversion,"(2.5, 0.5, True)",1 MNQ,549,109.8,0.1694,0.145,0.197,155.8,31.8,0.169,-0.01,-6,1.0,-1556,0.4929
+VWAP reversion,"(2.0, 0.5, True)",1 MNQ,599,119.8,0.1669,0.143,0.194,140.3,32.4,0.187,-3.54,-2120,0.87,-3085,0.8806
+VWAP reversion,"(2.0, 0.5, False)",1 MNQ,1217,243.4,0.1643,0.148,0.183,145.2,32.1,0.181,-2.93,-3567,0.89,-5443,0.9115
+VWAP reversion,"(2.5, 0.5, False)",1 MNQ,1089,217.8,0.1607,0.143,0.18,143.5,32.4,0.184,-4.11,-4477,0.85,-4477,0.9691
+VWAP reversion,"(3.0, 0.5, True)",1 MNQ,407,81.4,0.1523,0.125,0.184,186.5,31.4,0.144,1.82,740,1.07,-1396,0.3284
+VWAP reversion,"(3.0, 0.5, False)",1 MNQ,807,161.4,0.1388,0.12,0.16,176.4,31.9,0.153,-3.01,-2428,0.89,-3816,0.8494
