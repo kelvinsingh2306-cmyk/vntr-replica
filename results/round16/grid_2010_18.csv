@@ -1,0 +1,1240 @@
+family,setting,group,old_sharpe,old_t,old_p,old_days
+session trend,"(20, -1, None, 'both')",all,-0.77,-2.28,0.9888,2190
+session trend,"(20, -1, None, 'both')",indexes,-0.17,-0.49,0.6894,2136
+session trend,"(20, -1, None, 'both')",metals,0.15,0.45,0.3257,2182
+session trend,"(20, -1, None, 'both')",energy,-0.72,-2.12,0.9829,2186
+session trend,"(20, -1, None, 'both')",currencies,-0.57,-1.0,0.8415,777
+session trend,"(20, -1, None, 'both')",bonds,-0.89,-2.59,0.9952,2152
+session trend,"(20, -1, None, 'both')",grains,-0.63,-1.82,0.9655,2120
+session trend,"(20, -1, None, 'long')",all,-0.19,-0.56,0.7107,2190
+session trend,"(20, -1, None, 'long')",indexes,0.5,1.45,0.0741,2136
+session trend,"(20, -1, None, 'long')",metals,-0.19,-0.57,0.7166,2182
+session trend,"(20, -1, None, 'long')",energy,-0.84,-2.48,0.9934,2186
+session trend,"(20, -1, None, 'long')",currencies,-0.05,-0.09,0.534,777
+session trend,"(20, -1, None, 'long')",bonds,-0.28,-0.83,0.7965,2152
+session trend,"(20, -1, None, 'long')",grains,-0.25,-0.72,0.7653,2120
+session trend,"(20, -1, 0.5, 'both')",all,-0.91,-2.68,0.9963,2190
+session trend,"(20, -1, 0.5, 'both')",indexes,-0.02,-0.06,0.5253,2136
+session trend,"(20, -1, 0.5, 'both')",metals,0.03,0.08,0.4693,2182
+session trend,"(20, -1, 0.5, 'both')",energy,-0.72,-2.14,0.9836,2186
+session trend,"(20, -1, 0.5, 'both')",currencies,-0.53,-0.93,0.8233,777
+session trend,"(20, -1, 0.5, 'both')",bonds,-1.33,-3.89,0.9999,2152
+session trend,"(20, -1, 0.5, 'both')",grains,-0.76,-2.2,0.9862,2120
+session trend,"(20, -1, 0.5, 'long')",all,-0.4,-1.18,0.8819,2190
+session trend,"(20, -1, 0.5, 'long')",indexes,0.38,1.11,0.1327,2136
+session trend,"(20, -1, 0.5, 'long')",metals,-0.49,-1.44,0.9247,2182
+session trend,"(20, -1, 0.5, 'long')",energy,-0.93,-2.73,0.9968,2186
+session trend,"(20, -1, 0.5, 'long')",currencies,0.13,0.22,0.4116,777
+session trend,"(20, -1, 0.5, 'long')",bonds,-0.47,-1.38,0.9165,2152
+session trend,"(20, -1, 0.5, 'long')",grains,-0.19,-0.55,0.7086,2120
+session trend,"(20, -1, 1.0, 'both')",all,-0.62,-1.83,0.9661,2190
+session trend,"(20, -1, 1.0, 'both')",indexes,-0.02,-0.07,0.5269,2136
+session trend,"(20, -1, 1.0, 'both')",metals,0.11,0.31,0.3776,2182
+session trend,"(20, -1, 1.0, 'both')",energy,-0.64,-1.89,0.9705,2186
+session trend,"(20, -1, 1.0, 'both')",currencies,-0.44,-0.77,0.7793,777
+session trend,"(20, -1, 1.0, 'both')",bonds,-0.97,-2.83,0.9977,2152
+session trend,"(20, -1, 1.0, 'both')",grains,-0.42,-1.22,0.8893,2120
+session trend,"(20, -1, 1.0, 'long')",all,-0.09,-0.26,0.6043,2190
+session trend,"(20, -1, 1.0, 'long')",indexes,0.51,1.49,0.0677,2136
+session trend,"(20, -1, 1.0, 'long')",metals,-0.29,-0.84,0.7995,2182
+session trend,"(20, -1, 1.0, 'long')",energy,-0.69,-2.02,0.9784,2186
+session trend,"(20, -1, 1.0, 'long')",currencies,0.02,0.04,0.4832,777
+session trend,"(20, -1, 1.0, 'long')",bonds,-0.23,-0.67,0.7484,2152
+session trend,"(20, -1, 1.0, 'long')",grains,-0.07,-0.2,0.5809,2120
+session trend,"(20, 8, None, 'both')",all,-0.84,-2.46,0.9931,2190
+session trend,"(20, 8, None, 'both')",indexes,-0.01,-0.03,0.5104,2136
+session trend,"(20, 8, None, 'both')",metals,0.16,0.48,0.3157,2182
+session trend,"(20, 8, None, 'both')",energy,-1.09,-3.2,0.9993,2186
+session trend,"(20, 8, None, 'both')",currencies,-0.8,-1.41,0.9207,777
+session trend,"(20, 8, None, 'both')",bonds,-0.9,-2.62,0.9956,2152
+session trend,"(20, 8, None, 'both')",grains,-0.51,-1.47,0.9297,2120
+session trend,"(20, 8, None, 'long')",all,-0.88,-2.61,0.9954,2190
+session trend,"(20, 8, None, 'long')",indexes,0.3,0.88,0.1885,2136
+session trend,"(20, 8, None, 'long')",metals,-0.25,-0.74,0.769,2182
+session trend,"(20, 8, None, 'long')",energy,-1.07,-3.15,0.9992,2186
+session trend,"(20, 8, None, 'long')",currencies,-0.22,-0.39,0.6531,777
+session trend,"(20, 8, None, 'long')",bonds,-0.55,-1.62,0.9473,2152
+session trend,"(20, 8, None, 'long')",grains,-1.07,-3.12,0.9991,2120
+session trend,"(20, 8, 0.5, 'both')",all,-0.97,-2.87,0.998,2190
+session trend,"(20, 8, 0.5, 'both')",indexes,-0.06,-0.19,0.5734,2136
+session trend,"(20, 8, 0.5, 'both')",metals,0.02,0.06,0.4763,2182
+session trend,"(20, 8, 0.5, 'both')",energy,-0.99,-2.91,0.9982,2186
+session trend,"(20, 8, 0.5, 'both')",currencies,-0.9,-1.58,0.943,777
+session trend,"(20, 8, 0.5, 'both')",bonds,-1.13,-3.31,0.9995,2152
+session trend,"(20, 8, 0.5, 'both')",grains,-0.56,-1.63,0.9481,2120
+session trend,"(20, 8, 0.5, 'long')",all,-1.38,-4.07,1.0,2190
+session trend,"(20, 8, 0.5, 'long')",indexes,-0.1,-0.28,0.6091,2136
+session trend,"(20, 8, 0.5, 'long')",metals,-0.62,-1.82,0.9657,2182
+session trend,"(20, 8, 0.5, 'long')",energy,-1.06,-3.12,0.9991,2186
+session trend,"(20, 8, 0.5, 'long')",currencies,-0.53,-0.93,0.8247,777
+session trend,"(20, 8, 0.5, 'long')",bonds,-0.68,-1.99,0.9765,2152
+session trend,"(20, 8, 0.5, 'long')",grains,-1.15,-3.33,0.9996,2120
+session trend,"(20, 8, 1.0, 'both')",all,-0.81,-2.4,0.9918,2190
+session trend,"(20, 8, 1.0, 'both')",indexes,-0.04,-0.12,0.5481,2136
+session trend,"(20, 8, 1.0, 'both')",metals,0.26,0.77,0.2221,2182
+session trend,"(20, 8, 1.0, 'both')",energy,-1.09,-3.21,0.9993,2186
+session trend,"(20, 8, 1.0, 'both')",currencies,-0.82,-1.44,0.9254,777
+session trend,"(20, 8, 1.0, 'both')",bonds,-0.95,-2.79,0.9973,2152
+session trend,"(20, 8, 1.0, 'both')",grains,-0.44,-1.26,0.8969,2120
+session trend,"(20, 8, 1.0, 'long')",all,-0.94,-2.76,0.9971,2190
+session trend,"(20, 8, 1.0, 'long')",indexes,0.21,0.62,0.2681,2136
+session trend,"(20, 8, 1.0, 'long')",metals,-0.24,-0.71,0.7624,2182
+session trend,"(20, 8, 1.0, 'long')",energy,-1.02,-3.0,0.9986,2186
+session trend,"(20, 8, 1.0, 'long')",currencies,-0.29,-0.5,0.6921,777
+session trend,"(20, 8, 1.0, 'long')",bonds,-0.55,-1.62,0.947,2152
+session trend,"(20, 8, 1.0, 'long')",grains,-1.05,-3.05,0.9988,2120
+session trend,"(20, 14, None, 'both')",all,-0.91,-2.68,0.9963,2190
+session trend,"(20, 14, None, 'both')",indexes,-0.01,-0.03,0.5101,2136
+session trend,"(20, 14, None, 'both')",metals,0.19,0.55,0.2921,2182
+session trend,"(20, 14, None, 'both')",energy,-1.17,-3.46,0.9997,2186
+session trend,"(20, 14, None, 'both')",currencies,-1.61,-2.84,0.9977,777
+session trend,"(20, 14, None, 'both')",bonds,-1.11,-3.23,0.9994,2152
+session trend,"(20, 14, None, 'both')",grains,-0.29,-0.86,0.8039,2120
+session trend,"(20, 14, None, 'long')",all,-0.63,-1.84,0.9673,2190
+session trend,"(20, 14, None, 'long')",indexes,0.2,0.58,0.2818,2136
+session trend,"(20, 14, None, 'long')",metals,0.08,0.25,0.4027,2182
+session trend,"(20, 14, None, 'long')",energy,-0.96,-2.83,0.9977,2186
+session trend,"(20, 14, None, 'long')",currencies,-0.5,-0.88,0.8093,777
+session trend,"(20, 14, None, 'long')",bonds,-0.56,-1.64,0.9494,2152
+session trend,"(20, 14, None, 'long')",grains,-0.67,-1.94,0.9736,2120
+session trend,"(20, 14, 0.5, 'both')",all,-0.78,-2.29,0.9891,2190
+session trend,"(20, 14, 0.5, 'both')",indexes,0.21,0.63,0.2658,2136
+session trend,"(20, 14, 0.5, 'both')",metals,0.33,0.96,0.1688,2182
+session trend,"(20, 14, 0.5, 'both')",energy,-1.41,-4.14,1.0,2186
+session trend,"(20, 14, 0.5, 'both')",currencies,-1.48,-2.6,0.9954,777
+session trend,"(20, 14, 0.5, 'both')",bonds,-1.27,-3.7,0.9999,2152
+session trend,"(20, 14, 0.5, 'both')",grains,-0.15,-0.44,0.6713,2120
+session trend,"(20, 14, 0.5, 'long')",all,-0.63,-1.84,0.9673,2190
+session trend,"(20, 14, 0.5, 'long')",indexes,0.17,0.5,0.31,2136
+session trend,"(20, 14, 0.5, 'long')",metals,0.15,0.44,0.3298,2182
+session trend,"(20, 14, 0.5, 'long')",energy,-1.02,-2.99,0.9986,2186
+session trend,"(20, 14, 0.5, 'long')",currencies,-0.49,-0.87,0.8073,777
+session trend,"(20, 14, 0.5, 'long')",bonds,-0.59,-1.71,0.9565,2152
+session trend,"(20, 14, 0.5, 'long')",grains,-0.62,-1.79,0.9636,2120
+session trend,"(20, 14, 1.0, 'both')",all,-0.9,-2.67,0.9962,2190
+session trend,"(20, 14, 1.0, 'both')",indexes,-0.01,-0.02,0.508,2136
+session trend,"(20, 14, 1.0, 'both')",metals,0.25,0.74,0.2291,2182
+session trend,"(20, 14, 1.0, 'both')",energy,-1.28,-3.76,0.9999,2186
+session trend,"(20, 14, 1.0, 'both')",currencies,-1.61,-2.83,0.9977,777
+session trend,"(20, 14, 1.0, 'both')",bonds,-1.16,-3.38,0.9996,2152
+session trend,"(20, 14, 1.0, 'both')",grains,-0.22,-0.64,0.7373,2120
+session trend,"(20, 14, 1.0, 'long')",all,-0.65,-1.93,0.9729,2190
+session trend,"(20, 14, 1.0, 'long')",indexes,0.14,0.4,0.3453,2136
+session trend,"(20, 14, 1.0, 'long')",metals,0.12,0.35,0.3624,2182
+session trend,"(20, 14, 1.0, 'long')",energy,-0.96,-2.82,0.9976,2186
+session trend,"(20, 14, 1.0, 'long')",currencies,-0.5,-0.88,0.8115,777
+session trend,"(20, 14, 1.0, 'long')",bonds,-0.61,-1.78,0.9625,2152
+session trend,"(20, 14, 1.0, 'long')",grains,-0.6,-1.73,0.9578,2120
+session trend,"(60, -1, None, 'both')",all,-0.69,-2.04,0.9795,2190
+session trend,"(60, -1, None, 'both')",indexes,0.1,0.29,0.385,2136
+session trend,"(60, -1, None, 'both')",metals,0.25,0.74,0.2308,2182
+session trend,"(60, -1, None, 'both')",energy,-0.31,-0.91,0.8192,2186
+session trend,"(60, -1, None, 'both')",currencies,-0.41,-0.72,0.7635,777
+session trend,"(60, -1, None, 'both')",bonds,-0.85,-2.48,0.9933,2152
+session trend,"(60, -1, None, 'both')",grains,-1.29,-3.73,0.9999,2120
+session trend,"(60, -1, None, 'long')",all,-0.23,-0.68,0.7529,2190
+session trend,"(60, -1, None, 'long')",indexes,0.53,1.55,0.06,2136
+session trend,"(60, -1, None, 'long')",metals,-0.16,-0.48,0.6852,2182
+session trend,"(60, -1, None, 'long')",energy,-0.52,-1.54,0.9378,2186
+session trend,"(60, -1, None, 'long')",currencies,0.01,0.01,0.4952,777
+session trend,"(60, -1, None, 'long')",bonds,-0.36,-1.06,0.8549,2152
+session trend,"(60, -1, None, 'long')",grains,-0.71,-2.07,0.9806,2120
+session trend,"(60, -1, 0.5, 'both')",all,-0.76,-2.24,0.9876,2190
+session trend,"(60, -1, 0.5, 'both')",indexes,0.32,0.94,0.1749,2136
+session trend,"(60, -1, 0.5, 'both')",metals,0.14,0.41,0.3423,2182
+session trend,"(60, -1, 0.5, 'both')",energy,-0.38,-1.13,0.8708,2186
+session trend,"(60, -1, 0.5, 'both')",currencies,-0.55,-0.97,0.8331,777
+session trend,"(60, -1, 0.5, 'both')",bonds,-1.1,-3.22,0.9994,2152
+session trend,"(60, -1, 0.5, 'both')",grains,-1.38,-4.0,1.0,2120
+session trend,"(60, -1, 0.5, 'long')",all,-0.22,-0.65,0.7415,2190
+session trend,"(60, -1, 0.5, 'long')",indexes,0.66,1.93,0.027,2136
+session trend,"(60, -1, 0.5, 'long')",metals,-0.42,-1.25,0.8936,2182
+session trend,"(60, -1, 0.5, 'long')",energy,-0.61,-1.78,0.9628,2186
+session trend,"(60, -1, 0.5, 'long')",currencies,-0.05,-0.08,0.5321,777
+session trend,"(60, -1, 0.5, 'long')",bonds,-0.35,-1.02,0.8462,2152
+session trend,"(60, -1, 0.5, 'long')",grains,-0.51,-1.47,0.9289,2120
+session trend,"(60, -1, 1.0, 'both')",all,-0.57,-1.67,0.9527,2190
+session trend,"(60, -1, 1.0, 'both')",indexes,0.29,0.85,0.1975,2136
+session trend,"(60, -1, 1.0, 'both')",metals,0.24,0.7,0.2414,2182
+session trend,"(60, -1, 1.0, 'both')",energy,-0.26,-0.75,0.774,2186
+session trend,"(60, -1, 1.0, 'both')",currencies,-0.44,-0.78,0.7821,777
+session trend,"(60, -1, 1.0, 'both')",bonds,-0.91,-2.66,0.9961,2152
+session trend,"(60, -1, 1.0, 'both')",grains,-1.17,-3.39,0.9996,2120
+session trend,"(60, -1, 1.0, 'long')",all,-0.04,-0.12,0.5465,2190
+session trend,"(60, -1, 1.0, 'long')",indexes,0.7,2.05,0.0204,2136
+session trend,"(60, -1, 1.0, 'long')",metals,-0.2,-0.59,0.721,2182
+session trend,"(60, -1, 1.0, 'long')",energy,-0.37,-1.09,0.863,2186
+session trend,"(60, -1, 1.0, 'long')",currencies,0.02,0.04,0.484,777
+session trend,"(60, -1, 1.0, 'long')",bonds,-0.27,-0.79,0.7844,2152
+session trend,"(60, -1, 1.0, 'long')",grains,-0.55,-1.61,0.9461,2120
+session trend,"(60, 8, None, 'both')",all,-1.09,-3.21,0.9993,2190
+session trend,"(60, 8, None, 'both')",indexes,-0.05,-0.15,0.5587,2136
+session trend,"(60, 8, None, 'both')",metals,-0.03,-0.09,0.5374,2182
+session trend,"(60, 8, None, 'both')",energy,-0.48,-1.42,0.9218,2186
+session trend,"(60, 8, None, 'both')",currencies,-0.47,-0.82,0.7931,777
+session trend,"(60, 8, None, 'both')",bonds,-1.29,-3.77,0.9999,2152
+session trend,"(60, 8, None, 'both')",grains,-1.15,-3.33,0.9996,2120
+session trend,"(60, 8, None, 'long')",all,-1.05,-3.1,0.999,2190
+session trend,"(60, 8, None, 'long')",indexes,0.2,0.58,0.281,2136
+session trend,"(60, 8, None, 'long')",metals,-0.41,-1.21,0.8871,2182
+session trend,"(60, 8, None, 'long')",energy,-0.63,-1.85,0.9675,2186
+session trend,"(60, 8, None, 'long')",currencies,-0.06,-0.1,0.5386,777
+session trend,"(60, 8, None, 'long')",bonds,-0.88,-2.58,0.9951,2152
+session trend,"(60, 8, None, 'long')",grains,-1.56,-4.52,1.0,2120
+session trend,"(60, 8, 0.5, 'both')",all,-1.26,-3.71,0.9999,2190
+session trend,"(60, 8, 0.5, 'both')",indexes,-0.18,-0.51,0.6966,2136
+session trend,"(60, 8, 0.5, 'both')",metals,-0.2,-0.58,0.7199,2182
+session trend,"(60, 8, 0.5, 'both')",energy,-0.44,-1.3,0.9037,2186
+session trend,"(60, 8, 0.5, 'both')",currencies,-0.71,-1.25,0.8944,777
+session trend,"(60, 8, 0.5, 'both')",bonds,-1.37,-4.01,1.0,2152
+session trend,"(60, 8, 0.5, 'both')",grains,-1.15,-3.34,0.9996,2120
+session trend,"(60, 8, 0.5, 'long')",all,-1.32,-3.88,0.9999,2190
+session trend,"(60, 8, 0.5, 'long')",indexes,0.04,0.11,0.4553,2136
+session trend,"(60, 8, 0.5, 'long')",metals,-0.67,-1.97,0.9757,2182
+session trend,"(60, 8, 0.5, 'long')",energy,-0.72,-2.11,0.9825,2186
+session trend,"(60, 8, 0.5, 'long')",currencies,-0.26,-0.46,0.6761,777
+session trend,"(60, 8, 0.5, 'long')",bonds,-0.86,-2.5,0.9938,2152
+session trend,"(60, 8, 0.5, 'long')",grains,-1.57,-4.55,1.0,2120
+session trend,"(60, 8, 1.0, 'both')",all,-1.02,-3.02,0.9987,2190
+session trend,"(60, 8, 1.0, 'both')",indexes,0.06,0.19,0.4253,2136
+session trend,"(60, 8, 1.0, 'both')",metals,0.06,0.17,0.4315,2182
+session trend,"(60, 8, 1.0, 'both')",energy,-0.47,-1.38,0.9162,2186
+session trend,"(60, 8, 1.0, 'both')",currencies,-0.54,-0.95,0.8283,777
+session trend,"(60, 8, 1.0, 'both')",bonds,-1.35,-3.95,1.0,2152
+session trend,"(60, 8, 1.0, 'both')",grains,-1.11,-3.22,0.9993,2120
+session trend,"(60, 8, 1.0, 'long')",all,-0.99,-2.91,0.9982,2190
+session trend,"(60, 8, 1.0, 'long')",indexes,0.33,0.97,0.1665,2136
+session trend,"(60, 8, 1.0, 'long')",metals,-0.38,-1.12,0.8686,2182
+session trend,"(60, 8, 1.0, 'long')",energy,-0.56,-1.65,0.9507,2186
+session trend,"(60, 8, 1.0, 'long')",currencies,-0.09,-0.17,0.5661,777
+session trend,"(60, 8, 1.0, 'long')",bonds,-0.89,-2.59,0.9952,2152
+session trend,"(60, 8, 1.0, 'long')",grains,-1.54,-4.47,1.0,2120
+session trend,"(60, 14, None, 'both')",all,-1.4,-4.14,1.0,2190
+session trend,"(60, 14, None, 'both')",indexes,-0.18,-0.51,0.6951,2136
+session trend,"(60, 14, None, 'both')",metals,-0.17,-0.51,0.6934,2182
+session trend,"(60, 14, None, 'both')",energy,-0.87,-2.58,0.995,2186
+session trend,"(60, 14, None, 'both')",currencies,-1.03,-1.8,0.9642,777
+session trend,"(60, 14, None, 'both')",bonds,-1.58,-4.6,1.0,2152
+session trend,"(60, 14, None, 'both')",grains,-0.98,-2.83,0.9977,2120
+session trend,"(60, 14, None, 'long')",all,-0.95,-2.81,0.9975,2190
+session trend,"(60, 14, None, 'long')",indexes,0.03,0.08,0.4662,2136
+session trend,"(60, 14, None, 'long')",metals,-0.16,-0.48,0.6827,2182
+session trend,"(60, 14, None, 'long')",energy,-0.73,-2.16,0.9848,2186
+session trend,"(60, 14, None, 'long')",currencies,-0.24,-0.41,0.6605,777
+session trend,"(60, 14, None, 'long')",bonds,-0.97,-2.83,0.9977,2152
+session trend,"(60, 14, None, 'long')",grains,-1.09,-3.15,0.9992,2120
+session trend,"(60, 14, 0.5, 'both')",all,-1.26,-3.71,0.9999,2190
+session trend,"(60, 14, 0.5, 'both')",indexes,-0.01,-0.03,0.5102,2136
+session trend,"(60, 14, 0.5, 'both')",metals,-0.07,-0.19,0.5772,2182
+session trend,"(60, 14, 0.5, 'both')",energy,-1.08,-3.17,0.9993,2186
+session trend,"(60, 14, 0.5, 'both')",currencies,-0.97,-1.7,0.9558,777
+session trend,"(60, 14, 0.5, 'both')",bonds,-1.49,-4.36,1.0,2152
+session trend,"(60, 14, 0.5, 'both')",grains,-0.8,-2.32,0.9898,2120
+session trend,"(60, 14, 0.5, 'long')",all,-0.77,-2.28,0.9886,2190
+session trend,"(60, 14, 0.5, 'long')",indexes,0.09,0.25,0.4003,2136
+session trend,"(60, 14, 0.5, 'long')",metals,0.0,0.0,0.4988,2182
+session trend,"(60, 14, 0.5, 'long')",energy,-0.76,-2.24,0.9876,2186
+session trend,"(60, 14, 0.5, 'long')",currencies,-0.2,-0.35,0.6354,777
+session trend,"(60, 14, 0.5, 'long')",bonds,-0.82,-2.4,0.9917,2152
+session trend,"(60, 14, 0.5, 'long')",grains,-0.84,-2.44,0.9927,2120
+session trend,"(60, 14, 1.0, 'both')",all,-1.36,-4.0,1.0,2190
+session trend,"(60, 14, 1.0, 'both')",indexes,-0.05,-0.16,0.5622,2136
+session trend,"(60, 14, 1.0, 'both')",metals,-0.15,-0.44,0.6716,2182
+session trend,"(60, 14, 1.0, 'both')",energy,-0.97,-2.85,0.9978,2186
+session trend,"(60, 14, 1.0, 'both')",currencies,-1.11,-1.94,0.9739,777
+session trend,"(60, 14, 1.0, 'both')",bonds,-1.61,-4.71,1.0,2152
+session trend,"(60, 14, 1.0, 'both')",grains,-0.89,-2.59,0.9953,2120
+session trend,"(60, 14, 1.0, 'long')",all,-0.92,-2.7,0.9966,2190
+session trend,"(60, 14, 1.0, 'long')",indexes,0.11,0.31,0.3784,2136
+session trend,"(60, 14, 1.0, 'long')",metals,-0.16,-0.46,0.6762,2182
+session trend,"(60, 14, 1.0, 'long')",energy,-0.75,-2.2,0.9861,2186
+session trend,"(60, 14, 1.0, 'long')",currencies,-0.25,-0.45,0.6721,777
+session trend,"(60, 14, 1.0, 'long')",bonds,-1.01,-2.94,0.9984,2152
+session trend,"(60, 14, 1.0, 'long')",grains,-0.99,-2.89,0.998,2120
+session trend,"(120, -1, None, 'both')",all,-0.7,-2.07,0.9809,2190
+session trend,"(120, -1, None, 'both')",indexes,0.48,1.4,0.0807,2136
+session trend,"(120, -1, None, 'both')",metals,-0.1,-0.29,0.6132,2182
+session trend,"(120, -1, None, 'both')",energy,-0.5,-1.46,0.928,2186
+session trend,"(120, -1, None, 'both')",currencies,-0.47,-0.83,0.7968,777
+session trend,"(120, -1, None, 'both')",bonds,-0.65,-1.91,0.9719,2152
+session trend,"(120, -1, None, 'both')",grains,-1.54,-4.48,1.0,2120
+session trend,"(120, -1, None, 'long')",all,-0.32,-0.94,0.8276,2190
+session trend,"(120, -1, None, 'long')",indexes,0.64,1.87,0.031,2136
+session trend,"(120, -1, None, 'long')",metals,-0.52,-1.53,0.9368,2182
+session trend,"(120, -1, None, 'long')",energy,-0.66,-1.96,0.9748,2186
+session trend,"(120, -1, None, 'long')",currencies,-0.22,-0.38,0.6484,777
+session trend,"(120, -1, None, 'long')",bonds,-0.23,-0.67,0.7479,2152
+session trend,"(120, -1, None, 'long')",grains,-0.97,-2.83,0.9976,2120
+session trend,"(120, -1, 0.5, 'both')",all,-0.69,-2.04,0.9794,2190
+session trend,"(120, -1, 0.5, 'both')",indexes,0.72,2.09,0.0183,2136
+session trend,"(120, -1, 0.5, 'both')",metals,0.05,0.14,0.4455,2182
+session trend,"(120, -1, 0.5, 'both')",energy,-0.64,-1.89,0.9708,2186
+session trend,"(120, -1, 0.5, 'both')",currencies,-0.45,-0.78,0.7828,777
+session trend,"(120, -1, 0.5, 'both')",bonds,-0.95,-2.79,0.9973,2152
+session trend,"(120, -1, 0.5, 'both')",grains,-1.66,-4.81,1.0,2120
+session trend,"(120, -1, 0.5, 'long')",all,-0.15,-0.43,0.6668,2190
+session trend,"(120, -1, 0.5, 'long')",indexes,0.85,2.47,0.0068,2136
+session trend,"(120, -1, 0.5, 'long')",metals,-0.42,-1.22,0.8891,2182
+session trend,"(120, -1, 0.5, 'long')",energy,-0.7,-2.07,0.9809,2186
+session trend,"(120, -1, 0.5, 'long')",currencies,-0.07,-0.12,0.5492,777
+session trend,"(120, -1, 0.5, 'long')",bonds,-0.25,-0.74,0.7715,2152
+session trend,"(120, -1, 0.5, 'long')",grains,-0.87,-2.51,0.994,2120
+session trend,"(120, -1, 1.0, 'both')",all,-0.55,-1.62,0.9469,2190
+session trend,"(120, -1, 1.0, 'both')",indexes,0.61,1.77,0.0384,2136
+session trend,"(120, -1, 1.0, 'both')",metals,-0.09,-0.25,0.6004,2182
+session trend,"(120, -1, 1.0, 'both')",energy,-0.42,-1.23,0.8912,2186
+session trend,"(120, -1, 1.0, 'both')",currencies,-0.42,-0.73,0.7688,777
+session trend,"(120, -1, 1.0, 'both')",bonds,-0.64,-1.86,0.9683,2152
+session trend,"(120, -1, 1.0, 'both')",grains,-1.41,-4.08,1.0,2120
+session trend,"(120, -1, 1.0, 'long')",all,-0.12,-0.35,0.6363,2190
+session trend,"(120, -1, 1.0, 'long')",indexes,0.75,2.19,0.0143,2136
+session trend,"(120, -1, 1.0, 'long')",metals,-0.51,-1.51,0.9346,2182
+session trend,"(120, -1, 1.0, 'long')",energy,-0.51,-1.49,0.9325,2186
+session trend,"(120, -1, 1.0, 'long')",currencies,-0.09,-0.17,0.5656,777
+session trend,"(120, -1, 1.0, 'long')",bonds,-0.1,-0.3,0.6161,2152
+session trend,"(120, -1, 1.0, 'long')",grains,-0.83,-2.41,0.992,2120
+session trend,"(120, 8, None, 'both')",all,-1.23,-3.63,0.9999,2190
+session trend,"(120, 8, None, 'both')",indexes,0.15,0.43,0.3346,2136
+session trend,"(120, 8, None, 'both')",metals,-0.53,-1.57,0.9412,2182
+session trend,"(120, 8, None, 'both')",energy,-0.75,-2.2,0.9861,2186
+session trend,"(120, 8, None, 'both')",currencies,-0.57,-1.0,0.8421,777
+session trend,"(120, 8, None, 'both')",bonds,-1.09,-3.17,0.9992,2152
+session trend,"(120, 8, None, 'both')",grains,-1.32,-3.83,0.9999,2120
+session trend,"(120, 8, None, 'long')",all,-1.2,-3.54,0.9998,2190
+session trend,"(120, 8, None, 'long')",indexes,0.23,0.66,0.2531,2136
+session trend,"(120, 8, None, 'long')",metals,-0.85,-2.49,0.9937,2182
+session trend,"(120, 8, None, 'long')",energy,-0.82,-2.43,0.9924,2186
+session trend,"(120, 8, None, 'long')",currencies,-0.28,-0.48,0.6856,777
+session trend,"(120, 8, None, 'long')",bonds,-0.7,-2.06,0.9802,2152
+session trend,"(120, 8, None, 'long')",grains,-1.82,-5.28,1.0,2120
+session trend,"(120, 8, 0.5, 'both')",all,-1.34,-3.95,1.0,2190
+session trend,"(120, 8, 0.5, 'both')",indexes,0.05,0.15,0.4394,2136
+session trend,"(120, 8, 0.5, 'both')",metals,-0.5,-1.48,0.9306,2182
+session trend,"(120, 8, 0.5, 'both')",energy,-0.66,-1.96,0.9749,2186
+session trend,"(120, 8, 0.5, 'both')",currencies,-0.58,-1.03,0.8477,777
+session trend,"(120, 8, 0.5, 'both')",bonds,-1.35,-3.94,1.0,2152
+session trend,"(120, 8, 0.5, 'both')",grains,-1.29,-3.75,0.9999,2120
+session trend,"(120, 8, 0.5, 'long')",all,-1.37,-4.05,1.0,2190
+session trend,"(120, 8, 0.5, 'long')",indexes,0.13,0.37,0.3551,2136
+session trend,"(120, 8, 0.5, 'long')",metals,-0.82,-2.42,0.9922,2182
+session trend,"(120, 8, 0.5, 'long')",energy,-0.8,-2.37,0.9911,2186
+session trend,"(120, 8, 0.5, 'long')",currencies,-0.27,-0.48,0.6845,777
+session trend,"(120, 8, 0.5, 'long')",bonds,-0.71,-2.07,0.9806,2152
+session trend,"(120, 8, 0.5, 'long')",grains,-1.96,-5.69,1.0,2120
+session trend,"(120, 8, 1.0, 'both')",all,-1.16,-3.43,0.9997,2190
+session trend,"(120, 8, 1.0, 'both')",indexes,0.2,0.59,0.2776,2136
+session trend,"(120, 8, 1.0, 'both')",metals,-0.4,-1.18,0.881,2182
+session trend,"(120, 8, 1.0, 'both')",energy,-0.69,-2.03,0.9791,2186
+session trend,"(120, 8, 1.0, 'both')",currencies,-0.62,-1.1,0.8635,777
+session trend,"(120, 8, 1.0, 'both')",bonds,-1.18,-3.45,0.9997,2152
+session trend,"(120, 8, 1.0, 'both')",grains,-1.26,-3.66,0.9999,2120
+session trend,"(120, 8, 1.0, 'long')",all,-1.15,-3.38,0.9996,2190
+session trend,"(120, 8, 1.0, 'long')",indexes,0.31,0.89,0.1868,2136
+session trend,"(120, 8, 1.0, 'long')",metals,-0.77,-2.26,0.9882,2182
+session trend,"(120, 8, 1.0, 'long')",energy,-0.74,-2.18,0.9852,2186
+session trend,"(120, 8, 1.0, 'long')",currencies,-0.25,-0.44,0.6684,777
+session trend,"(120, 8, 1.0, 'long')",bonds,-0.7,-2.04,0.9796,2152
+session trend,"(120, 8, 1.0, 'long')",grains,-1.84,-5.34,1.0,2120
+session trend,"(120, 14, None, 'both')",all,-1.54,-4.55,1.0,2190
+session trend,"(120, 14, None, 'both')",indexes,0.11,0.32,0.3757,2136
+session trend,"(120, 14, None, 'both')",metals,-0.72,-2.13,0.9833,2182
+session trend,"(120, 14, None, 'both')",energy,-0.74,-2.17,0.985,2186
+session trend,"(120, 14, None, 'both')",currencies,-1.28,-2.25,0.9878,777
+session trend,"(120, 14, None, 'both')",bonds,-1.17,-3.42,0.9997,2152
+session trend,"(120, 14, None, 'both')",grains,-1.45,-4.19,1.0,2120
+session trend,"(120, 14, None, 'long')",all,-1.09,-3.22,0.9994,2190
+session trend,"(120, 14, None, 'long')",indexes,0.13,0.39,0.3472,2136
+session trend,"(120, 14, None, 'long')",metals,-0.61,-1.79,0.9635,2182
+session trend,"(120, 14, None, 'long')",energy,-0.6,-1.78,0.9623,2186
+session trend,"(120, 14, None, 'long')",currencies,-0.66,-1.15,0.8752,777
+session trend,"(120, 14, None, 'long')",bonds,-0.69,-2.01,0.9775,2152
+session trend,"(120, 14, None, 'long')",grains,-1.57,-4.56,1.0,2120
+session trend,"(120, 14, 0.5, 'both')",all,-1.47,-4.33,1.0,2190
+session trend,"(120, 14, 0.5, 'both')",indexes,0.35,1.02,0.1528,2136
+session trend,"(120, 14, 0.5, 'both')",metals,-0.66,-1.96,0.9748,2182
+session trend,"(120, 14, 0.5, 'both')",energy,-0.99,-2.92,0.9983,2186
+session trend,"(120, 14, 0.5, 'both')",currencies,-1.2,-2.11,0.9824,777
+session trend,"(120, 14, 0.5, 'both')",bonds,-1.09,-3.18,0.9993,2152
+session trend,"(120, 14, 0.5, 'both')",grains,-1.42,-4.12,1.0,2120
+session trend,"(120, 14, 0.5, 'long')",all,-0.91,-2.67,0.9962,2190
+session trend,"(120, 14, 0.5, 'long')",indexes,0.36,1.04,0.1481,2136
+session trend,"(120, 14, 0.5, 'long')",metals,-0.5,-1.47,0.9291,2182
+session trend,"(120, 14, 0.5, 'long')",energy,-0.66,-1.93,0.9732,2186
+session trend,"(120, 14, 0.5, 'long')",currencies,-0.59,-1.04,0.8499,777
+session trend,"(120, 14, 0.5, 'long')",bonds,-0.53,-1.55,0.9395,2152
+session trend,"(120, 14, 0.5, 'long')",grains,-1.5,-4.34,1.0,2120
+session trend,"(120, 14, 1.0, 'both')",all,-1.47,-4.33,1.0,2190
+session trend,"(120, 14, 1.0, 'both')",indexes,0.18,0.53,0.2965,2136
+session trend,"(120, 14, 1.0, 'both')",metals,-0.67,-1.96,0.9751,2182
+session trend,"(120, 14, 1.0, 'both')",energy,-0.79,-2.32,0.9899,2186
+session trend,"(120, 14, 1.0, 'both')",currencies,-1.31,-2.29,0.9891,777
+session trend,"(120, 14, 1.0, 'both')",bonds,-1.17,-3.42,0.9997,2152
+session trend,"(120, 14, 1.0, 'both')",grains,-1.37,-3.98,1.0,2120
+session trend,"(120, 14, 1.0, 'long')",all,-1.04,-3.06,0.9989,2190
+session trend,"(120, 14, 1.0, 'long')",indexes,0.21,0.62,0.2671,2136
+session trend,"(120, 14, 1.0, 'long')",metals,-0.55,-1.63,0.9482,2182
+session trend,"(120, 14, 1.0, 'long')",energy,-0.61,-1.79,0.9634,2186
+session trend,"(120, 14, 1.0, 'long')",currencies,-0.66,-1.15,0.8757,777
+session trend,"(120, 14, 1.0, 'long')",bonds,-0.69,-2.02,0.9783,2152
+session trend,"(120, 14, 1.0, 'long')",grains,-1.54,-4.45,1.0,2120
+session trend,"(250, -1, None, 'both')",all,-0.76,-2.23,0.9873,2190
+session trend,"(250, -1, None, 'both')",indexes,0.31,0.9,0.1847,2136
+session trend,"(250, -1, None, 'both')",metals,0.09,0.27,0.3941,2182
+session trend,"(250, -1, None, 'both')",energy,0.05,0.16,0.4366,2186
+session trend,"(250, -1, None, 'both')",currencies,-1.03,-1.81,0.9647,777
+session trend,"(250, -1, None, 'both')",bonds,-0.84,-2.47,0.9932,2152
+session trend,"(250, -1, None, 'both')",grains,-1.46,-4.23,1.0,2120
+session trend,"(250, -1, None, 'long')",all,-0.42,-1.24,0.8926,2190
+session trend,"(250, -1, None, 'long')",indexes,0.44,1.28,0.0999,2136
+session trend,"(250, -1, None, 'long')",metals,-0.5,-1.46,0.9277,2182
+session trend,"(250, -1, None, 'long')",energy,-0.24,-0.72,0.7631,2186
+session trend,"(250, -1, None, 'long')",currencies,-0.45,-0.8,0.7872,777
+session trend,"(250, -1, None, 'long')",bonds,-0.37,-1.08,0.8608,2152
+session trend,"(250, -1, None, 'long')",grains,-1.02,-2.95,0.9984,2120
+session trend,"(250, -1, 0.5, 'both')",all,-0.77,-2.26,0.9882,2190
+session trend,"(250, -1, 0.5, 'both')",indexes,0.59,1.72,0.0428,2136
+session trend,"(250, -1, 0.5, 'both')",metals,0.17,0.5,0.3098,2182
+session trend,"(250, -1, 0.5, 'both')",energy,-0.01,-0.04,0.5142,2186
+session trend,"(250, -1, 0.5, 'both')",currencies,-1.15,-2.02,0.9781,777
+session trend,"(250, -1, 0.5, 'both')",bonds,-1.05,-3.08,0.999,2152
+session trend,"(250, -1, 0.5, 'both')",grains,-1.69,-4.9,1.0,2120
+session trend,"(250, -1, 0.5, 'long')",all,-0.35,-1.02,0.8459,2190
+session trend,"(250, -1, 0.5, 'long')",indexes,0.72,2.09,0.0181,2136
+session trend,"(250, -1, 0.5, 'long')",metals,-0.6,-1.75,0.9601,2182
+session trend,"(250, -1, 0.5, 'long')",energy,-0.3,-0.88,0.811,2186
+session trend,"(250, -1, 0.5, 'long')",currencies,-0.62,-1.09,0.8625,777
+session trend,"(250, -1, 0.5, 'long')",bonds,-0.44,-1.29,0.901,2152
+session trend,"(250, -1, 0.5, 'long')",grains,-1.0,-2.9,0.9981,2120
+session trend,"(250, -1, 1.0, 'both')",all,-0.59,-1.75,0.9601,2190
+session trend,"(250, -1, 1.0, 'both')",indexes,0.44,1.28,0.0997,2136
+session trend,"(250, -1, 1.0, 'both')",metals,0.13,0.38,0.3519,2182
+session trend,"(250, -1, 1.0, 'both')",energy,0.13,0.37,0.355,2186
+session trend,"(250, -1, 1.0, 'both')",currencies,-1.02,-1.78,0.9627,777
+session trend,"(250, -1, 1.0, 'both')",bonds,-0.81,-2.38,0.9914,2152
+session trend,"(250, -1, 1.0, 'both')",grains,-1.36,-3.96,1.0,2120
+session trend,"(250, -1, 1.0, 'long')",all,-0.22,-0.63,0.7369,2190
+session trend,"(250, -1, 1.0, 'long')",indexes,0.57,1.67,0.0478,2136
+session trend,"(250, -1, 1.0, 'long')",metals,-0.45,-1.31,0.9048,2182
+session trend,"(250, -1, 1.0, 'long')",energy,-0.12,-0.34,0.6327,2186
+session trend,"(250, -1, 1.0, 'long')",currencies,-0.45,-0.79,0.7854,777
+session trend,"(250, -1, 1.0, 'long')",bonds,-0.24,-0.7,0.7565,2152
+session trend,"(250, -1, 1.0, 'long')",grains,-0.93,-2.7,0.9965,2120
+session trend,"(250, 8, None, 'both')",all,-1.23,-3.63,0.9999,2190
+session trend,"(250, 8, None, 'both')",indexes,-0.03,-0.08,0.5332,2136
+session trend,"(250, 8, None, 'both')",metals,-0.35,-1.04,0.8515,2182
+session trend,"(250, 8, None, 'both')",energy,-0.29,-0.85,0.8012,2186
+session trend,"(250, 8, None, 'both')",currencies,-1.26,-2.21,0.9864,777
+session trend,"(250, 8, None, 'both')",bonds,-1.34,-3.91,1.0,2152
+session trend,"(250, 8, None, 'both')",grains,-0.87,-2.51,0.994,2120
+session trend,"(250, 8, None, 'long')",all,-1.26,-3.73,0.9999,2190
+session trend,"(250, 8, None, 'long')",indexes,0.06,0.17,0.4334,2136
+session trend,"(250, 8, None, 'long')",metals,-0.8,-2.36,0.9907,2182
+session trend,"(250, 8, None, 'long')",energy,-0.47,-1.38,0.9166,2186
+session trend,"(250, 8, None, 'long')",currencies,-0.66,-1.16,0.8779,777
+session trend,"(250, 8, None, 'long')",bonds,-0.9,-2.62,0.9957,2152
+session trend,"(250, 8, None, 'long')",grains,-1.67,-4.83,1.0,2120
+session trend,"(250, 8, 0.5, 'both')",all,-1.35,-3.98,1.0,2190
+session trend,"(250, 8, 0.5, 'both')",indexes,-0.12,-0.35,0.6356,2136
+session trend,"(250, 8, 0.5, 'both')",metals,-0.32,-0.95,0.828,2182
+session trend,"(250, 8, 0.5, 'both')",energy,-0.2,-0.6,0.7241,2186
+session trend,"(250, 8, 0.5, 'both')",currencies,-1.46,-2.56,0.9947,777
+session trend,"(250, 8, 0.5, 'both')",bonds,-1.49,-4.37,1.0,2152
+session trend,"(250, 8, 0.5, 'both')",grains,-0.98,-2.84,0.9977,2120
+session trend,"(250, 8, 0.5, 'long')",all,-1.6,-4.71,1.0,2190
+session trend,"(250, 8, 0.5, 'long')",indexes,0.02,0.05,0.4789,2136
+session trend,"(250, 8, 0.5, 'long')",metals,-0.92,-2.7,0.9966,2182
+session trend,"(250, 8, 0.5, 'long')",energy,-0.49,-1.45,0.9261,2186
+session trend,"(250, 8, 0.5, 'long')",currencies,-0.87,-1.52,0.9362,777
+session trend,"(250, 8, 0.5, 'long')",bonds,-0.92,-2.69,0.9964,2152
+session trend,"(250, 8, 0.5, 'long')",grains,-2.17,-6.29,1.0,2120
+session trend,"(250, 8, 1.0, 'both')",all,-1.17,-3.45,0.9997,2190
+session trend,"(250, 8, 1.0, 'both')",indexes,0.0,0.01,0.496,2136
+session trend,"(250, 8, 1.0, 'both')",metals,-0.18,-0.52,0.6968,2182
+session trend,"(250, 8, 1.0, 'both')",energy,-0.3,-0.88,0.8097,2186
+session trend,"(250, 8, 1.0, 'both')",currencies,-1.38,-2.43,0.9924,777
+session trend,"(250, 8, 1.0, 'both')",bonds,-1.39,-4.07,1.0,2152
+session trend,"(250, 8, 1.0, 'both')",grains,-0.81,-2.36,0.9908,2120
+session trend,"(250, 8, 1.0, 'long')",all,-1.22,-3.59,0.9998,2190
+session trend,"(250, 8, 1.0, 'long')",indexes,0.11,0.33,0.371,2136
+session trend,"(250, 8, 1.0, 'long')",metals,-0.64,-1.89,0.9704,2182
+session trend,"(250, 8, 1.0, 'long')",energy,-0.49,-1.43,0.9239,2186
+session trend,"(250, 8, 1.0, 'long')",currencies,-0.66,-1.17,0.8782,777
+session trend,"(250, 8, 1.0, 'long')",bonds,-0.88,-2.56,0.9948,2152
+session trend,"(250, 8, 1.0, 'long')",grains,-1.72,-4.98,1.0,2120
+session trend,"(250, 14, None, 'both')",all,-1.67,-4.92,1.0,2190
+session trend,"(250, 14, None, 'both')",indexes,-0.08,-0.23,0.5927,2136
+session trend,"(250, 14, None, 'both')",metals,-0.58,-1.72,0.9573,2182
+session trend,"(250, 14, None, 'both')",energy,-0.61,-1.8,0.9639,2186
+session trend,"(250, 14, None, 'both')",currencies,-1.17,-2.05,0.98,777
+session trend,"(250, 14, None, 'both')",bonds,-1.65,-4.81,1.0,2152
+session trend,"(250, 14, None, 'both')",grains,-1.2,-3.48,0.9997,2120
+session trend,"(250, 14, None, 'long')",all,-1.2,-3.53,0.9998,2190
+session trend,"(250, 14, None, 'long')",indexes,-0.02,-0.05,0.5214,2136
+session trend,"(250, 14, None, 'long')",metals,-0.59,-1.73,0.9583,2182
+session trend,"(250, 14, None, 'long')",energy,-0.54,-1.58,0.943,2186
+session trend,"(250, 14, None, 'long')",currencies,-0.44,-0.77,0.7784,777
+session trend,"(250, 14, None, 'long')",bonds,-1.0,-2.91,0.9982,2152
+session trend,"(250, 14, None, 'long')",grains,-1.53,-4.45,1.0,2120
+session trend,"(250, 14, 0.5, 'both')",all,-1.56,-4.59,1.0,2190
+session trend,"(250, 14, 0.5, 'both')",indexes,0.07,0.21,0.4162,2136
+session trend,"(250, 14, 0.5, 'both')",metals,-0.38,-1.11,0.8672,2182
+session trend,"(250, 14, 0.5, 'both')",energy,-0.91,-2.68,0.9963,2186
+session trend,"(250, 14, 0.5, 'both')",currencies,-1.07,-1.87,0.9696,777
+session trend,"(250, 14, 0.5, 'both')",bonds,-1.53,-4.46,1.0,2152
+session trend,"(250, 14, 0.5, 'both')",grains,-1.17,-3.38,0.9996,2120
+session trend,"(250, 14, 0.5, 'long')",all,-1.1,-3.26,0.9994,2190
+session trend,"(250, 14, 0.5, 'long')",indexes,0.12,0.34,0.368,2136
+session trend,"(250, 14, 0.5, 'long')",metals,-0.44,-1.29,0.901,2182
+session trend,"(250, 14, 0.5, 'long')",energy,-0.71,-2.11,0.9824,2186
+session trend,"(250, 14, 0.5, 'long')",currencies,-0.38,-0.68,0.7502,777
+session trend,"(250, 14, 0.5, 'long')",bonds,-0.87,-2.54,0.9944,2152
+session trend,"(250, 14, 0.5, 'long')",grains,-1.61,-4.68,1.0,2120
+session trend,"(250, 14, 1.0, 'both')",all,-1.65,-4.85,1.0,2190
+session trend,"(250, 14, 1.0, 'both')",indexes,-0.03,-0.08,0.5315,2136
+session trend,"(250, 14, 1.0, 'both')",metals,-0.49,-1.43,0.924,2182
+session trend,"(250, 14, 1.0, 'both')",energy,-0.71,-2.1,0.982,2186
+session trend,"(250, 14, 1.0, 'both')",currencies,-1.22,-2.14,0.9839,777
+session trend,"(250, 14, 1.0, 'both')",bonds,-1.65,-4.83,1.0,2152
+session trend,"(250, 14, 1.0, 'both')",grains,-1.17,-3.39,0.9997,2120
+session trend,"(250, 14, 1.0, 'long')",all,-1.17,-3.45,0.9997,2190
+session trend,"(250, 14, 1.0, 'long')",indexes,0.04,0.13,0.4484,2136
+session trend,"(250, 14, 1.0, 'long')",metals,-0.45,-1.31,0.9053,2182
+session trend,"(250, 14, 1.0, 'long')",energy,-0.63,-1.85,0.9681,2186
+session trend,"(250, 14, 1.0, 'long')",currencies,-0.43,-0.75,0.7723,777
+session trend,"(250, 14, 1.0, 'long')",bonds,-0.98,-2.86,0.9979,2152
+session trend,"(250, 14, 1.0, 'long')",grains,-1.61,-4.68,1.0,2120
+breakout,"(1, 0.5, 1.0, False)",all,-2.34,-6.9,1.0,2190
+breakout,"(1, 0.5, 1.0, False)",indexes,0.14,0.4,0.3455,2136
+breakout,"(1, 0.5, 1.0, False)",metals,-0.18,-0.52,0.6972,2182
+breakout,"(1, 0.5, 1.0, False)",energy,-1.02,-3.02,0.9987,2186
+breakout,"(1, 0.5, 1.0, False)",currencies,-3.37,-5.91,1.0,777
+breakout,"(1, 0.5, 1.0, False)",bonds,-2.32,-6.78,1.0,2152
+breakout,"(1, 0.5, 1.0, False)",grains,-2.49,-7.22,1.0,2120
+breakout,"(1, 0.5, 1.0, True)",all,-1.15,-3.39,0.9997,2190
+breakout,"(1, 0.5, 1.0, True)",indexes,0.55,1.6,0.0553,2136
+breakout,"(1, 0.5, 1.0, True)",metals,0.35,1.03,0.1526,2182
+breakout,"(1, 0.5, 1.0, True)",energy,-0.49,-1.43,0.9237,2186
+breakout,"(1, 0.5, 1.0, True)",currencies,-1.92,-3.38,0.9996,777
+breakout,"(1, 0.5, 1.0, True)",bonds,-1.58,-4.63,1.0,2152
+breakout,"(1, 0.5, 1.0, True)",grains,-1.7,-4.94,1.0,2120
+breakout,"(1, 0.5, 2.0, False)",all,-1.68,-4.96,1.0,2190
+breakout,"(1, 0.5, 2.0, False)",indexes,0.38,1.12,0.1322,2136
+breakout,"(1, 0.5, 2.0, False)",metals,-0.1,-0.3,0.6195,2182
+breakout,"(1, 0.5, 2.0, False)",energy,-0.69,-2.04,0.9796,2186
+breakout,"(1, 0.5, 2.0, False)",currencies,-2.78,-4.89,1.0,777
+breakout,"(1, 0.5, 2.0, False)",bonds,-2.17,-6.34,1.0,2152
+breakout,"(1, 0.5, 2.0, False)",grains,-1.83,-5.3,1.0,2120
+breakout,"(1, 0.5, 2.0, True)",all,-0.68,-2.0,0.9774,2190
+breakout,"(1, 0.5, 2.0, True)",indexes,0.78,2.27,0.0115,2136
+breakout,"(1, 0.5, 2.0, True)",metals,0.27,0.79,0.2153,2182
+breakout,"(1, 0.5, 2.0, True)",energy,-0.15,-0.43,0.6654,2186
+breakout,"(1, 0.5, 2.0, True)",currencies,-2.02,-3.55,0.9998,777
+breakout,"(1, 0.5, 2.0, True)",bonds,-1.43,-4.19,1.0,2152
+breakout,"(1, 0.5, 2.0, True)",grains,-1.24,-3.61,0.9998,2120
+breakout,"(1, 0.5, None, False)",all,-1.53,-4.5,1.0,2190
+breakout,"(1, 0.5, None, False)",indexes,0.42,1.23,0.1098,2136
+breakout,"(1, 0.5, None, False)",metals,-0.17,-0.49,0.687,2182
+breakout,"(1, 0.5, None, False)",energy,-0.83,-2.46,0.993,2186
+breakout,"(1, 0.5, None, False)",currencies,-2.18,-3.83,0.9999,777
+breakout,"(1, 0.5, None, False)",bonds,-1.92,-5.62,1.0,2152
+breakout,"(1, 0.5, None, False)",grains,-1.64,-4.76,1.0,2120
+breakout,"(1, 0.5, None, True)",all,-0.56,-1.65,0.9501,2190
+breakout,"(1, 0.5, None, True)",indexes,0.79,2.31,0.0104,2136
+breakout,"(1, 0.5, None, True)",metals,0.23,0.66,0.2534,2182
+breakout,"(1, 0.5, None, True)",energy,-0.27,-0.81,0.7909,2186
+breakout,"(1, 0.5, None, True)",currencies,-1.9,-3.34,0.9996,777
+breakout,"(1, 0.5, None, True)",bonds,-1.14,-3.34,0.9996,2152
+breakout,"(1, 0.5, None, True)",grains,-1.03,-3.0,0.9987,2120
+breakout,"(1, 1.0, 1.0, False)",all,-1.72,-5.07,1.0,2190
+breakout,"(1, 1.0, 1.0, False)",indexes,0.02,0.05,0.4819,2136
+breakout,"(1, 1.0, 1.0, False)",metals,-0.08,-0.22,0.5876,2182
+breakout,"(1, 1.0, 1.0, False)",energy,-0.48,-1.4,0.9194,2186
+breakout,"(1, 1.0, 1.0, False)",currencies,-2.77,-4.87,1.0,777
+breakout,"(1, 1.0, 1.0, False)",bonds,-1.57,-4.58,1.0,2152
+breakout,"(1, 1.0, 1.0, False)",grains,-2.09,-6.06,1.0,2120
+breakout,"(1, 1.0, 1.0, True)",all,-0.87,-2.55,0.9947,2190
+breakout,"(1, 1.0, 1.0, True)",indexes,0.62,1.8,0.0361,2136
+breakout,"(1, 1.0, 1.0, True)",metals,0.29,0.85,0.1983,2182
+breakout,"(1, 1.0, 1.0, True)",energy,-0.07,-0.19,0.5773,2186
+breakout,"(1, 1.0, 1.0, True)",currencies,-1.8,-3.17,0.9992,777
+breakout,"(1, 1.0, 1.0, True)",bonds,-1.17,-3.42,0.9997,2152
+breakout,"(1, 1.0, 1.0, True)",grains,-1.8,-5.23,1.0,2120
+breakout,"(1, 1.0, 2.0, False)",all,-1.37,-4.04,1.0,2190
+breakout,"(1, 1.0, 2.0, False)",indexes,0.21,0.62,0.2666,2136
+breakout,"(1, 1.0, 2.0, False)",metals,-0.15,-0.44,0.6711,2182
+breakout,"(1, 1.0, 2.0, False)",energy,-0.39,-1.14,0.8735,2186
+breakout,"(1, 1.0, 2.0, False)",currencies,-2.34,-4.11,1.0,777
+breakout,"(1, 1.0, 2.0, False)",bonds,-1.58,-4.63,1.0,2152
+breakout,"(1, 1.0, 2.0, False)",grains,-1.62,-4.7,1.0,2120
+breakout,"(1, 1.0, 2.0, True)",all,-0.54,-1.59,0.9442,2190
+breakout,"(1, 1.0, 2.0, True)",indexes,0.8,2.34,0.0096,2136
+breakout,"(1, 1.0, 2.0, True)",metals,0.13,0.37,0.3555,2182
+breakout,"(1, 1.0, 2.0, True)",energy,0.03,0.09,0.4642,2186
+breakout,"(1, 1.0, 2.0, True)",currencies,-1.78,-3.12,0.9991,777
+breakout,"(1, 1.0, 2.0, True)",bonds,-1.09,-3.19,0.9993,2152
+breakout,"(1, 1.0, 2.0, True)",grains,-1.34,-3.89,0.9999,2120
+breakout,"(1, 1.0, None, False)",all,-1.21,-3.57,0.9998,2190
+breakout,"(1, 1.0, None, False)",indexes,0.26,0.75,0.228,2136
+breakout,"(1, 1.0, None, False)",metals,-0.16,-0.48,0.686,2182
+breakout,"(1, 1.0, None, False)",energy,-0.57,-1.66,0.952,2186
+breakout,"(1, 1.0, None, False)",currencies,-1.78,-3.12,0.9991,777
+breakout,"(1, 1.0, None, False)",bonds,-1.39,-4.06,1.0,2152
+breakout,"(1, 1.0, None, False)",grains,-1.44,-4.19,1.0,2120
+breakout,"(1, 1.0, None, True)",all,-0.47,-1.38,0.9161,2190
+breakout,"(1, 1.0, None, True)",indexes,0.79,2.29,0.0111,2136
+breakout,"(1, 1.0, None, True)",metals,0.11,0.33,0.3699,2182
+breakout,"(1, 1.0, None, True)",energy,-0.14,-0.42,0.6621,2186
+breakout,"(1, 1.0, None, True)",currencies,-1.63,-2.87,0.9979,777
+breakout,"(1, 1.0, None, True)",bonds,-0.84,-2.47,0.9932,2152
+breakout,"(1, 1.0, None, True)",grains,-1.2,-3.49,0.9998,2120
+breakout,"(2, 0.5, 1.0, False)",all,-2.19,-6.47,1.0,2190
+breakout,"(2, 0.5, 1.0, False)",indexes,0.12,0.36,0.3582,2136
+breakout,"(2, 0.5, 1.0, False)",metals,-0.9,-2.64,0.9958,2182
+breakout,"(2, 0.5, 1.0, False)",energy,-0.98,-2.89,0.9981,2186
+breakout,"(2, 0.5, 1.0, False)",currencies,-2.58,-4.53,1.0,777
+breakout,"(2, 0.5, 1.0, False)",bonds,-2.09,-6.12,1.0,2152
+breakout,"(2, 0.5, 1.0, False)",grains,-1.82,-5.29,1.0,2120
+breakout,"(2, 0.5, 1.0, True)",all,-1.23,-3.61,0.9998,2190
+breakout,"(2, 0.5, 1.0, True)",indexes,0.68,1.99,0.0232,2136
+breakout,"(2, 0.5, 1.0, True)",metals,-0.7,-2.05,0.9798,2182
+breakout,"(2, 0.5, 1.0, True)",energy,-0.53,-1.58,0.9424,2186
+breakout,"(2, 0.5, 1.0, True)",currencies,-1.56,-2.74,0.9969,777
+breakout,"(2, 0.5, 1.0, True)",bonds,-1.32,-3.87,0.9999,2152
+breakout,"(2, 0.5, 1.0, True)",grains,-1.33,-3.87,0.9999,2120
+breakout,"(2, 0.5, 2.0, False)",all,-1.92,-5.67,1.0,2190
+breakout,"(2, 0.5, 2.0, False)",indexes,0.15,0.44,0.3291,2136
+breakout,"(2, 0.5, 2.0, False)",metals,-0.58,-1.71,0.9566,2182
+breakout,"(2, 0.5, 2.0, False)",energy,-0.99,-2.93,0.9983,2186
+breakout,"(2, 0.5, 2.0, False)",currencies,-1.75,-3.08,0.999,777
+breakout,"(2, 0.5, 2.0, False)",bonds,-2.15,-6.28,1.0,2152
+breakout,"(2, 0.5, 2.0, False)",grains,-1.65,-4.78,1.0,2120
+breakout,"(2, 0.5, 2.0, True)",all,-1.08,-3.18,0.9993,2190
+breakout,"(2, 0.5, 2.0, True)",indexes,0.68,1.99,0.0235,2136
+breakout,"(2, 0.5, 2.0, True)",metals,-0.44,-1.3,0.9028,2182
+breakout,"(2, 0.5, 2.0, True)",energy,-0.53,-1.55,0.9397,2186
+breakout,"(2, 0.5, 2.0, True)",currencies,-1.49,-2.61,0.9955,777
+breakout,"(2, 0.5, 2.0, True)",bonds,-1.25,-3.65,0.9999,2152
+breakout,"(2, 0.5, 2.0, True)",grains,-1.24,-3.61,0.9998,2120
+breakout,"(2, 0.5, None, False)",all,-1.78,-5.26,1.0,2190
+breakout,"(2, 0.5, None, False)",indexes,0.23,0.68,0.2478,2136
+breakout,"(2, 0.5, None, False)",metals,-0.47,-1.39,0.9184,2182
+breakout,"(2, 0.5, None, False)",energy,-1.05,-3.08,0.999,2186
+breakout,"(2, 0.5, None, False)",currencies,-1.47,-2.58,0.9951,777
+breakout,"(2, 0.5, None, False)",bonds,-2.11,-6.16,1.0,2152
+breakout,"(2, 0.5, None, False)",grains,-1.58,-4.58,1.0,2120
+breakout,"(2, 0.5, None, True)",all,-0.99,-2.91,0.9982,2190
+breakout,"(2, 0.5, None, True)",indexes,0.72,2.1,0.0179,2136
+breakout,"(2, 0.5, None, True)",metals,-0.36,-1.06,0.8558,2182
+breakout,"(2, 0.5, None, True)",energy,-0.61,-1.81,0.9648,2186
+breakout,"(2, 0.5, None, True)",currencies,-1.32,-2.32,0.9898,777
+breakout,"(2, 0.5, None, True)",bonds,-1.25,-3.64,0.9999,2152
+breakout,"(2, 0.5, None, True)",grains,-1.08,-3.13,0.9991,2120
+breakout,"(2, 1.0, 1.0, False)",all,-1.62,-4.77,1.0,2190
+breakout,"(2, 1.0, 1.0, False)",indexes,0.23,0.67,0.2512,2136
+breakout,"(2, 1.0, 1.0, False)",metals,-0.73,-2.14,0.9838,2182
+breakout,"(2, 1.0, 1.0, False)",energy,-0.75,-2.21,0.9863,2186
+breakout,"(2, 1.0, 1.0, False)",currencies,-1.91,-3.36,0.9996,777
+breakout,"(2, 1.0, 1.0, False)",bonds,-1.64,-4.8,1.0,2152
+breakout,"(2, 1.0, 1.0, False)",grains,-1.51,-4.38,1.0,2120
+breakout,"(2, 1.0, 1.0, True)",all,-0.79,-2.32,0.9899,2190
+breakout,"(2, 1.0, 1.0, True)",indexes,0.69,2.0,0.0228,2136
+breakout,"(2, 1.0, 1.0, True)",metals,-0.37,-1.09,0.8615,2182
+breakout,"(2, 1.0, 1.0, True)",energy,-0.48,-1.41,0.9209,2186
+breakout,"(2, 1.0, 1.0, True)",currencies,-1.13,-1.99,0.9768,777
+breakout,"(2, 1.0, 1.0, True)",bonds,-0.93,-2.72,0.9967,2152
+breakout,"(2, 1.0, 1.0, True)",grains,-1.23,-3.56,0.9998,2120
+breakout,"(2, 1.0, 2.0, False)",all,-1.44,-4.26,1.0,2190
+breakout,"(2, 1.0, 2.0, False)",indexes,0.24,0.7,0.2418,2136
+breakout,"(2, 1.0, 2.0, False)",metals,-0.42,-1.24,0.8925,2182
+breakout,"(2, 1.0, 2.0, False)",energy,-0.78,-2.29,0.9891,2186
+breakout,"(2, 1.0, 2.0, False)",currencies,-1.36,-2.39,0.9916,777
+breakout,"(2, 1.0, 2.0, False)",bonds,-1.79,-5.23,1.0,2152
+breakout,"(2, 1.0, 2.0, False)",grains,-1.41,-4.08,1.0,2120
+breakout,"(2, 1.0, 2.0, True)",all,-0.74,-2.18,0.9854,2190
+breakout,"(2, 1.0, 2.0, True)",indexes,0.65,1.9,0.0289,2136
+breakout,"(2, 1.0, 2.0, True)",metals,-0.14,-0.41,0.659,2182
+breakout,"(2, 1.0, 2.0, True)",energy,-0.48,-1.43,0.9231,2186
+breakout,"(2, 1.0, 2.0, True)",currencies,-1.14,-2.01,0.9778,777
+breakout,"(2, 1.0, 2.0, True)",bonds,-0.93,-2.72,0.9967,2152
+breakout,"(2, 1.0, 2.0, True)",grains,-1.19,-3.44,0.9997,2120
+breakout,"(2, 1.0, None, False)",all,-1.32,-3.88,0.9999,2190
+breakout,"(2, 1.0, None, False)",indexes,0.31,0.91,0.1803,2136
+breakout,"(2, 1.0, None, False)",metals,-0.33,-0.97,0.8343,2182
+breakout,"(2, 1.0, None, False)",energy,-0.83,-2.44,0.9926,2186
+breakout,"(2, 1.0, None, False)",currencies,-1.14,-2.0,0.9772,777
+breakout,"(2, 1.0, None, False)",bonds,-1.73,-5.06,1.0,2152
+breakout,"(2, 1.0, None, False)",grains,-1.33,-3.86,0.9999,2120
+breakout,"(2, 1.0, None, True)",all,-0.68,-2.01,0.9778,2190
+breakout,"(2, 1.0, None, True)",indexes,0.69,1.99,0.0231,2136
+breakout,"(2, 1.0, None, True)",metals,-0.07,-0.21,0.5814,2182
+breakout,"(2, 1.0, None, True)",energy,-0.56,-1.65,0.9507,2186
+breakout,"(2, 1.0, None, True)",currencies,-1.16,-2.03,0.979,777
+breakout,"(2, 1.0, None, True)",bonds,-0.91,-2.66,0.9961,2152
+breakout,"(2, 1.0, None, True)",grains,-1.03,-3.0,0.9987,2120
+breakout,"(3, 0.5, 1.0, False)",all,-1.75,-5.16,1.0,2190
+breakout,"(3, 0.5, 1.0, False)",indexes,0.37,1.08,0.1411,2136
+breakout,"(3, 0.5, 1.0, False)",metals,-0.6,-1.75,0.9603,2182
+breakout,"(3, 0.5, 1.0, False)",energy,-1.09,-3.2,0.9993,2186
+breakout,"(3, 0.5, 1.0, False)",currencies,-2.33,-4.1,1.0,777
+breakout,"(3, 0.5, 1.0, False)",bonds,-1.77,-5.16,1.0,2152
+breakout,"(3, 0.5, 1.0, False)",grains,-1.3,-3.78,0.9999,2120
+breakout,"(3, 0.5, 1.0, True)",all,-0.99,-2.93,0.9983,2190
+breakout,"(3, 0.5, 1.0, True)",indexes,0.7,2.04,0.0208,2136
+breakout,"(3, 0.5, 1.0, True)",metals,-0.17,-0.49,0.6884,2182
+breakout,"(3, 0.5, 1.0, True)",energy,-0.56,-1.66,0.9513,2186
+breakout,"(3, 0.5, 1.0, True)",currencies,-2.02,-3.54,0.9998,777
+breakout,"(3, 0.5, 1.0, True)",bonds,-0.97,-2.83,0.9976,2152
+breakout,"(3, 0.5, 1.0, True)",grains,-1.11,-3.22,0.9993,2120
+breakout,"(3, 0.5, 2.0, False)",all,-1.54,-4.54,1.0,2190
+breakout,"(3, 0.5, 2.0, False)",indexes,0.43,1.24,0.1078,2136
+breakout,"(3, 0.5, 2.0, False)",metals,-0.4,-1.18,0.8813,2182
+breakout,"(3, 0.5, 2.0, False)",energy,-1.22,-3.58,0.9998,2186
+breakout,"(3, 0.5, 2.0, False)",currencies,-1.61,-2.83,0.9976,777
+breakout,"(3, 0.5, 2.0, False)",bonds,-1.7,-4.97,1.0,2152
+breakout,"(3, 0.5, 2.0, False)",grains,-1.28,-3.7,0.9999,2120
+breakout,"(3, 0.5, 2.0, True)",all,-0.94,-2.78,0.9972,2190
+breakout,"(3, 0.5, 2.0, True)",indexes,0.71,2.05,0.02,2136
+breakout,"(3, 0.5, 2.0, True)",metals,-0.16,-0.48,0.6833,2182
+breakout,"(3, 0.5, 2.0, True)",energy,-0.59,-1.75,0.9596,2186
+breakout,"(3, 0.5, 2.0, True)",currencies,-1.74,-3.05,0.9989,777
+breakout,"(3, 0.5, 2.0, True)",bonds,-0.91,-2.65,0.9959,2152
+breakout,"(3, 0.5, 2.0, True)",grains,-1.05,-3.05,0.9988,2120
+breakout,"(3, 0.5, None, False)",all,-1.48,-4.38,1.0,2190
+breakout,"(3, 0.5, None, False)",indexes,0.41,1.2,0.1147,2136
+breakout,"(3, 0.5, None, False)",metals,-0.34,-0.99,0.8399,2182
+breakout,"(3, 0.5, None, False)",energy,-1.25,-3.68,0.9999,2186
+breakout,"(3, 0.5, None, False)",currencies,-1.38,-2.42,0.9922,777
+breakout,"(3, 0.5, None, False)",bonds,-1.74,-5.08,1.0,2152
+breakout,"(3, 0.5, None, False)",grains,-1.23,-3.55,0.9998,2120
+breakout,"(3, 0.5, None, True)",all,-0.91,-2.69,0.9964,2190
+breakout,"(3, 0.5, None, True)",indexes,0.69,2.01,0.0221,2136
+breakout,"(3, 0.5, None, True)",metals,-0.16,-0.47,0.6797,2182
+breakout,"(3, 0.5, None, True)",energy,-0.61,-1.8,0.9642,2186
+breakout,"(3, 0.5, None, True)",currencies,-1.45,-2.54,0.9945,777
+breakout,"(3, 0.5, None, True)",bonds,-0.95,-2.78,0.9972,2152
+breakout,"(3, 0.5, None, True)",grains,-0.98,-2.85,0.9978,2120
+breakout,"(3, 1.0, 1.0, False)",all,-1.47,-4.33,1.0,2190
+breakout,"(3, 1.0, 1.0, False)",indexes,0.32,0.94,0.1748,2136
+breakout,"(3, 1.0, 1.0, False)",metals,-0.57,-1.66,0.9519,2182
+breakout,"(3, 1.0, 1.0, False)",energy,-0.93,-2.73,0.9968,2186
+breakout,"(3, 1.0, 1.0, False)",currencies,-1.93,-3.39,0.9996,777
+breakout,"(3, 1.0, 1.0, False)",bonds,-1.4,-4.08,1.0,2152
+breakout,"(3, 1.0, 1.0, False)",grains,-1.1,-3.2,0.9993,2120
+breakout,"(3, 1.0, 1.0, True)",all,-0.81,-2.39,0.9915,2190
+breakout,"(3, 1.0, 1.0, True)",indexes,0.6,1.73,0.0415,2136
+breakout,"(3, 1.0, 1.0, True)",metals,-0.2,-0.58,0.7177,2182
+breakout,"(3, 1.0, 1.0, True)",energy,-0.45,-1.34,0.9099,2186
+breakout,"(3, 1.0, 1.0, True)",currencies,-1.51,-2.66,0.9961,777
+breakout,"(3, 1.0, 1.0, True)",bonds,-0.67,-1.95,0.9744,2152
+breakout,"(3, 1.0, 1.0, True)",grains,-1.05,-3.05,0.9989,2120
+breakout,"(3, 1.0, 2.0, False)",all,-1.3,-3.82,0.9999,2190
+breakout,"(3, 1.0, 2.0, False)",indexes,0.39,1.13,0.1287,2136
+breakout,"(3, 1.0, 2.0, False)",metals,-0.39,-1.14,0.8724,2182
+breakout,"(3, 1.0, 2.0, False)",energy,-1.04,-3.07,0.9989,2186
+breakout,"(3, 1.0, 2.0, False)",currencies,-1.47,-2.58,0.9951,777
+breakout,"(3, 1.0, 2.0, False)",bonds,-1.35,-3.95,1.0,2152
+breakout,"(3, 1.0, 2.0, False)",grains,-1.05,-3.05,0.9989,2120
+breakout,"(3, 1.0, 2.0, True)",all,-0.74,-2.19,0.9859,2190
+breakout,"(3, 1.0, 2.0, True)",indexes,0.61,1.77,0.0383,2136
+breakout,"(3, 1.0, 2.0, True)",metals,-0.19,-0.57,0.7143,2182
+breakout,"(3, 1.0, 2.0, True)",energy,-0.49,-1.44,0.9244,2186
+breakout,"(3, 1.0, 2.0, True)",currencies,-1.35,-2.38,0.9912,777
+breakout,"(3, 1.0, 2.0, True)",bonds,-0.6,-1.77,0.9613,2152
+breakout,"(3, 1.0, 2.0, True)",grains,-0.94,-2.72,0.9968,2120
+breakout,"(3, 1.0, None, False)",all,-1.27,-3.73,0.9999,2190
+breakout,"(3, 1.0, None, False)",indexes,0.38,1.1,0.1347,2136
+breakout,"(3, 1.0, None, False)",metals,-0.34,-1.01,0.8444,2182
+breakout,"(3, 1.0, None, False)",energy,-1.08,-3.18,0.9993,2186
+breakout,"(3, 1.0, None, False)",currencies,-1.28,-2.24,0.9876,777
+breakout,"(3, 1.0, None, False)",bonds,-1.4,-4.1,1.0,2152
+breakout,"(3, 1.0, None, False)",grains,-1.01,-2.94,0.9983,2120
+breakout,"(3, 1.0, None, True)",all,-0.75,-2.21,0.9864,2190
+breakout,"(3, 1.0, None, True)",indexes,0.58,1.7,0.0446,2136
+breakout,"(3, 1.0, None, True)",metals,-0.18,-0.54,0.7042,2182
+breakout,"(3, 1.0, None, True)",energy,-0.51,-1.49,0.9317,2186
+breakout,"(3, 1.0, None, True)",currencies,-1.2,-2.1,0.9821,777
+breakout,"(3, 1.0, None, True)",bonds,-0.67,-1.97,0.9754,2152
+breakout,"(3, 1.0, None, True)",grains,-0.88,-2.57,0.9949,2120
+breakout,"('night', 0.5, 1.0, False)",all,-1.12,-3.29,0.9995,2190
+breakout,"('night', 0.5, 1.0, False)",indexes,0.31,0.92,0.1797,2136
+breakout,"('night', 0.5, 1.0, False)",metals,-0.2,-0.58,0.7186,2182
+breakout,"('night', 0.5, 1.0, False)",energy,-0.26,-0.78,0.7809,2186
+breakout,"('night', 0.5, 1.0, False)",currencies,-2.67,-4.68,1.0,777
+breakout,"('night', 0.5, 1.0, False)",bonds,-1.89,-5.52,1.0,2152
+breakout,"('night', 0.5, 1.0, False)",grains,-0.71,-2.07,0.9809,2120
+breakout,"('night', 0.5, 1.0, True)",all,-0.04,-0.12,0.5484,2190
+breakout,"('night', 0.5, 1.0, True)",indexes,0.6,1.75,0.0405,2136
+breakout,"('night', 0.5, 1.0, True)",metals,0.29,0.85,0.1968,2182
+breakout,"('night', 0.5, 1.0, True)",energy,-0.06,-0.19,0.5743,2186
+breakout,"('night', 0.5, 1.0, True)",currencies,-1.49,-2.61,0.9955,777
+breakout,"('night', 0.5, 1.0, True)",bonds,-0.89,-2.6,0.9953,2152
+breakout,"('night', 0.5, 1.0, True)",grains,-0.03,-0.09,0.5365,2120
+breakout,"('night', 0.5, 2.0, False)",all,-0.69,-2.04,0.9792,2190
+breakout,"('night', 0.5, 2.0, False)",indexes,0.46,1.33,0.0912,2136
+breakout,"('night', 0.5, 2.0, False)",metals,-0.11,-0.32,0.6267,2182
+breakout,"('night', 0.5, 2.0, False)",energy,-0.1,-0.28,0.612,2186
+breakout,"('night', 0.5, 2.0, False)",currencies,-2.35,-4.13,1.0,777
+breakout,"('night', 0.5, 2.0, False)",bonds,-1.55,-4.52,1.0,2152
+breakout,"('night', 0.5, 2.0, False)",grains,-0.42,-1.23,0.8908,2120
+breakout,"('night', 0.5, 2.0, True)",all,0.24,0.72,0.2351,2190
+breakout,"('night', 0.5, 2.0, True)",indexes,0.71,2.05,0.02,2136
+breakout,"('night', 0.5, 2.0, True)",metals,0.31,0.9,0.1827,2182
+breakout,"('night', 0.5, 2.0, True)",energy,0.01,0.02,0.4918,2186
+breakout,"('night', 0.5, 2.0, True)",currencies,-1.3,-2.29,0.9889,777
+breakout,"('night', 0.5, 2.0, True)",bonds,-0.59,-1.74,0.9587,2152
+breakout,"('night', 0.5, 2.0, True)",grains,0.14,0.4,0.3459,2120
+breakout,"('night', 0.5, None, False)",all,-0.66,-1.94,0.9736,2190
+breakout,"('night', 0.5, None, False)",indexes,0.47,1.37,0.0861,2136
+breakout,"('night', 0.5, None, False)",metals,-0.09,-0.27,0.6057,2182
+breakout,"('night', 0.5, None, False)",energy,-0.17,-0.5,0.69,2186
+breakout,"('night', 0.5, None, False)",currencies,-1.94,-3.41,0.9997,777
+breakout,"('night', 0.5, None, False)",bonds,-1.62,-4.75,1.0,2152
+breakout,"('night', 0.5, None, False)",grains,-0.35,-1.01,0.8432,2120
+breakout,"('night', 0.5, None, True)",all,0.08,0.25,0.4019,2190
+breakout,"('night', 0.5, None, True)",indexes,0.7,2.04,0.0206,2136
+breakout,"('night', 0.5, None, True)",metals,0.32,0.95,0.1715,2182
+breakout,"('night', 0.5, None, True)",energy,-0.16,-0.47,0.6824,2186
+breakout,"('night', 0.5, None, True)",currencies,-1.28,-2.25,0.9877,777
+breakout,"('night', 0.5, None, True)",bonds,-0.78,-2.28,0.9887,2152
+breakout,"('night', 0.5, None, True)",grains,-0.0,-0.01,0.5024,2120
+breakout,"('night', 1.0, 1.0, False)",all,-1.08,-3.19,0.9993,2190
+breakout,"('night', 1.0, 1.0, False)",indexes,-0.01,-0.02,0.5074,2136
+breakout,"('night', 1.0, 1.0, False)",metals,-0.41,-1.22,0.8878,2182
+breakout,"('night', 1.0, 1.0, False)",energy,-0.29,-0.87,0.8073,2186
+breakout,"('night', 1.0, 1.0, False)",currencies,-1.86,-3.27,0.9995,777
+breakout,"('night', 1.0, 1.0, False)",bonds,-1.46,-4.26,1.0,2152
+breakout,"('night', 1.0, 1.0, False)",grains,-0.54,-1.56,0.9411,2120
+breakout,"('night', 1.0, 1.0, True)",all,-0.23,-0.69,0.7544,2190
+breakout,"('night', 1.0, 1.0, True)",indexes,0.21,0.62,0.2683,2136
+breakout,"('night', 1.0, 1.0, True)",metals,0.07,0.21,0.4162,2182
+breakout,"('night', 1.0, 1.0, True)",energy,-0.01,-0.03,0.5109,2186
+breakout,"('night', 1.0, 1.0, True)",currencies,-1.14,-2.0,0.9773,777
+breakout,"('night', 1.0, 1.0, True)",bonds,-0.64,-1.88,0.97,2152
+breakout,"('night', 1.0, 1.0, True)",grains,-0.14,-0.42,0.6614,2120
+breakout,"('night', 1.0, 2.0, False)",all,-0.77,-2.27,0.9884,2190
+breakout,"('night', 1.0, 2.0, False)",indexes,0.09,0.25,0.4004,2136
+breakout,"('night', 1.0, 2.0, False)",metals,-0.34,-1.01,0.8449,2182
+breakout,"('night', 1.0, 2.0, False)",energy,-0.22,-0.66,0.7443,2186
+breakout,"('night', 1.0, 2.0, False)",currencies,-1.49,-2.62,0.9956,777
+breakout,"('night', 1.0, 2.0, False)",bonds,-1.21,-3.53,0.9998,2152
+breakout,"('night', 1.0, 2.0, False)",grains,-0.36,-1.05,0.8521,2120
+breakout,"('night', 1.0, 2.0, True)",all,0.04,0.1,0.4584,2190
+breakout,"('night', 1.0, 2.0, True)",indexes,0.38,1.1,0.1353,2136
+breakout,"('night', 1.0, 2.0, True)",metals,0.09,0.27,0.3939,2182
+breakout,"('night', 1.0, 2.0, True)",energy,-0.03,-0.08,0.532,2186
+breakout,"('night', 1.0, 2.0, True)",currencies,-0.91,-1.6,0.945,777
+breakout,"('night', 1.0, 2.0, True)",bonds,-0.4,-1.16,0.8762,2152
+breakout,"('night', 1.0, 2.0, True)",grains,-0.02,-0.05,0.5209,2120
+breakout,"('night', 1.0, None, False)",all,-0.73,-2.14,0.9838,2190
+breakout,"('night', 1.0, None, False)",indexes,0.12,0.34,0.3674,2136
+breakout,"('night', 1.0, None, False)",metals,-0.34,-1.0,0.8402,2182
+breakout,"('night', 1.0, None, False)",energy,-0.27,-0.79,0.7866,2186
+breakout,"('night', 1.0, None, False)",currencies,-1.02,-1.78,0.9627,777
+breakout,"('night', 1.0, None, False)",bonds,-1.3,-3.79,0.9999,2152
+breakout,"('night', 1.0, None, False)",grains,-0.33,-0.95,0.828,2120
+breakout,"('night', 1.0, None, True)",all,-0.12,-0.35,0.6353,2190
+breakout,"('night', 1.0, None, True)",indexes,0.42,1.22,0.1112,2136
+breakout,"('night', 1.0, None, True)",metals,0.06,0.19,0.4254,2182
+breakout,"('night', 1.0, None, True)",energy,-0.15,-0.43,0.6676,2186
+breakout,"('night', 1.0, None, True)",currencies,-0.92,-1.61,0.9468,777
+breakout,"('night', 1.0, None, True)",bonds,-0.6,-1.76,0.9604,2152
+breakout,"('night', 1.0, None, True)",grains,-0.16,-0.46,0.6778,2120
+momentum since close,"(0, 0.0, None)",all,-0.86,-2.54,0.9945,2190
+momentum since close,"(0, 0.0, None)",indexes,0.17,0.48,0.3141,2136
+momentum since close,"(0, 0.0, None)",metals,-0.37,-1.09,0.8624,2182
+momentum since close,"(0, 0.0, None)",energy,-0.26,-0.75,0.7743,2186
+momentum since close,"(0, 0.0, None)",currencies,-1.22,-2.14,0.9836,777
+momentum since close,"(0, 0.0, None)",bonds,-1.55,-4.54,1.0,2152
+momentum since close,"(0, 0.0, None)",grains,-0.41,-1.18,0.8801,2120
+momentum since close,"(0, 0.0, 0.5)",all,-1.13,-3.33,0.9996,2190
+momentum since close,"(0, 0.0, 0.5)",indexes,-0.09,-0.27,0.6054,2136
+momentum since close,"(0, 0.0, 0.5)",metals,-0.29,-0.87,0.8068,2182
+momentum since close,"(0, 0.0, 0.5)",energy,-0.81,-2.38,0.9914,2186
+momentum since close,"(0, 0.0, 0.5)",currencies,-1.39,-2.44,0.9927,777
+momentum since close,"(0, 0.0, 0.5)",bonds,-1.58,-4.62,1.0,2152
+momentum since close,"(0, 0.0, 0.5)",grains,-0.47,-1.35,0.9119,2120
+momentum since close,"(0, 0.25, None)",all,0.06,0.16,0.4352,2190
+momentum since close,"(0, 0.25, None)",indexes,0.62,1.81,0.0355,2136
+momentum since close,"(0, 0.25, None)",metals,-0.19,-0.55,0.7098,2182
+momentum since close,"(0, 0.25, None)",energy,0.31,0.9,0.1843,2186
+momentum since close,"(0, 0.25, None)",currencies,-0.72,-1.27,0.8974,777
+momentum since close,"(0, 0.25, None)",bonds,-0.62,-1.83,0.9661,2152
+momentum since close,"(0, 0.25, None)",grains,-0.05,-0.15,0.5597,2120
+momentum since close,"(0, 0.25, 0.5)",all,-0.07,-0.2,0.5805,2190
+momentum since close,"(0, 0.25, 0.5)",indexes,0.45,1.31,0.0954,2136
+momentum since close,"(0, 0.25, 0.5)",metals,-0.02,-0.07,0.529,2182
+momentum since close,"(0, 0.25, 0.5)",energy,0.09,0.26,0.3979,2186
+momentum since close,"(0, 0.25, 0.5)",currencies,-0.92,-1.61,0.9461,777
+momentum since close,"(0, 0.25, 0.5)",bonds,-0.74,-2.17,0.985,2152
+momentum since close,"(0, 0.25, 0.5)",grains,-0.05,-0.14,0.5554,2120
+momentum since close,"(0, 0.5, None)",all,0.6,1.76,0.0389,2190
+momentum since close,"(0, 0.5, None)",indexes,0.73,2.14,0.0162,2136
+momentum since close,"(0, 0.5, None)",metals,-0.29,-0.86,0.8062,2182
+momentum since close,"(0, 0.5, None)",energy,0.85,2.5,0.0061,2186
+momentum since close,"(0, 0.5, None)",currencies,-1.02,-1.79,0.963,777
+momentum since close,"(0, 0.5, None)",bonds,-0.31,-0.91,0.8193,2152
+momentum since close,"(0, 0.5, None)",grains,0.78,2.26,0.012,2120
+momentum since close,"(0, 0.5, 0.5)",all,0.71,2.1,0.0177,2190
+momentum since close,"(0, 0.5, 0.5)",indexes,0.73,2.14,0.0162,2136
+momentum since close,"(0, 0.5, 0.5)",metals,-0.01,-0.03,0.5115,2182
+momentum since close,"(0, 0.5, 0.5)",energy,0.58,1.7,0.0447,2186
+momentum since close,"(0, 0.5, 0.5)",currencies,-1.09,-1.92,0.9725,777
+momentum since close,"(0, 0.5, 0.5)",bonds,-0.36,-1.05,0.8528,2152
+momentum since close,"(0, 0.5, 0.5)",grains,0.97,2.82,0.0024,2120
+momentum since close,"(1, 0.0, None)",all,-1.06,-3.12,0.9991,2190
+momentum since close,"(1, 0.0, None)",indexes,0.15,0.45,0.3264,2136
+momentum since close,"(1, 0.0, None)",metals,-0.64,-1.88,0.9702,2182
+momentum since close,"(1, 0.0, None)",energy,-0.65,-1.9,0.9714,2186
+momentum since close,"(1, 0.0, None)",currencies,-1.12,-1.96,0.9751,777
+momentum since close,"(1, 0.0, None)",bonds,-0.99,-2.89,0.9981,2152
+momentum since close,"(1, 0.0, None)",grains,-0.97,-2.81,0.9975,2120
+momentum since close,"(1, 0.0, 0.5)",all,-1.28,-3.77,0.9999,2190
+momentum since close,"(1, 0.0, 0.5)",indexes,0.02,0.05,0.4807,2136
+momentum since close,"(1, 0.0, 0.5)",metals,-0.58,-1.7,0.9552,2182
+momentum since close,"(1, 0.0, 0.5)",energy,-1.01,-2.96,0.9985,2186
+momentum since close,"(1, 0.0, 0.5)",currencies,-1.14,-1.99,0.9769,777
+momentum since close,"(1, 0.0, 0.5)",bonds,-1.07,-3.14,0.9991,2152
+momentum since close,"(1, 0.0, 0.5)",grains,-1.12,-3.24,0.9994,2120
+momentum since close,"(1, 0.25, None)",all,-0.53,-1.56,0.9401,2190
+momentum since close,"(1, 0.25, None)",indexes,0.11,0.33,0.3721,2136
+momentum since close,"(1, 0.25, None)",metals,-0.29,-0.86,0.8054,2182
+momentum since close,"(1, 0.25, None)",energy,-0.26,-0.78,0.781,2186
+momentum since close,"(1, 0.25, None)",currencies,-0.6,-1.06,0.8552,777
+momentum since close,"(1, 0.25, None)",bonds,-0.62,-1.81,0.9648,2152
+momentum since close,"(1, 0.25, None)",grains,-0.46,-1.34,0.9095,2120
+momentum since close,"(1, 0.25, 0.5)",all,-0.66,-1.96,0.9748,2190
+momentum since close,"(1, 0.25, 0.5)",indexes,0.08,0.24,0.4054,2136
+momentum since close,"(1, 0.25, 0.5)",metals,-0.25,-0.74,0.7696,2182
+momentum since close,"(1, 0.25, 0.5)",energy,-0.58,-1.72,0.9568,2186
+momentum since close,"(1, 0.25, 0.5)",currencies,-0.65,-1.13,0.8717,777
+momentum since close,"(1, 0.25, 0.5)",bonds,-0.73,-2.14,0.9838,2152
+momentum since close,"(1, 0.25, 0.5)",grains,-0.49,-1.42,0.9223,2120
+momentum since close,"(1, 0.5, None)",all,0.12,0.35,0.363,2190
+momentum since close,"(1, 0.5, None)",indexes,0.41,1.18,0.1188,2136
+momentum since close,"(1, 0.5, None)",metals,-0.2,-0.6,0.7241,2182
+momentum since close,"(1, 0.5, None)",energy,0.18,0.53,0.2981,2186
+momentum since close,"(1, 0.5, None)",currencies,-0.69,-1.22,0.8888,777
+momentum since close,"(1, 0.5, None)",bonds,-0.51,-1.49,0.9323,2152
+momentum since close,"(1, 0.5, None)",grains,0.26,0.76,0.224,2120
+momentum since close,"(1, 0.5, 0.5)",all,0.07,0.21,0.4154,2190
+momentum since close,"(1, 0.5, 0.5)",indexes,0.35,1.02,0.1541,2136
+momentum since close,"(1, 0.5, 0.5)",metals,-0.06,-0.17,0.5664,2182
+momentum since close,"(1, 0.5, 0.5)",energy,-0.12,-0.35,0.6375,2186
+momentum since close,"(1, 0.5, 0.5)",currencies,-0.87,-1.54,0.9377,777
+momentum since close,"(1, 0.5, 0.5)",bonds,-0.49,-1.42,0.9229,2152
+momentum since close,"(1, 0.5, 0.5)",grains,0.29,0.84,0.2016,2120
+momentum since close,"(3, 0.0, None)",all,-1.89,-5.57,1.0,2190
+momentum since close,"(3, 0.0, None)",indexes,-0.23,-0.66,0.7455,2136
+momentum since close,"(3, 0.0, None)",metals,-0.9,-2.65,0.996,2182
+momentum since close,"(3, 0.0, None)",energy,-1.57,-4.64,1.0,2186
+momentum since close,"(3, 0.0, None)",currencies,-0.89,-1.56,0.9406,777
+momentum since close,"(3, 0.0, None)",bonds,-1.71,-5.01,1.0,2152
+momentum since close,"(3, 0.0, None)",grains,-1.46,-4.24,1.0,2120
+momentum since close,"(3, 0.0, 0.5)",all,-2.04,-6.01,1.0,2190
+momentum since close,"(3, 0.0, 0.5)",indexes,-0.43,-1.25,0.8941,2136
+momentum since close,"(3, 0.0, 0.5)",metals,-0.77,-2.26,0.988,2182
+momentum since close,"(3, 0.0, 0.5)",energy,-1.66,-4.89,1.0,2186
+momentum since close,"(3, 0.0, 0.5)",currencies,-0.81,-1.43,0.923,777
+momentum since close,"(3, 0.0, 0.5)",bonds,-1.84,-5.39,1.0,2152
+momentum since close,"(3, 0.0, 0.5)",grains,-1.48,-4.28,1.0,2120
+momentum since close,"(3, 0.25, None)",all,-1.16,-3.42,0.9997,2190
+momentum since close,"(3, 0.25, None)",indexes,0.26,0.75,0.2271,2136
+momentum since close,"(3, 0.25, None)",metals,-0.91,-2.67,0.9962,2182
+momentum since close,"(3, 0.25, None)",energy,-1.07,-3.16,0.9992,2186
+momentum since close,"(3, 0.25, None)",currencies,-0.56,-0.99,0.8392,777
+momentum since close,"(3, 0.25, None)",bonds,-1.29,-3.76,0.9999,2152
+momentum since close,"(3, 0.25, None)",grains,-1.01,-2.92,0.9982,2120
+momentum since close,"(3, 0.25, 0.5)",all,-1.27,-3.74,0.9999,2190
+momentum since close,"(3, 0.25, 0.5)",indexes,0.11,0.33,0.3693,2136
+momentum since close,"(3, 0.25, 0.5)",metals,-0.77,-2.27,0.9884,2182
+momentum since close,"(3, 0.25, 0.5)",energy,-1.13,-3.32,0.9996,2186
+momentum since close,"(3, 0.25, 0.5)",currencies,-0.62,-1.1,0.8634,777
+momentum since close,"(3, 0.25, 0.5)",bonds,-1.39,-4.06,1.0,2152
+momentum since close,"(3, 0.25, 0.5)",grains,-0.96,-2.8,0.9974,2120
+momentum since close,"(3, 0.5, None)",all,-0.3,-0.87,0.8086,2190
+momentum since close,"(3, 0.5, None)",indexes,0.63,1.83,0.0339,2136
+momentum since close,"(3, 0.5, None)",metals,-0.58,-1.7,0.9556,2182
+momentum since close,"(3, 0.5, None)",energy,-0.55,-1.62,0.9476,2186
+momentum since close,"(3, 0.5, None)",currencies,-0.64,-1.12,0.8687,777
+momentum since close,"(3, 0.5, None)",bonds,-0.75,-2.19,0.9857,2152
+momentum since close,"(3, 0.5, None)",grains,-0.29,-0.85,0.8016,2120
+momentum since close,"(3, 0.5, 0.5)",all,-0.38,-1.11,0.8661,2190
+momentum since close,"(3, 0.5, 0.5)",indexes,0.56,1.62,0.0521,2136
+momentum since close,"(3, 0.5, 0.5)",metals,-0.43,-1.28,0.8993,2182
+momentum since close,"(3, 0.5, 0.5)",energy,-0.6,-1.75,0.9602,2186
+momentum since close,"(3, 0.5, 0.5)",currencies,-0.83,-1.45,0.9266,777
+momentum since close,"(3, 0.5, 0.5)",bonds,-0.86,-2.52,0.9942,2152
+momentum since close,"(3, 0.5, 0.5)",grains,-0.23,-0.68,0.7512,2120
+momentum since close,"('last hour', 0.0, None)",all,-3.45,-10.16,1.0,2190
+momentum since close,"('last hour', 0.0, None)",indexes,-0.33,-0.95,0.8285,2136
+momentum since close,"('last hour', 0.0, None)",metals,-1.56,-4.58,1.0,2182
+momentum since close,"('last hour', 0.0, None)",energy,-4.58,-13.48,1.0,2186
+momentum since close,"('last hour', 0.0, None)",currencies,-5.52,-9.69,1.0,777
+momentum since close,"('last hour', 0.0, None)",bonds,-4.84,-14.13,1.0,2152
+momentum since close,"('last hour', 0.0, None)",grains,-1.46,-4.24,1.0,2120
+momentum since close,"('last hour', 0.0, 0.5)",all,-3.56,-10.49,1.0,2190
+momentum since close,"('last hour', 0.0, 0.5)",indexes,-0.34,-0.99,0.8381,2136
+momentum since close,"('last hour', 0.0, 0.5)",metals,-1.53,-4.5,1.0,2182
+momentum since close,"('last hour', 0.0, 0.5)",energy,-4.56,-13.44,1.0,2186
+momentum since close,"('last hour', 0.0, 0.5)",currencies,-5.56,-9.76,1.0,777
+momentum since close,"('last hour', 0.0, 0.5)",bonds,-4.9,-14.31,1.0,2152
+momentum since close,"('last hour', 0.0, 0.5)",grains,-1.48,-4.28,1.0,2120
+momentum since close,"('last hour', 0.25, None)",all,-2.51,-7.39,1.0,2190
+momentum since close,"('last hour', 0.25, None)",indexes,-0.17,-0.49,0.6864,2136
+momentum since close,"('last hour', 0.25, None)",metals,-1.17,-3.46,0.9997,2182
+momentum since close,"('last hour', 0.25, None)",energy,-3.66,-10.79,1.0,2186
+momentum since close,"('last hour', 0.25, None)",currencies,-4.35,-7.64,1.0,777
+momentum since close,"('last hour', 0.25, None)",bonds,-3.66,-10.71,1.0,2152
+momentum since close,"('last hour', 0.25, None)",grains,-1.01,-2.92,0.9982,2120
+momentum since close,"('last hour', 0.25, 0.5)",all,-2.59,-7.65,1.0,2190
+momentum since close,"('last hour', 0.25, 0.5)",indexes,-0.19,-0.55,0.7097,2136
+momentum since close,"('last hour', 0.25, 0.5)",metals,-1.17,-3.46,0.9997,2182
+momentum since close,"('last hour', 0.25, 0.5)",energy,-3.65,-10.74,1.0,2186
+momentum since close,"('last hour', 0.25, 0.5)",currencies,-4.36,-7.65,1.0,777
+momentum since close,"('last hour', 0.25, 0.5)",bonds,-3.71,-10.84,1.0,2152
+momentum since close,"('last hour', 0.25, 0.5)",grains,-0.96,-2.8,0.9974,2120
+momentum since close,"('last hour', 0.5, None)",all,-1.46,-4.29,1.0,2190
+momentum since close,"('last hour', 0.5, None)",indexes,0.11,0.31,0.3777,2136
+momentum since close,"('last hour', 0.5, None)",metals,-0.7,-2.06,0.9805,2182
+momentum since close,"('last hour', 0.5, None)",energy,-2.76,-8.13,1.0,2186
+momentum since close,"('last hour', 0.5, None)",currencies,-3.33,-5.85,1.0,777
+momentum since close,"('last hour', 0.5, None)",bonds,-2.68,-7.83,1.0,2152
+momentum since close,"('last hour', 0.5, None)",grains,-0.29,-0.85,0.8016,2120
+momentum since close,"('last hour', 0.5, 0.5)",all,-1.54,-4.54,1.0,2190
+momentum since close,"('last hour', 0.5, 0.5)",indexes,0.05,0.16,0.4369,2136
+momentum since close,"('last hour', 0.5, 0.5)",metals,-0.7,-2.05,0.9796,2182
+momentum since close,"('last hour', 0.5, 0.5)",energy,-2.75,-8.11,1.0,2186
+momentum since close,"('last hour', 0.5, 0.5)",currencies,-3.34,-5.87,1.0,777
+momentum since close,"('last hour', 0.5, 0.5)",bonds,-2.72,-7.96,1.0,2152
+momentum since close,"('last hour', 0.5, 0.5)",grains,-0.23,-0.68,0.7512,2120
+reversal since close,"(0, 0.0, None)",all,-1.96,-5.78,1.0,2190
+reversal since close,"(0, 0.0, None)",indexes,-0.64,-1.85,0.9682,2136
+reversal since close,"(0, 0.0, None)",metals,-0.19,-0.57,0.7147,2182
+reversal since close,"(0, 0.0, None)",energy,-1.33,-3.9,1.0,2186
+reversal since close,"(0, 0.0, None)",currencies,-0.81,-1.42,0.9219,777
+reversal since close,"(0, 0.0, None)",bonds,-1.24,-3.63,0.9999,2152
+reversal since close,"(0, 0.0, None)",grains,-1.67,-4.86,1.0,2120
+reversal since close,"(0, 0.0, 0.5)",all,-1.98,-5.82,1.0,2190
+reversal since close,"(0, 0.0, 0.5)",indexes,-0.49,-1.43,0.9233,2136
+reversal since close,"(0, 0.0, 0.5)",metals,0.07,0.2,0.4192,2182
+reversal since close,"(0, 0.0, 0.5)",energy,-1.19,-3.5,0.9998,2186
+reversal since close,"(0, 0.0, 0.5)",currencies,-1.0,-1.75,0.9601,777
+reversal since close,"(0, 0.0, 0.5)",bonds,-1.39,-4.07,1.0,2152
+reversal since close,"(0, 0.0, 0.5)",grains,-1.83,-5.32,1.0,2120
+reversal since close,"(0, 0.25, None)",all,-2.03,-5.98,1.0,2190
+reversal since close,"(0, 0.25, None)",indexes,-0.93,-2.71,0.9966,2136
+reversal since close,"(0, 0.25, None)",metals,-0.21,-0.61,0.7278,2182
+reversal since close,"(0, 0.25, None)",energy,-1.46,-4.29,1.0,2186
+reversal since close,"(0, 0.25, None)",currencies,-0.57,-1.0,0.8417,777
+reversal since close,"(0, 0.25, None)",bonds,-1.49,-4.35,1.0,2152
+reversal since close,"(0, 0.25, None)",grains,-1.45,-4.21,1.0,2120
+reversal since close,"(0, 0.25, 0.5)",all,-2.0,-5.88,1.0,2190
+reversal since close,"(0, 0.25, 0.5)",indexes,-0.89,-2.6,0.9953,2136
+reversal since close,"(0, 0.25, 0.5)",metals,0.11,0.33,0.3703,2182
+reversal since close,"(0, 0.25, 0.5)",energy,-1.25,-3.67,0.9999,2186
+reversal since close,"(0, 0.25, 0.5)",currencies,-0.78,-1.37,0.9139,777
+reversal since close,"(0, 0.25, 0.5)",bonds,-1.61,-4.71,1.0,2152
+reversal since close,"(0, 0.25, 0.5)",grains,-1.5,-4.35,1.0,2120
+reversal since close,"(0, 0.5, None)",all,-1.79,-5.29,1.0,2190
+reversal since close,"(0, 0.5, None)",indexes,-0.93,-2.71,0.9967,2136
+reversal since close,"(0, 0.5, None)",metals,0.03,0.08,0.4661,2182
+reversal since close,"(0, 0.5, None)",energy,-1.65,-4.85,1.0,2186
+reversal since close,"(0, 0.5, None)",currencies,0.35,0.61,0.2698,777
+reversal since close,"(0, 0.5, None)",bonds,-0.99,-2.9,0.9981,2152
+reversal since close,"(0, 0.5, None)",grains,-1.69,-4.91,1.0,2120
+reversal since close,"(0, 0.5, 0.5)",all,-1.77,-5.22,1.0,2190
+reversal since close,"(0, 0.5, 0.5)",indexes,-0.81,-2.35,0.9906,2136
+reversal since close,"(0, 0.5, 0.5)",metals,0.29,0.85,0.1975,2182
+reversal since close,"(0, 0.5, 0.5)",energy,-1.51,-4.46,1.0,2186
+reversal since close,"(0, 0.5, 0.5)",currencies,0.32,0.57,0.2856,777
+reversal since close,"(0, 0.5, 0.5)",bonds,-1.14,-3.34,0.9996,2152
+reversal since close,"(0, 0.5, 0.5)",grains,-2.05,-5.95,1.0,2120
+reversal since close,"(1, 0.0, None)",all,-2.28,-6.73,1.0,2190
+reversal since close,"(1, 0.0, None)",indexes,-0.7,-2.05,0.9798,2136
+reversal since close,"(1, 0.0, None)",metals,-0.0,-0.01,0.5047,2182
+reversal since close,"(1, 0.0, None)",energy,-1.28,-3.76,0.9999,2186
+reversal since close,"(1, 0.0, None)",currencies,-1.01,-1.78,0.9621,777
+reversal since close,"(1, 0.0, None)",bonds,-2.15,-6.28,1.0,2152
+reversal since close,"(1, 0.0, None)",grains,-1.76,-5.09,1.0,2120
+reversal since close,"(1, 0.0, 0.5)",all,-2.36,-6.96,1.0,2190
+reversal since close,"(1, 0.0, 0.5)",indexes,-0.39,-1.14,0.873,2136
+reversal since close,"(1, 0.0, 0.5)",metals,0.05,0.14,0.4438,2182
+reversal since close,"(1, 0.0, 0.5)",energy,-1.31,-3.86,0.9999,2186
+reversal since close,"(1, 0.0, 0.5)",currencies,-1.37,-2.4,0.9919,777
+reversal since close,"(1, 0.0, 0.5)",bonds,-2.29,-6.7,1.0,2152
+reversal since close,"(1, 0.0, 0.5)",grains,-1.82,-5.28,1.0,2120
+reversal since close,"(1, 0.25, None)",all,-1.91,-5.63,1.0,2190
+reversal since close,"(1, 0.25, None)",indexes,-0.48,-1.4,0.9186,2136
+reversal since close,"(1, 0.25, None)",metals,-0.17,-0.51,0.6946,2182
+reversal since close,"(1, 0.25, None)",energy,-1.26,-3.72,0.9999,2186
+reversal since close,"(1, 0.25, None)",currencies,-0.78,-1.38,0.9157,777
+reversal since close,"(1, 0.25, None)",bonds,-1.85,-5.4,1.0,2152
+reversal since close,"(1, 0.25, None)",grains,-1.51,-4.37,1.0,2120
+reversal since close,"(1, 0.25, 0.5)",all,-1.95,-5.74,1.0,2190
+reversal since close,"(1, 0.25, 0.5)",indexes,-0.21,-0.61,0.7296,2136
+reversal since close,"(1, 0.25, 0.5)",metals,-0.08,-0.22,0.5883,2182
+reversal since close,"(1, 0.25, 0.5)",energy,-1.25,-3.68,0.9999,2186
+reversal since close,"(1, 0.25, 0.5)",currencies,-1.25,-2.2,0.9861,777
+reversal since close,"(1, 0.25, 0.5)",bonds,-1.9,-5.56,1.0,2152
+reversal since close,"(1, 0.25, 0.5)",grains,-1.61,-4.68,1.0,2120
+reversal since close,"(1, 0.5, None)",all,-1.8,-5.29,1.0,2190
+reversal since close,"(1, 0.5, None)",indexes,-0.66,-1.91,0.9722,2136
+reversal since close,"(1, 0.5, None)",metals,-0.14,-0.41,0.6577,2182
+reversal since close,"(1, 0.5, None)",energy,-1.28,-3.76,0.9999,2186
+reversal since close,"(1, 0.5, None)",currencies,-0.18,-0.32,0.6268,777
+reversal since close,"(1, 0.5, None)",bonds,-1.14,-3.34,0.9996,2152
+reversal since close,"(1, 0.5, None)",grains,-1.65,-4.8,1.0,2120
+reversal since close,"(1, 0.5, 0.5)",all,-1.85,-5.44,1.0,2190
+reversal since close,"(1, 0.5, 0.5)",indexes,-0.4,-1.16,0.8768,2136
+reversal since close,"(1, 0.5, 0.5)",metals,-0.06,-0.19,0.5736,2182
+reversal since close,"(1, 0.5, 0.5)",energy,-1.33,-3.91,1.0,2186
+reversal since close,"(1, 0.5, 0.5)",currencies,-0.86,-1.52,0.9351,777
+reversal since close,"(1, 0.5, 0.5)",bonds,-1.31,-3.83,0.9999,2152
+reversal since close,"(1, 0.5, 0.5)",grains,-1.68,-4.86,1.0,2120
+reversal since close,"(3, 0.0, None)",all,-2.75,-8.1,1.0,2190
+reversal since close,"(3, 0.0, None)",indexes,-0.48,-1.39,0.9177,2136
+reversal since close,"(3, 0.0, None)",metals,-0.08,-0.23,0.592,2182
+reversal since close,"(3, 0.0, None)",energy,-1.24,-3.64,0.9999,2186
+reversal since close,"(3, 0.0, None)",currencies,-1.33,-2.34,0.9904,777
+reversal since close,"(3, 0.0, None)",bonds,-2.55,-7.45,1.0,2152
+reversal since close,"(3, 0.0, None)",grains,-3.13,-9.07,1.0,2120
+reversal since close,"(3, 0.0, 0.5)",all,-2.97,-8.77,1.0,2190
+reversal since close,"(3, 0.0, 0.5)",indexes,-0.42,-1.22,0.8895,2136
+reversal since close,"(3, 0.0, 0.5)",metals,0.05,0.15,0.4401,2182
+reversal since close,"(3, 0.0, 0.5)",energy,-1.36,-4.02,1.0,2186
+reversal since close,"(3, 0.0, 0.5)",currencies,-1.61,-2.83,0.9977,777
+reversal since close,"(3, 0.0, 0.5)",bonds,-2.7,-7.9,1.0,2152
+reversal since close,"(3, 0.0, 0.5)",grains,-3.21,-9.3,1.0,2120
+reversal since close,"(3, 0.25, None)",all,-2.32,-6.85,1.0,2190
+reversal since close,"(3, 0.25, None)",indexes,-0.75,-2.19,0.9857,2136
+reversal since close,"(3, 0.25, None)",metals,0.18,0.53,0.299,2182
+reversal since close,"(3, 0.25, None)",energy,-1.17,-3.43,0.9997,2186
+reversal since close,"(3, 0.25, None)",currencies,-0.97,-1.71,0.9562,777
+reversal since close,"(3, 0.25, None)",bonds,-2.07,-6.05,1.0,2152
+reversal since close,"(3, 0.25, None)",grains,-2.47,-7.17,1.0,2120
+reversal since close,"(3, 0.25, 0.5)",all,-2.56,-7.54,1.0,2190
+reversal since close,"(3, 0.25, 0.5)",indexes,-0.7,-2.03,0.9786,2136
+reversal since close,"(3, 0.25, 0.5)",metals,0.22,0.63,0.2634,2182
+reversal since close,"(3, 0.25, 0.5)",energy,-1.32,-3.89,0.9999,2186
+reversal since close,"(3, 0.25, 0.5)",currencies,-1.23,-2.16,0.9847,777
+reversal since close,"(3, 0.25, 0.5)",bonds,-2.29,-6.68,1.0,2152
+reversal since close,"(3, 0.25, 0.5)",grains,-2.57,-7.44,1.0,2120
+reversal since close,"(3, 0.5, None)",all,-2.17,-6.39,1.0,2190
+reversal since close,"(3, 0.5, None)",indexes,-0.97,-2.83,0.9976,2136
+reversal since close,"(3, 0.5, None)",metals,0.04,0.11,0.4562,2182
+reversal since close,"(3, 0.5, None)",energy,-1.2,-3.54,0.9998,2186
+reversal since close,"(3, 0.5, None)",currencies,-0.37,-0.64,0.7397,777
+reversal since close,"(3, 0.5, None)",bonds,-1.74,-5.1,1.0,2152
+reversal since close,"(3, 0.5, None)",grains,-2.19,-6.36,1.0,2120
+reversal since close,"(3, 0.5, 0.5)",all,-2.34,-6.9,1.0,2190
+reversal since close,"(3, 0.5, 0.5)",indexes,-0.81,-2.37,0.9912,2136
+reversal since close,"(3, 0.5, 0.5)",metals,0.02,0.05,0.479,2182
+reversal since close,"(3, 0.5, 0.5)",energy,-1.36,-4.01,1.0,2186
+reversal since close,"(3, 0.5, 0.5)",currencies,-0.65,-1.14,0.8737,777
+reversal since close,"(3, 0.5, 0.5)",bonds,-1.94,-5.67,1.0,2152
+reversal since close,"(3, 0.5, 0.5)",grains,-2.33,-6.75,1.0,2120
+reversal since close,"('last hour', 0.0, None)",all,-4.57,-13.48,1.0,2190
+reversal since close,"('last hour', 0.0, None)",indexes,-0.77,-2.23,0.9871,2136
+reversal since close,"('last hour', 0.0, None)",metals,-0.76,-2.24,0.9874,2182
+reversal since close,"('last hour', 0.0, None)",energy,-3.82,-11.24,1.0,2186
+reversal since close,"('last hour', 0.0, None)",currencies,-4.71,-8.26,1.0,777
+reversal since close,"('last hour', 0.0, None)",bonds,-5.9,-17.23,1.0,2152
+reversal since close,"('last hour', 0.0, None)",grains,-3.13,-9.07,1.0,2120
+reversal since close,"('last hour', 0.0, 0.5)",all,-4.74,-13.96,1.0,2190
+reversal since close,"('last hour', 0.0, 0.5)",indexes,-0.62,-1.81,0.9652,2136
+reversal since close,"('last hour', 0.0, 0.5)",metals,-0.83,-2.45,0.9928,2182
+reversal since close,"('last hour', 0.0, 0.5)",energy,-3.81,-11.24,1.0,2186
+reversal since close,"('last hour', 0.0, 0.5)",currencies,-4.72,-8.28,1.0,777
+reversal since close,"('last hour', 0.0, 0.5)",bonds,-6.05,-17.69,1.0,2152
+reversal since close,"('last hour', 0.0, 0.5)",grains,-3.21,-9.3,1.0,2120
+reversal since close,"('last hour', 0.25, None)",all,-3.51,-10.35,1.0,2190
+reversal since close,"('last hour', 0.25, None)",indexes,-0.61,-1.78,0.9622,2136
+reversal since close,"('last hour', 0.25, None)",metals,-0.52,-1.52,0.9357,2182
+reversal since close,"('last hour', 0.25, None)",energy,-3.1,-9.13,1.0,2186
+reversal since close,"('last hour', 0.25, None)",currencies,-3.53,-6.2,1.0,777
+reversal since close,"('last hour', 0.25, None)",bonds,-4.56,-13.31,1.0,2152
+reversal since close,"('last hour', 0.25, None)",grains,-2.47,-7.17,1.0,2120
+reversal since close,"('last hour', 0.25, 0.5)",all,-3.65,-10.76,1.0,2190
+reversal since close,"('last hour', 0.25, 0.5)",indexes,-0.47,-1.37,0.9141,2136
+reversal since close,"('last hour', 0.25, 0.5)",metals,-0.55,-1.63,0.9485,2182
+reversal since close,"('last hour', 0.25, 0.5)",energy,-3.1,-9.13,1.0,2186
+reversal since close,"('last hour', 0.25, 0.5)",currencies,-3.54,-6.22,1.0,777
+reversal since close,"('last hour', 0.25, 0.5)",bonds,-4.72,-13.8,1.0,2152
+reversal since close,"('last hour', 0.25, 0.5)",grains,-2.57,-7.44,1.0,2120
+reversal since close,"('last hour', 0.5, None)",all,-2.9,-8.54,1.0,2190
+reversal since close,"('last hour', 0.5, None)",indexes,-0.67,-1.97,0.9753,2136
+reversal since close,"('last hour', 0.5, None)",metals,-0.54,-1.58,0.943,2182
+reversal since close,"('last hour', 0.5, None)",energy,-2.14,-6.29,1.0,2186
+reversal since close,"('last hour', 0.5, None)",currencies,-2.66,-4.67,1.0,777
+reversal since close,"('last hour', 0.5, None)",bonds,-3.34,-9.75,1.0,2152
+reversal since close,"('last hour', 0.5, None)",grains,-2.19,-6.36,1.0,2120
+reversal since close,"('last hour', 0.5, 0.5)",all,-3.04,-8.95,1.0,2190
+reversal since close,"('last hour', 0.5, 0.5)",indexes,-0.53,-1.53,0.9369,2136
+reversal since close,"('last hour', 0.5, 0.5)",metals,-0.61,-1.81,0.9645,2182
+reversal since close,"('last hour', 0.5, 0.5)",energy,-2.16,-6.36,1.0,2186
+reversal since close,"('last hour', 0.5, 0.5)",currencies,-2.69,-4.73,1.0,777
+reversal since close,"('last hour', 0.5, 0.5)",bonds,-3.5,-10.24,1.0,2152
+reversal since close,"('last hour', 0.5, 0.5)",grains,-2.33,-6.75,1.0,2120
+daily-flat dips,"(5, False, 'long')",all,-0.4,-1.17,0.879,2190
+daily-flat dips,"(5, False, 'long')",indexes,0.27,0.79,0.2136,2136
+daily-flat dips,"(5, False, 'long')",metals,-0.66,-1.93,0.9735,2182
+daily-flat dips,"(5, False, 'long')",energy,-0.75,-2.21,0.9865,2186
+daily-flat dips,"(5, False, 'long')",currencies,-0.73,-1.28,0.9002,777
+daily-flat dips,"(5, False, 'long')",bonds,0.18,0.53,0.2964,2152
+daily-flat dips,"(5, False, 'long')",grains,-0.06,-0.18,0.5707,2120
+daily-flat dips,"(5, False, 'both')",all,-0.63,-1.85,0.968,2190
+daily-flat dips,"(5, False, 'both')",indexes,-0.28,-0.83,0.7956,2136
+daily-flat dips,"(5, False, 'both')",metals,-0.73,-2.16,0.9845,2182
+daily-flat dips,"(5, False, 'both')",energy,-0.36,-1.05,0.8539,2186
+daily-flat dips,"(5, False, 'both')",currencies,-0.64,-1.13,0.8711,777
+daily-flat dips,"(5, False, 'both')",bonds,-0.28,-0.81,0.791,2152
+daily-flat dips,"(5, False, 'both')",grains,0.11,0.31,0.3771,2120
+daily-flat dips,"(5, True, 'long')",all,-0.16,-0.47,0.6796,2190
+daily-flat dips,"(5, True, 'long')",indexes,0.18,0.53,0.2972,2136
+daily-flat dips,"(5, True, 'long')",metals,-0.36,-1.05,0.852,2182
+daily-flat dips,"(5, True, 'long')",energy,-0.46,-1.35,0.9121,2186
+daily-flat dips,"(5, True, 'long')",currencies,-0.26,-0.45,0.6734,777
+daily-flat dips,"(5, True, 'long')",bonds,-0.11,-0.33,0.6276,2152
+daily-flat dips,"(5, True, 'long')",grains,-0.33,-0.96,0.8318,2120
+daily-flat dips,"(5, True, 'both')",all,-0.25,-0.74,0.7699,2190
+daily-flat dips,"(5, True, 'both')",indexes,0.2,0.59,0.2781,2136
+daily-flat dips,"(5, True, 'both')",metals,-0.8,-2.34,0.9904,2182
+daily-flat dips,"(5, True, 'both')",energy,0.08,0.24,0.4065,2186
+daily-flat dips,"(5, True, 'both')",currencies,0.21,0.36,0.3584,777
+daily-flat dips,"(5, True, 'both')",bonds,-0.41,-1.21,0.8871,2152
+daily-flat dips,"(5, True, 'both')",grains,0.01,0.04,0.4831,2120
+daily-flat dips,"(10, False, 'long')",all,-0.37,-1.08,0.8607,2190
+daily-flat dips,"(10, False, 'long')",indexes,0.35,1.01,0.1569,2136
+daily-flat dips,"(10, False, 'long')",metals,-0.54,-1.58,0.9433,2182
+daily-flat dips,"(10, False, 'long')",energy,-0.58,-1.7,0.9557,2186
+daily-flat dips,"(10, False, 'long')",currencies,-0.64,-1.13,0.8707,777
+daily-flat dips,"(10, False, 'long')",bonds,-0.03,-0.07,0.5294,2152
+daily-flat dips,"(10, False, 'long')",grains,-0.1,-0.28,0.6119,2120
+daily-flat dips,"(10, False, 'both')",all,-0.62,-1.83,0.9665,2190
+daily-flat dips,"(10, False, 'both')",indexes,-0.32,-0.93,0.824,2136
+daily-flat dips,"(10, False, 'both')",metals,-0.48,-1.42,0.9221,2182
+daily-flat dips,"(10, False, 'both')",energy,-0.33,-0.98,0.8369,2186
+daily-flat dips,"(10, False, 'both')",currencies,-0.52,-0.91,0.8174,777
+daily-flat dips,"(10, False, 'both')",bonds,-0.47,-1.37,0.9152,2152
+daily-flat dips,"(10, False, 'both')",grains,0.06,0.17,0.4336,2120
+daily-flat dips,"(10, True, 'long')",all,0.03,0.1,0.4593,2190
+daily-flat dips,"(10, True, 'long')",indexes,0.34,0.99,0.1607,2136
+daily-flat dips,"(10, True, 'long')",metals,0.03,0.08,0.4663,2182
+daily-flat dips,"(10, True, 'long')",energy,-0.05,-0.16,0.562,2186
+daily-flat dips,"(10, True, 'long')",currencies,-0.69,-1.21,0.8862,777
+daily-flat dips,"(10, True, 'long')",bonds,-0.22,-0.64,0.7378,2152
+daily-flat dips,"(10, True, 'long')",grains,-0.21,-0.61,0.7293,2120
+daily-flat dips,"(10, True, 'both')",all,-0.23,-0.66,0.7469,2190
+daily-flat dips,"(10, True, 'both')",indexes,0.34,0.99,0.161,2136
+daily-flat dips,"(10, True, 'both')",metals,-0.43,-1.28,0.8989,2182
+daily-flat dips,"(10, True, 'both')",energy,0.13,0.39,0.3478,2186
+daily-flat dips,"(10, True, 'both')",currencies,-0.1,-0.18,0.5722,777
+daily-flat dips,"(10, True, 'both')",bonds,-0.6,-1.76,0.9604,2152
+daily-flat dips,"(10, True, 'both')",grains,-0.17,-0.5,0.6928,2120
+currency local hours,"('home hours short',)",all,-1.33,-2.33,0.99,777
+currency local hours,"('home hours short',)",indexes,0.0,0.0,0.5,0
+currency local hours,"('home hours short',)",metals,0.0,0.0,0.5,0
+currency local hours,"('home hours short',)",energy,0.0,0.0,0.5,0
+currency local hours,"('home hours short',)",currencies,-1.33,-2.33,0.99,777
+currency local hours,"('home hours short',)",bonds,0.0,0.0,0.5,0
+currency local hours,"('home hours short',)",grains,0.0,0.0,0.5,0

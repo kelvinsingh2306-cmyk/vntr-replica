@@ -1,0 +1,550 @@
+{
+ "settings": 177,
+ "looks": 1239,
+ "finalists": 12,
+ "bar_p": 0.004166666666666667,
+ "markets": {
+  "ES": {
+   "usd_range_now": 429,
+   "cost_share": 0.0093,
+   "contract": "MES"
+  },
+  "NQ": {
+   "usd_range_now": 1022,
+   "cost_share": 0.0024,
+   "contract": "MNQ"
+  },
+  "YM": {
+   "usd_range_now": 312,
+   "cost_share": 0.008,
+   "contract": "MYM"
+  },
+  "RTY": {
+   "usd_range_now": 262,
+   "cost_share": 0.0095,
+   "contract": "M2K"
+  },
+  "GC": {
+   "usd_range_now": 1052,
+   "cost_share": 0.0033,
+   "contract": "MGC"
+  },
+  "SI": {
+   "usd_range_now": 3424,
+   "cost_share": 0.0034,
+   "contract": "SIL"
+  },
+  "HG": {
+   "usd_range_now": 389,
+   "cost_share": 0.0103,
+   "contract": "MHG"
+  },
+  "CL": {
+   "usd_range_now": 401,
+   "cost_share": 0.0087,
+   "contract": "MCL"
+  },
+  "NG": {
+   "usd_range_now": 136,
+   "cost_share": 0.0257,
+   "contract": "MNG"
+  },
+  "6E": {
+   "usd_range_now": 776,
+   "cost_share": 0.0132,
+   "contract": "6E"
+  },
+  "6J": {
+   "usd_range_now": 530,
+   "cost_share": 0.0193,
+   "contract": "6J"
+  },
+  "6B": {
+   "usd_range_now": 483,
+   "cost_share": 0.0212,
+   "contract": "6B"
+  },
+  "6A": {
+   "usd_range_now": 518,
+   "cost_share": 0.0174,
+   "contract": "6A"
+  },
+  "6C": {
+   "usd_range_now": 303,
+   "cost_share": 0.0297,
+   "contract": "6C"
+  },
+  "ZN": {
+   "usd_range_now": 488,
+   "cost_share": 0.0402,
+   "contract": "ZN"
+  },
+  "ZB": {
+   "usd_range_now": 928,
+   "cost_share": 0.0377,
+   "contract": "ZB"
+  },
+  "ZC": {
+   "usd_range_now": 447,
+   "cost_share": 0.0369,
+   "contract": "ZC"
+  },
+  "ZS": {
+   "usd_range_now": 919,
+   "cost_share": 0.0179,
+   "contract": "ZS"
+  },
+  "ZW": {
+   "usd_range_now": 820,
+   "cost_share": 0.0201,
+   "contract": "ZW"
+  }
+ },
+ "exam": [
+  {
+   "family": "session trend",
+   "setting": "(60, -1, 1.0, 'long')",
+   "group": "all",
+   "old": {
+    "sharpe": -0.04,
+    "t": -0.12,
+    "p": 0.5465,
+    "days": 2190
+   },
+   "new": {
+    "sharpe": -0.57,
+    "t": -1.63,
+    "p": 0.9481,
+    "days": 2059
+   },
+   "last12": {
+    "sharpe": -1.38,
+    "t": -1.4,
+    "p": 0.9189,
+    "days": 258
+   },
+   "per_market_new_t": {
+    "ES": 1.16,
+    "NQ": 1.81,
+    "YM": -0.02,
+    "RTY": -0.62,
+    "GC": 1.42,
+    "SI": -0.32,
+    "HG": 0.25,
+    "CL": -0.67,
+    "NG": -1.91,
+    "6E": -1.68,
+    "6J": -2.67,
+    "6B": -1.2,
+    "6A": -1.1,
+    "6C": -2.48,
+    "ZN": -0.52,
+    "ZB": -1.43,
+    "ZC": -0.96,
+    "ZS": -1.14,
+    "ZW": -3.29
+   },
+   "pass": false
+  },
+  {
+   "family": "breakout",
+   "setting": "('night', 0.5, 2.0, True)",
+   "group": "all",
+   "old": {
+    "sharpe": 0.24,
+    "t": 0.72,
+    "p": 0.2351,
+    "days": 2190
+   },
+   "new": {
+    "sharpe": -0.74,
+    "t": -2.11,
+    "p": 0.9824,
+    "days": 2059
+   },
+   "last12": {
+    "sharpe": -0.23,
+    "t": -0.23,
+    "p": 0.5908,
+    "days": 258
+   },
+   "per_market_new_t": {
+    "ES": 1.15,
+    "NQ": 1.92,
+    "YM": -1.05,
+    "RTY": -0.0,
+    "GC": 0.38,
+    "SI": 0.61,
+    "HG": 0.96,
+    "CL": -0.49,
+    "NG": -0.54,
+    "6E": -0.44,
+    "6J": -0.41,
+    "6B": -1.3,
+    "6A": -0.22,
+    "6C": -2.15,
+    "ZN": -4.21,
+    "ZB": -3.68,
+    "ZC": -1.0,
+    "ZS": -0.23,
+    "ZW": -1.02
+   },
+   "pass": false
+  },
+  {
+   "family": "momentum since close",
+   "setting": "(0, 0.5, 0.5)",
+   "group": "all",
+   "old": {
+    "sharpe": 0.71,
+    "t": 2.1,
+    "p": 0.0177,
+    "days": 2190
+   },
+   "new": {
+    "sharpe": -0.43,
+    "t": -1.24,
+    "p": 0.892,
+    "days": 2059
+   },
+   "last12": {
+    "sharpe": 0.33,
+    "t": 0.33,
+    "p": 0.3691,
+    "days": 258
+   },
+   "per_market_new_t": {
+    "ES": 0.57,
+    "NQ": 0.79,
+    "YM": -0.25,
+    "RTY": -1.19,
+    "GC": 0.57,
+    "SI": 0.78,
+    "HG": -0.11,
+    "CL": -0.58,
+    "NG": -0.9,
+    "6E": 0.39,
+    "6J": 0.19,
+    "6B": -0.94,
+    "6A": -0.87,
+    "6C": -1.99,
+    "ZN": -2.06,
+    "ZB": -1.46,
+    "ZC": -1.26,
+    "ZS": 0.61,
+    "ZW": -0.34
+   },
+   "pass": false
+  },
+  {
+   "family": "reversal since close",
+   "setting": "(0, 0.5, 0.5)",
+   "group": "all",
+   "old": {
+    "sharpe": -1.77,
+    "t": -5.22,
+    "p": 1.0,
+    "days": 2190
+   },
+   "new": {
+    "sharpe": -1.13,
+    "t": -3.22,
+    "p": 0.9994,
+    "days": 2059
+   },
+   "last12": {
+    "sharpe": -2.07,
+    "t": -2.09,
+    "p": 0.9818,
+    "days": 258
+   },
+   "per_market_new_t": {
+    "ES": -0.47,
+    "NQ": -1.32,
+    "YM": -0.67,
+    "RTY": 0.29,
+    "GC": -0.2,
+    "SI": -1.71,
+    "HG": -1.65,
+    "CL": -0.62,
+    "NG": -2.62,
+    "6E": -1.7,
+    "6J": -0.88,
+    "6B": 0.34,
+    "6A": -0.6,
+    "6C": 0.15,
+    "ZN": -1.39,
+    "ZB": -2.08,
+    "ZC": -2.09,
+    "ZS": -2.04,
+    "ZW": -1.91
+   },
+   "pass": false
+  },
+  {
+   "family": "daily-flat dips",
+   "setting": "(10, True, 'long')",
+   "group": "all",
+   "old": {
+    "sharpe": 0.03,
+    "t": 0.1,
+    "p": 0.4593,
+    "days": 2190
+   },
+   "new": {
+    "sharpe": 0.25,
+    "t": 0.73,
+    "p": 0.2341,
+    "days": 2059
+   },
+   "last12": {
+    "sharpe": 0.17,
+    "t": 0.17,
+    "p": 0.4329,
+    "days": 258
+   },
+   "per_market_new_t": {
+    "ES": 1.7,
+    "NQ": 1.32,
+    "YM": 0.89,
+    "RTY": 1.26,
+    "GC": 0.22,
+    "SI": -0.19,
+    "HG": -0.22,
+    "CL": -0.09,
+    "NG": 0.6,
+    "6E": -1.3,
+    "6J": -0.13,
+    "6B": 0.86,
+    "6A": -0.17,
+    "6C": -1.91,
+    "ZN": 0.4,
+    "ZB": 0.19,
+    "ZC": -0.08,
+    "ZS": -0.6,
+    "ZW": -0.44
+   },
+   "pass": false
+  },
+  {
+   "family": "currency local hours",
+   "setting": "('home hours short',)",
+   "group": "all",
+   "old": {
+    "sharpe": -1.33,
+    "t": -2.33,
+    "p": 0.99,
+    "days": 777
+   },
+   "new": {
+    "sharpe": -1.26,
+    "t": -3.59,
+    "p": 0.9998,
+    "days": 2028
+   },
+   "last12": {
+    "sharpe": -0.56,
+    "t": -0.57,
+    "p": 0.7147,
+    "days": 254
+   },
+   "per_market_new_t": {
+    "ES": 0.0,
+    "NQ": 0.0,
+    "YM": 0.0,
+    "RTY": 0.0,
+    "GC": 0.0,
+    "SI": 0.0,
+    "HG": 0.0,
+    "CL": 0.0,
+    "NG": 0.0,
+    "6E": -0.75,
+    "6J": -2.2,
+    "6B": -1.84,
+    "6A": -2.07,
+    "6C": -3.21,
+    "ZN": 0.0,
+    "ZB": 0.0,
+    "ZC": 0.0,
+    "ZS": 0.0,
+    "ZW": 0.0
+   },
+   "pass": false
+  },
+  {
+   "family": "session trend",
+   "setting": "(120, -1, 0.5, 'long')",
+   "group": "indexes",
+   "old": {
+    "sharpe": 0.85,
+    "t": 2.47,
+    "p": 0.0068,
+    "days": 2136
+   },
+   "new": {
+    "sharpe": 0.14,
+    "t": 0.41,
+    "p": 0.3426,
+    "days": 2041
+   },
+   "last12": {
+    "sharpe": 0.26,
+    "t": 0.26,
+    "p": 0.3986,
+    "days": 255
+   },
+   "per_market_new_t": {
+    "ES": 1.19,
+    "NQ": 2.01,
+    "YM": -0.59,
+    "RTY": -1.58
+   },
+   "pass": false
+  },
+  {
+   "family": "breakout",
+   "setting": "(1, 0.5, 1.0, True)",
+   "group": "metals",
+   "old": {
+    "sharpe": 0.35,
+    "t": 1.03,
+    "p": 0.1526,
+    "days": 2182
+   },
+   "new": {
+    "sharpe": 0.15,
+    "t": 0.42,
+    "p": 0.3366,
+    "days": 2056
+   },
+   "last12": {
+    "sharpe": -0.77,
+    "t": -0.78,
+    "p": 0.782,
+    "days": 258
+   },
+   "per_market_new_t": {
+    "GC": 1.47,
+    "SI": 0.06,
+    "HG": -0.88
+   },
+   "pass": false
+  },
+  {
+   "family": "momentum since close",
+   "setting": "(0, 0.5, None)",
+   "group": "energy",
+   "old": {
+    "sharpe": 0.85,
+    "t": 2.5,
+    "p": 0.0061,
+    "days": 2186
+   },
+   "new": {
+    "sharpe": -0.56,
+    "t": -1.59,
+    "p": 0.9443,
+    "days": 2057
+   },
+   "last12": {
+    "sharpe": -0.49,
+    "t": -0.5,
+    "p": 0.6908,
+    "days": 258
+   },
+   "per_market_new_t": {
+    "CL": -0.9,
+    "NG": -1.16
+   },
+   "pass": false
+  },
+  {
+   "family": "reversal since close",
+   "setting": "(0, 0.5, None)",
+   "group": "currencies",
+   "old": {
+    "sharpe": 0.35,
+    "t": 0.61,
+    "p": 0.2698,
+    "days": 777
+   },
+   "new": {
+    "sharpe": -0.3,
+    "t": -0.86,
+    "p": 0.8049,
+    "days": 2028
+   },
+   "last12": {
+    "sharpe": -0.51,
+    "t": -0.52,
+    "p": 0.6967,
+    "days": 254
+   },
+   "per_market_new_t": {
+    "6E": -1.26,
+    "6J": -1.13,
+    "6B": 0.29,
+    "6A": -0.54,
+    "6C": 0.34
+   },
+   "pass": false
+  },
+  {
+   "family": "daily-flat dips",
+   "setting": "(5, False, 'long')",
+   "group": "bonds",
+   "old": {
+    "sharpe": 0.18,
+    "t": 0.53,
+    "p": 0.2964,
+    "days": 2152
+   },
+   "new": {
+    "sharpe": -0.24,
+    "t": -0.68,
+    "p": 0.7504,
+    "days": 2036
+   },
+   "last12": {
+    "sharpe": 0.16,
+    "t": 0.16,
+    "p": 0.4354,
+    "days": 255
+   },
+   "per_market_new_t": {
+    "ZN": -0.86,
+    "ZB": -0.31
+   },
+   "pass": false
+  },
+  {
+   "family": "momentum since close",
+   "setting": "(0, 0.5, 0.5)",
+   "group": "grains",
+   "old": {
+    "sharpe": 0.97,
+    "t": 2.82,
+    "p": 0.0024,
+    "days": 2120
+   },
+   "new": {
+    "sharpe": -0.16,
+    "t": -0.46,
+    "p": 0.6771,
+    "days": 1982
+   },
+   "last12": {
+    "sharpe": -0.46,
+    "t": -0.46,
+    "p": 0.677,
+    "days": 248
+   },
+   "per_market_new_t": {
+    "ZC": -1.26,
+    "ZS": 0.61,
+    "ZW": -0.34
+   },
+   "pass": false
+  }
+ ]
+}
