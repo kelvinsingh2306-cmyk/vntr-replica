@@ -58,7 +58,7 @@
 
   <section class="card full" id="signal" data-embeddable>
     <h2>Today's signals (paper trading)</h2>
-    <p class="note">Session <span data-draw="sig-date" data-source="signal" data-field="date" data-row="0">—</span>. Updated on weekdays at about 9:58 and 11:07 am ET from 10-minute-delayed prices. A7 is the round 7 version of A (on big-range days the stop is cut to 150 points instead of skipping); both are paper traded side by side. Advice only: nothing is ever placed for you.</p>
+    <p class="note">Session <span data-draw="sig-date" data-source="signal" data-field="date" data-row="0">—</span>. Updated on weekdays at about 9:58 and 11:07 am ET from 10-minute-delayed prices. A7 is the round 7 version of A (on big-range days the stop is cut to 150 points instead of skipping); both are paper traded side by side. From December 28, D (9:30-10:15 range, either direction) and B-half (B with half its old target) are paper traded too. Advice only: nothing is ever placed for you.</p>
     <div class="scroll" style="margin-top:8px">
       <table class="text" data-source="signal" data-row-key="key">
         <thead><tr><th data-field="strategy">Strategy</th><th data-field="status">Status</th><th data-field="reason">What to do</th><th data-field="levels">Levels</th><th data-field="filters">Today's filters</th></tr></thead>
@@ -67,8 +67,8 @@
     </div>
   </section>
   <section class="card full" id="ledger" data-embeddable>
-    <h2>Paper ledger: A vs A7</h2>
-    <p class="note">Filled in after each weekday close (about 4:20 pm ET): what each version would have done on 1 MNQ, with the same rules and fills as the backtest. Started Friday, December 11. Running totals: A <b data-draw="led-a" data-source="paper_ledger">—</b>, A7 <b data-draw="led-a7" data-source="paper_ledger">—</b>.</p>
+    <h2>Paper ledger: A, A7, D and B-half</h2>
+    <p class="note">Filled in after each weekday close (about 4:20 pm ET): what each version would have done on 1 MNQ, with the same rules and fills as the backtest. A and A7 started Friday, December 11; D and B-half (B with half its old target) started Monday, December 28. Running totals: A <b data-draw="led-a" data-source="paper_ledger">—</b>, A7 <b data-draw="led-a7" data-source="paper_ledger">—</b>, D <b data-draw="led-d" data-source="paper_ledger">—</b>, B-half <b data-draw="led-bh" data-source="paper_ledger">—</b>.</p>
     <div class="scroll" style="margin-top:8px">
       <table class="text" data-source="paper_ledger" data-row-key="key">
         <thead><tr><th data-field="date">Date</th><th data-field="strategy">Version</th><th data-field="decision">Decision</th><th data-field="why">Why</th><th data-field="side">Side</th><th data-field="entry">Entry</th><th data-field="stop">Stop</th><th data-field="target">Target</th><th data-field="exit">Exit</th><th data-field="result">Result</th><th data-field="pnl">P&amp;L</th><th data-field="total">Running total</th></tr></thead>
@@ -663,7 +663,7 @@
     if (s.status === 'ok' && !s.data.length) { const tr = document.createElement('tr'); const td = document.createElement('td'); td.colSpan = 12; td.textContent = 'No entries yet. The first one is added after the close on Friday, December 11.'; tr.appendChild(td); tb.appendChild(tr); }
   });
   const ledTot = (k) => () => { const s = dash.data('paper_ledger'); if (s.status !== 'ok') return null; const rows = s.data.filter((r) => r.strategy === k).sort((x, y) => (x.date < y.date ? 1 : -1)); return rows.length ? NQ.usd(+rows[0].total) : '$0'; };
-  txt('led-a', ledTot('A')); txt('led-a7', ledTot('A7'));
+  txt('led-a', ledTot('A')); txt('led-a7', ledTot('A7')); txt('led-d', ledTot('D')); txt('led-bh', ledTot('B-half'));
   dash.draw('sig-rows', (tb) => tableRows(tb, 'signal', (r) => [r.strategy, pill(r.status), r.reason, r.levels || '', r.filters]));
   dash.draw('l12-summary-rows', (tb) => tableRows(tb, 'last12_summary', (r) => [r.strategy, NQ.usd(+r.net), r.trades, NQ.pct(+r.win_rate), f2(+r.profit_factor),
     NQ.usd(+r.max_dd), NQ.usd(+r.best_day), NQ.usd(+r.worst_day), r.months_up, f2(+r.test_pf)]));
