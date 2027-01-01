@@ -1,0 +1,3698 @@
+[
+ {
+  "account": "Tradeify Growth Gauntlet 25K",
+  "mix": "D",
+  "shares": [
+   0.6,
+   0.4,
+   0.05
+  ],
+  "dev_half": 400,
+  "full": {
+   "per_year": 588,
+   "up": 0.754,
+   "up_1y": 0.444,
+   "median_total": 1708,
+   "p10": -930,
+   "p90": 4414,
+   "deepest_hole": -992,
+   "evals_year": 4.05,
+   "pass": 0.369,
+   "payouts_year": 0.93
+  },
+  "half": {
+   "per_year": 190,
+   "up": 0.506,
+   "up_1y": 0.328,
+   "median_total": 32,
+   "p10": -1178,
+   "p90": 2918,
+   "deepest_hole": -1178,
+   "evals_year": 5.14,
+   "pass": 0.296,
+   "payouts_year": 0.57
+  },
+  "none": {
+   "per_year": -79,
+   "up": 0.278,
+   "up_1y": 0.242,
+   "median_total": -340,
+   "p10": -1364,
+   "p90": 1584,
+   "deepest_hole": -1364,
+   "evals_year": 6.22,
+   "pass": 0.237,
+   "payouts_year": 0.34
+  },
+  "noskill": {
+   "per_year": -128,
+   "up": 0.248,
+   "up_1y": 0.216,
+   "median_total": -526,
+   "p10": -1426,
+   "p90": 1056,
+   "deepest_hole": -1426,
+   "evals_year": 6.44,
+   "pass": 0.219,
+   "payouts_year": 0.3
+  },
+  "cost2": {
+   "per_year": 465,
+   "up": 0.704,
+   "up_1y": 0.42,
+   "median_total": 994,
+   "p10": -992,
+   "p90": 4004,
+   "deepest_hole": -992,
+   "evals_year": 4.33,
+   "pass": 0.35,
+   "payouts_year": 0.82
+  },
+  "real_order": {
+   "per_year_median": 621,
+   "worst_start": 332,
+   "up_share": 1.0,
+   "up_after_1y": 0.48,
+   "deepest_hole": -1240
+  }
+ },
+ {
+  "account": "Tradeify Growth Gauntlet 25K",
+  "mix": "D+We",
+  "shares": [
+   0.6,
+   0.4,
+   0.05
+  ],
+  "dev_half": 470,
+  "full": {
+   "per_year": 814,
+   "up": 0.8,
+   "up_1y": 0.536,
+   "median_total": 2266,
+   "p10": -278,
+   "p90": 5556,
+   "deepest_hole": -992,
+   "evals_year": 4.33,
+   "pass": 0.375,
+   "payouts_year": 1.2
+  },
+  "half": {
+   "per_year": 328,
+   "up": 0.588,
+   "up_1y": 0.391,
+   "median_total": 746,
+   "p10": -1240,
+   "p90": 3694,
+   "deepest_hole": -1240,
+   "evals_year": 5.42,
+   "pass": 0.312,
+   "payouts_year": 0.74
+  },
+  "none": {
+   "per_year": -12,
+   "up": 0.366,
+   "up_1y": 0.282,
+   "median_total": -340,
+   "p10": -1426,
+   "p90": 1770,
+   "deepest_hole": -1426,
+   "evals_year": 6.57,
+   "pass": 0.248,
+   "payouts_year": 0.44
+  },
+  "noskill": {
+   "per_year": -89,
+   "up": 0.298,
+   "up_1y": 0.252,
+   "median_total": -464,
+   "p10": -1488,
+   "p90": 1522,
+   "deepest_hole": -1488,
+   "evals_year": 6.87,
+   "pass": 0.229,
+   "payouts_year": 0.37
+  },
+  "cost2": {
+   "per_year": 653,
+   "up": 0.745,
+   "up_1y": 0.496,
+   "median_total": 1770,
+   "p10": -992,
+   "p90": 4780,
+   "deepest_hole": -1054,
+   "evals_year": 4.62,
+   "pass": 0.362,
+   "payouts_year": 1.04
+  },
+  "real_order": {
+   "per_year_median": 310,
+   "worst_start": 81,
+   "up_share": 1.0,
+   "up_after_1y": 0.35,
+   "deepest_hole": -2170
+  }
+ },
+ {
+  "account": "Tradeify Growth Gauntlet 25K",
+  "mix": "D+Wn",
+  "shares": [
+   0.6,
+   0.15,
+   0.05
+  ],
+  "dev_half": 646,
+  "full": {
+   "per_year": 781,
+   "up": 0.779,
+   "up_1y": 0.532,
+   "median_total": 2018,
+   "p10": -402,
+   "p90": 5370,
+   "deepest_hole": -998,
+   "evals_year": 4.5,
+   "pass": 0.384,
+   "payouts_year": 1.18
+  },
+  "half": {
+   "per_year": 289,
+   "up": 0.544,
+   "up_1y": 0.38,
+   "median_total": 622,
+   "p10": -1240,
+   "p90": 3694,
+   "deepest_hole": -1240,
+   "evals_year": 5.45,
+   "pass": 0.314,
+   "payouts_year": 0.7
+  },
+  "none": {
+   "per_year": -48,
+   "up": 0.345,
+   "up_1y": 0.268,
+   "median_total": -464,
+   "p10": -1488,
+   "p90": 1708,
+   "deepest_hole": -1488,
+   "evals_year": 6.71,
+   "pass": 0.246,
+   "payouts_year": 0.41
+  },
+  "noskill": {
+   "per_year": -108,
+   "up": 0.288,
+   "up_1y": 0.233,
+   "median_total": -526,
+   "p10": -1550,
+   "p90": 1584,
+   "deepest_hole": -1550,
+   "evals_year": 6.94,
+   "pass": 0.231,
+   "payouts_year": 0.36
+  },
+  "cost2": {
+   "per_year": 681,
+   "up": 0.74,
+   "up_1y": 0.489,
+   "median_total": 1770,
+   "p10": -930,
+   "p90": 4904,
+   "deepest_hole": -1054,
+   "evals_year": 4.64,
+   "pass": 0.369,
+   "payouts_year": 1.08
+  },
+  "real_order": {
+   "per_year_median": 1448,
+   "worst_start": 136,
+   "up_share": 1.0,
+   "up_after_1y": 0.47,
+   "deepest_hole": -1054
+  }
+ },
+ {
+  "account": "Tradeify Growth Gauntlet 25K",
+  "mix": "D+Wn+N*",
+  "shares": [
+   0.6,
+   0.25,
+   0.05
+  ],
+  "dev_half": 701,
+  "full": {
+   "per_year": 937,
+   "up": 0.819,
+   "up_1y": 0.53,
+   "median_total": 3198,
+   "p10": -526,
+   "p90": 5804,
+   "deepest_hole": -1240,
+   "evals_year": 4.69,
+   "pass": 0.412,
+   "payouts_year": 1.36
+  },
+  "half": {
+   "per_year": 383,
+   "up": 0.625,
+   "up_1y": 0.399,
+   "median_total": 684,
+   "p10": -1488,
+   "p90": 4004,
+   "deepest_hole": -1488,
+   "evals_year": 5.91,
+   "pass": 0.36,
+   "payouts_year": 0.83
+  },
+  "none": {
+   "per_year": -47,
+   "up": 0.384,
+   "up_1y": 0.29,
+   "median_total": -588,
+   "p10": -1736,
+   "p90": 2298,
+   "deepest_hole": -1736,
+   "evals_year": 7.54,
+   "pass": 0.3,
+   "payouts_year": 0.47
+  },
+  "noskill": {
+   "per_year": -103,
+   "up": 0.345,
+   "up_1y": 0.271,
+   "median_total": -650,
+   "p10": -1798,
+   "p90": 1926,
+   "deepest_hole": -1798,
+   "evals_year": 7.85,
+   "pass": 0.294,
+   "payouts_year": 0.43
+  },
+  "cost2": {
+   "per_year": 825,
+   "up": 0.793,
+   "up_1y": 0.504,
+   "median_total": 2670,
+   "p10": -650,
+   "p90": 5494,
+   "deepest_hole": -1302,
+   "evals_year": 4.85,
+   "pass": 0.405,
+   "payouts_year": 1.25
+  },
+  "real_order": {
+   "per_year_median": 1292,
+   "worst_start": 184,
+   "up_share": 1.0,
+   "up_after_1y": 0.58,
+   "deepest_hole": -1860
+  }
+ },
+ {
+  "account": "Tradeify Growth Gauntlet 50K",
+  "mix": "D",
+  "shares": [
+   0.6,
+   0.4,
+   0.05
+  ],
+  "dev_half": 787,
+  "full": {
+   "per_year": 1063,
+   "up": 0.858,
+   "up_1y": 0.391,
+   "median_total": 3385,
+   "p10": -1045,
+   "p90": 6370,
+   "deepest_hole": -1140,
+   "evals_year": 2.38,
+   "pass": 0.387,
+   "payouts_year": 0.95
+  },
+  "half": {
+   "per_year": 456,
+   "up": 0.686,
+   "up_1y": 0.269,
+   "median_total": 685,
+   "p10": -1425,
+   "p90": 5020,
+   "deepest_hole": -1425,
+   "evals_year": 3.33,
+   "pass": 0.32,
+   "payouts_year": 0.57
+  },
+  "none": {
+   "per_year": 19,
+   "up": 0.444,
+   "up_1y": 0.182,
+   "median_total": -170,
+   "p10": -1805,
+   "p90": 3005,
+   "deepest_hole": -1805,
+   "evals_year": 4.48,
+   "pass": 0.245,
+   "payouts_year": 0.33
+  },
+  "noskill": {
+   "per_year": -64,
+   "up": 0.384,
+   "up_1y": 0.17,
+   "median_total": -950,
+   "p10": -1805,
+   "p90": 2510,
+   "deepest_hole": -1805,
+   "evals_year": 4.77,
+   "pass": 0.233,
+   "payouts_year": 0.29
+  },
+  "cost2": {
+   "per_year": 895,
+   "up": 0.814,
+   "up_1y": 0.35,
+   "median_total": 2415,
+   "p10": -1140,
+   "p90": 6275,
+   "deepest_hole": -1235,
+   "evals_year": 2.62,
+   "pass": 0.371,
+   "payouts_year": 0.85
+  },
+  "real_order": {
+   "per_year_median": 929,
+   "worst_start": 129,
+   "up_share": 1.0,
+   "up_after_1y": 0.36,
+   "deepest_hole": -1140
+  }
+ },
+ {
+  "account": "Tradeify Growth Gauntlet 50K",
+  "mix": "D+We",
+  "shares": [
+   0.6,
+   0.4,
+   0.05
+  ],
+  "dev_half": 901,
+  "full": {
+   "per_year": 1461,
+   "up": 0.908,
+   "up_1y": 0.471,
+   "median_total": 4830,
+   "p10": 20,
+   "p90": 7910,
+   "deepest_hole": -1140,
+   "evals_year": 2.56,
+   "pass": 0.401,
+   "payouts_year": 1.26
+  },
+  "half": {
+   "per_year": 678,
+   "up": 0.732,
+   "up_1y": 0.324,
+   "median_total": 1750,
+   "p10": -1520,
+   "p90": 5990,
+   "deepest_hole": -1520,
+   "evals_year": 3.48,
+   "pass": 0.33,
+   "payouts_year": 0.75
+  },
+  "none": {
+   "per_year": 99,
+   "up": 0.473,
+   "up_1y": 0.221,
+   "median_total": -170,
+   "p10": -1900,
+   "p90": 3385,
+   "deepest_hole": -1900,
+   "evals_year": 4.76,
+   "pass": 0.26,
+   "payouts_year": 0.41
+  },
+  "noskill": {
+   "per_year": -34,
+   "up": 0.378,
+   "up_1y": 0.192,
+   "median_total": -455,
+   "p10": -1995,
+   "p90": 2910,
+   "deepest_hole": -1995,
+   "evals_year": 5.17,
+   "pass": 0.242,
+   "payouts_year": 0.34
+  },
+  "cost2": {
+   "per_year": 1214,
+   "up": 0.866,
+   "up_1y": 0.422,
+   "median_total": 3575,
+   "p10": -950,
+   "p90": 7340,
+   "deepest_hole": -1235,
+   "evals_year": 2.75,
+   "pass": 0.383,
+   "payouts_year": 1.09
+  },
+  "real_order": {
+   "per_year_median": 1526,
+   "worst_start": 760,
+   "up_share": 1.0,
+   "up_after_1y": 0.39,
+   "deepest_hole": -950
+  }
+ },
+ {
+  "account": "Tradeify Growth Gauntlet 50K",
+  "mix": "D+Wn",
+  "shares": [
+   0.6,
+   0.4,
+   0.05
+  ],
+  "dev_half": 1248,
+  "full": {
+   "per_year": 1656,
+   "up": 0.904,
+   "up_1y": 0.536,
+   "median_total": 5268,
+   "p10": 20,
+   "p90": 9584,
+   "deepest_hole": -1140,
+   "evals_year": 2.87,
+   "pass": 0.42,
+   "payouts_year": 1.43
+  },
+  "half": {
+   "per_year": 803,
+   "up": 0.733,
+   "up_1y": 0.387,
+   "median_total": 1940,
+   "p10": -1520,
+   "p90": 6275,
+   "deepest_hole": -1615,
+   "evals_year": 3.82,
+   "pass": 0.341,
+   "payouts_year": 0.86
+  },
+  "none": {
+   "per_year": 150,
+   "up": 0.462,
+   "up_1y": 0.276,
+   "median_total": -170,
+   "p10": -1900,
+   "p90": 3975,
+   "deepest_hole": -1900,
+   "evals_year": 5.12,
+   "pass": 0.268,
+   "payouts_year": 0.47
+  },
+  "noskill": {
+   "per_year": 91,
+   "up": 0.425,
+   "up_1y": 0.26,
+   "median_total": -265,
+   "p10": -1995,
+   "p90": 3765,
+   "deepest_hole": -1995,
+   "evals_year": 5.36,
+   "pass": 0.259,
+   "payouts_year": 0.44
+  },
+  "cost2": {
+   "per_year": 1462,
+   "up": 0.886,
+   "up_1y": 0.522,
+   "median_total": 4735,
+   "p10": -170,
+   "p90": 8690,
+   "deepest_hole": -1235,
+   "evals_year": 3.04,
+   "pass": 0.399,
+   "payouts_year": 1.3
+  },
+  "real_order": {
+   "per_year_median": 1873,
+   "worst_start": 1250,
+   "up_share": 1.0,
+   "up_after_1y": 0.5,
+   "deepest_hole": -1520
+  }
+ },
+ {
+  "account": "Tradeify Growth Gauntlet 50K",
+  "mix": "D+Wn+N*",
+  "shares": [
+   0.6,
+   0.15,
+   0.05
+  ],
+  "dev_half": 1209,
+  "full": {
+   "per_year": 1894,
+   "up": 0.936,
+   "up_1y": 0.678,
+   "median_total": 5800,
+   "p10": 1180,
+   "p90": 10230,
+   "deepest_hole": -1045,
+   "evals_year": 3.14,
+   "pass": 0.456,
+   "payouts_year": 1.62
+  },
+  "half": {
+   "per_year": 930,
+   "up": 0.764,
+   "up_1y": 0.493,
+   "median_total": 2625,
+   "p10": -740,
+   "p90": 6770,
+   "deepest_hole": -1615,
+   "evals_year": 4.26,
+   "pass": 0.38,
+   "payouts_year": 0.99
+  },
+  "none": {
+   "per_year": 264,
+   "up": 0.529,
+   "up_1y": 0.36,
+   "median_total": 515,
+   "p10": -2090,
+   "p90": 4260,
+   "deepest_hole": -2090,
+   "evals_year": 5.63,
+   "pass": 0.324,
+   "payouts_year": 0.59
+  },
+  "noskill": {
+   "per_year": 166,
+   "up": 0.479,
+   "up_1y": 0.326,
+   "median_total": -170,
+   "p10": -2185,
+   "p90": 3880,
+   "deepest_hole": -2185,
+   "evals_year": 5.96,
+   "pass": 0.312,
+   "payouts_year": 0.54
+  },
+  "cost2": {
+   "per_year": 1704,
+   "up": 0.916,
+   "up_1y": 0.644,
+   "median_total": 5305,
+   "p10": 305,
+   "p90": 9165,
+   "deepest_hole": -1045,
+   "evals_year": 3.32,
+   "pass": 0.437,
+   "payouts_year": 1.5
+  },
+  "real_order": {
+   "per_year_median": 2021,
+   "worst_start": 1486,
+   "up_share": 1.0,
+   "up_after_1y": 0.83,
+   "deepest_hole": -950
+  }
+ },
+ {
+  "account": "Tradeify Growth Gauntlet 100K",
+  "mix": "D",
+  "shares": [
+   0.6,
+   0.25,
+   0.05
+  ],
+  "dev_half": 801,
+  "full": {
+   "per_year": 1157,
+   "up": 0.827,
+   "up_1y": 0.374,
+   "median_total": 3260,
+   "p10": -1360,
+   "p90": 8150,
+   "deepest_hole": -1530,
+   "evals_year": 1.72,
+   "pass": 0.357,
+   "payouts_year": 0.8
+  },
+  "half": {
+   "per_year": 453,
+   "up": 0.632,
+   "up_1y": 0.264,
+   "median_total": 950,
+   "p10": -2040,
+   "p90": 5230,
+   "deepest_hole": -2040,
+   "evals_year": 2.46,
+   "pass": 0.275,
+   "payouts_year": 0.48
+  },
+  "none": {
+   "per_year": -105,
+   "up": 0.392,
+   "up_1y": 0.17,
+   "median_total": -1140,
+   "p10": -2550,
+   "p90": 2920,
+   "deepest_hole": -2720,
+   "evals_year": 3.41,
+   "pass": 0.228,
+   "payouts_year": 0.26
+  },
+  "noskill": {
+   "per_year": -220,
+   "up": 0.318,
+   "up_1y": 0.155,
+   "median_total": -1530,
+   "p10": -2720,
+   "p90": 2580,
+   "deepest_hole": -2720,
+   "evals_year": 3.66,
+   "pass": 0.215,
+   "payouts_year": 0.22
+  },
+  "cost2": {
+   "per_year": 953,
+   "up": 0.772,
+   "up_1y": 0.341,
+   "median_total": 2750,
+   "p10": -1530,
+   "p90": 7030,
+   "deepest_hole": -1700,
+   "evals_year": 1.87,
+   "pass": 0.327,
+   "payouts_year": 0.71
+  },
+  "real_order": {
+   "per_year_median": 871,
+   "worst_start": -688,
+   "up_share": 0.82,
+   "up_after_1y": 0.28,
+   "deepest_hole": -2210
+  }
+ },
+ {
+  "account": "Tradeify Growth Gauntlet 100K",
+  "mix": "D+We",
+  "shares": [
+   0.6,
+   0.25,
+   0.05
+  ],
+  "dev_half": 979,
+  "full": {
+   "per_year": 1725,
+   "up": 0.89,
+   "up_1y": 0.462,
+   "median_total": 5415,
+   "p10": -347,
+   "p90": 9610,
+   "deepest_hole": -1530,
+   "evals_year": 1.81,
+   "pass": 0.364,
+   "payouts_year": 1.13
+  },
+  "half": {
+   "per_year": 712,
+   "up": 0.686,
+   "up_1y": 0.286,
+   "median_total": 1900,
+   "p10": -2040,
+   "p90": 6860,
+   "deepest_hole": -2210,
+   "evals_year": 2.56,
+   "pass": 0.291,
+   "payouts_year": 0.64
+  },
+  "none": {
+   "per_year": 11,
+   "up": 0.43,
+   "up_1y": 0.204,
+   "median_total": -410,
+   "p10": -2720,
+   "p90": 4040,
+   "deepest_hole": -2890,
+   "evals_year": 3.63,
+   "pass": 0.235,
+   "payouts_year": 0.35
+  },
+  "noskill": {
+   "per_year": -178,
+   "up": 0.335,
+   "up_1y": 0.166,
+   "median_total": -1190,
+   "p10": -2890,
+   "p90": 3027,
+   "deepest_hole": -2890,
+   "evals_year": 4.01,
+   "pass": 0.219,
+   "payouts_year": 0.28
+  },
+  "cost2": {
+   "per_year": 1399,
+   "up": 0.848,
+   "up_1y": 0.398,
+   "median_total": 4550,
+   "p10": -1207,
+   "p90": 8320,
+   "deepest_hole": -1700,
+   "evals_year": 1.97,
+   "pass": 0.342,
+   "payouts_year": 0.96
+  },
+  "real_order": {
+   "per_year_median": 2115,
+   "worst_start": 1033,
+   "up_share": 1.0,
+   "up_after_1y": 0.36,
+   "deepest_hole": -1870
+  }
+ },
+ {
+  "account": "Tradeify Growth Gauntlet 100K",
+  "mix": "D+Wn",
+  "shares": [
+   0.6,
+   0.25,
+   0.05
+  ],
+  "dev_half": 1450,
+  "full": {
+   "per_year": 2164,
+   "up": 0.918,
+   "up_1y": 0.547,
+   "median_total": 6860,
+   "p10": 270,
+   "p90": 11750,
+   "deepest_hole": -1530,
+   "evals_year": 2.16,
+   "pass": 0.379,
+   "payouts_year": 1.41
+  },
+  "half": {
+   "per_year": 941,
+   "up": 0.714,
+   "up_1y": 0.382,
+   "median_total": 2410,
+   "p10": -2210,
+   "p90": 7980,
+   "deepest_hole": -2227,
+   "evals_year": 2.97,
+   "pass": 0.303,
+   "payouts_year": 0.8
+  },
+  "none": {
+   "per_year": 100,
+   "up": 0.437,
+   "up_1y": 0.254,
+   "median_total": -240,
+   "p10": -2890,
+   "p90": 4657,
+   "deepest_hole": -2890,
+   "evals_year": 4.06,
+   "pass": 0.242,
+   "payouts_year": 0.44
+  },
+  "noskill": {
+   "per_year": -38,
+   "up": 0.376,
+   "up_1y": 0.232,
+   "median_total": -580,
+   "p10": -3060,
+   "p90": 4040,
+   "deepest_hole": -3060,
+   "evals_year": 4.28,
+   "pass": 0.236,
+   "payouts_year": 0.38
+  },
+  "cost2": {
+   "per_year": 1886,
+   "up": 0.884,
+   "up_1y": 0.511,
+   "median_total": 6180,
+   "p10": -240,
+   "p90": 11070,
+   "deepest_hole": -1700,
+   "evals_year": 2.3,
+   "pass": 0.358,
+   "payouts_year": 1.26
+  },
+  "real_order": {
+   "per_year_median": 2425,
+   "worst_start": 828,
+   "up_share": 1.0,
+   "up_after_1y": 0.51,
+   "deepest_hole": -3060
+  }
+ },
+ {
+  "account": "Tradeify Growth Gauntlet 100K",
+  "mix": "D+Wn+N*",
+  "shares": [
+   0.6,
+   0.05,
+   0.05
+  ],
+  "dev_half": 1433,
+  "full": {
+   "per_year": 2367,
+   "up": 0.944,
+   "up_1y": 0.614,
+   "median_total": 7300,
+   "p10": 1220,
+   "p90": 12090,
+   "deepest_hole": -1360,
+   "evals_year": 2.18,
+   "pass": 0.418,
+   "payouts_year": 1.52
+  },
+  "half": {
+   "per_year": 1093,
+   "up": 0.77,
+   "up_1y": 0.42,
+   "median_total": 2920,
+   "p10": -1870,
+   "p90": 8150,
+   "deepest_hole": -2210,
+   "evals_year": 2.96,
+   "pass": 0.354,
+   "payouts_year": 0.89
+  },
+  "none": {
+   "per_year": 141,
+   "up": 0.462,
+   "up_1y": 0.248,
+   "median_total": -240,
+   "p10": -2890,
+   "p90": 4827,
+   "deepest_hole": -2907,
+   "evals_year": 4.08,
+   "pass": 0.307,
+   "payouts_year": 0.46
+  },
+  "noskill": {
+   "per_year": 10,
+   "up": 0.414,
+   "up_1y": 0.238,
+   "median_total": -410,
+   "p10": -3060,
+   "p90": 4210,
+   "deepest_hole": -3060,
+   "evals_year": 4.33,
+   "pass": 0.294,
+   "payouts_year": 0.41
+  },
+  "cost2": {
+   "per_year": 2095,
+   "up": 0.924,
+   "up_1y": 0.568,
+   "median_total": 6520,
+   "p10": 440,
+   "p90": 11410,
+   "deepest_hole": -1530,
+   "evals_year": 2.29,
+   "pass": 0.404,
+   "payouts_year": 1.38
+  },
+  "real_order": {
+   "per_year_median": 2478,
+   "worst_start": 1495,
+   "up_share": 1.0,
+   "up_after_1y": 0.8,
+   "deepest_hole": -1360
+  }
+ },
+ {
+  "account": "Tradeify Growth Gauntlet 150K",
+  "mix": "D",
+  "shares": [
+   0.6,
+   0.25,
+   0.1
+  ],
+  "dev_half": 698,
+  "full": {
+   "per_year": 1389,
+   "up": 0.762,
+   "up_1y": 0.346,
+   "median_total": 3693,
+   "p10": -2152,
+   "p90": 10174,
+   "deepest_hole": -2421,
+   "evals_year": 1.69,
+   "pass": 0.328,
+   "payouts_year": 0.82
+  },
+  "half": {
+   "per_year": 366,
+   "up": 0.523,
+   "up_1y": 0.229,
+   "median_total": 367,
+   "p10": -3228,
+   "p90": 7396,
+   "deepest_hole": -3228,
+   "evals_year": 2.37,
+   "pass": 0.261,
+   "payouts_year": 0.45
+  },
+  "none": {
+   "per_year": -309,
+   "up": 0.32,
+   "up_1y": 0.155,
+   "median_total": -1883,
+   "p10": -4035,
+   "p90": 3693,
+   "deepest_hole": -4035,
+   "evals_year": 3.2,
+   "pass": 0.217,
+   "payouts_year": 0.24
+  },
+  "noskill": {
+   "per_year": -452,
+   "up": 0.275,
+   "up_1y": 0.132,
+   "median_total": -2421,
+   "p10": -4304,
+   "p90": 2886,
+   "deepest_hole": -4304,
+   "evals_year": 3.44,
+   "pass": 0.207,
+   "payouts_year": 0.21
+  },
+  "cost2": {
+   "per_year": 1111,
+   "up": 0.7,
+   "up_1y": 0.306,
+   "median_total": 3155,
+   "p10": -2421,
+   "p90": 9905,
+   "deepest_hole": -2690,
+   "evals_year": 1.82,
+   "pass": 0.31,
+   "payouts_year": 0.71
+  },
+  "real_order": {
+   "per_year_median": 953,
+   "worst_start": -661,
+   "up_share": 0.95,
+   "up_after_1y": 0.24,
+   "deepest_hole": -3766
+  }
+ },
+ {
+  "account": "Tradeify Growth Gauntlet 150K",
+  "mix": "D+We",
+  "shares": [
+   0.6,
+   0.25,
+   0.1
+  ],
+  "dev_half": 841,
+  "full": {
+   "per_year": 1927,
+   "up": 0.84,
+   "up_1y": 0.41,
+   "median_total": 6212,
+   "p10": -1883,
+   "p90": 11617,
+   "deepest_hole": -2421,
+   "evals_year": 1.74,
+   "pass": 0.349,
+   "payouts_year": 1.06
+  },
+  "half": {
+   "per_year": 645,
+   "up": 0.616,
+   "up_1y": 0.278,
+   "median_total": 1443,
+   "p10": -3228,
+   "p90": 8462,
+   "deepest_hole": -3255,
+   "evals_year": 2.38,
+   "pass": 0.277,
+   "payouts_year": 0.57
+  },
+  "none": {
+   "per_year": -250,
+   "up": 0.351,
+   "up_1y": 0.186,
+   "median_total": -1883,
+   "p10": -4304,
+   "p90": 4060,
+   "deepest_hole": -4304,
+   "evals_year": 3.39,
+   "pass": 0.227,
+   "payouts_year": 0.29
+  },
+  "noskill": {
+   "per_year": -448,
+   "up": 0.283,
+   "up_1y": 0.162,
+   "median_total": -2421,
+   "p10": -4573,
+   "p90": 3155,
+   "deepest_hole": -4573,
+   "evals_year": 3.75,
+   "pass": 0.212,
+   "payouts_year": 0.25
+  },
+  "cost2": {
+   "per_year": 1537,
+   "up": 0.778,
+   "up_1y": 0.387,
+   "median_total": 4598,
+   "p10": -2179,
+   "p90": 10174,
+   "deepest_hole": -2690,
+   "evals_year": 1.87,
+   "pass": 0.321,
+   "payouts_year": 0.91
+  },
+  "real_order": {
+   "per_year_median": 2376,
+   "worst_start": 982,
+   "up_share": 1.0,
+   "up_after_1y": 0.29,
+   "deepest_hole": -2959
+  }
+ },
+ {
+  "account": "Tradeify Growth Gauntlet 150K",
+  "mix": "D+Wn",
+  "shares": [
+   0.6,
+   0.25,
+   0.05
+  ],
+  "dev_half": 1346,
+  "full": {
+   "per_year": 2339,
+   "up": 0.884,
+   "up_1y": 0.474,
+   "median_total": 8193,
+   "p10": -538,
+   "p90": 12693,
+   "deepest_hole": -2421,
+   "evals_year": 1.85,
+   "pass": 0.363,
+   "payouts_year": 1.26
+  },
+  "half": {
+   "per_year": 906,
+   "up": 0.66,
+   "up_1y": 0.316,
+   "median_total": 2348,
+   "p10": -3228,
+   "p90": 9367,
+   "deepest_hole": -3497,
+   "evals_year": 2.51,
+   "pass": 0.286,
+   "payouts_year": 0.7
+  },
+  "none": {
+   "per_year": -165,
+   "up": 0.379,
+   "up_1y": 0.208,
+   "median_total": -1247,
+   "p10": -4304,
+   "p90": 4867,
+   "deepest_hole": -4304,
+   "evals_year": 3.56,
+   "pass": 0.23,
+   "payouts_year": 0.35
+  },
+  "noskill": {
+   "per_year": -326,
+   "up": 0.328,
+   "up_1y": 0.183,
+   "median_total": -1883,
+   "p10": -4573,
+   "p90": 4231,
+   "deepest_hole": -4573,
+   "evals_year": 3.8,
+   "pass": 0.219,
+   "payouts_year": 0.31
+  },
+  "cost2": {
+   "per_year": 2064,
+   "up": 0.846,
+   "up_1y": 0.445,
+   "median_total": 6848,
+   "p10": -1883,
+   "p90": 12155,
+   "deepest_hole": -2421,
+   "evals_year": 1.91,
+   "pass": 0.35,
+   "payouts_year": 1.15
+  },
+  "real_order": {
+   "per_year_median": 2273,
+   "worst_start": 945,
+   "up_share": 1.0,
+   "up_after_1y": 0.27,
+   "deepest_hole": -4035
+  }
+ },
+ {
+  "account": "Tradeify Growth Gauntlet 150K",
+  "mix": "D+Wn+N*",
+  "shares": [
+   0.6,
+   0.1,
+   0.05
+  ],
+  "dev_half": 1386,
+  "full": {
+   "per_year": 2992,
+   "up": 0.953,
+   "up_1y": 0.59,
+   "median_total": 9098,
+   "p10": 2348,
+   "p90": 15212,
+   "deepest_hole": -1883,
+   "evals_year": 1.66,
+   "pass": 0.414,
+   "payouts_year": 1.53
+  },
+  "half": {
+   "per_year": 1350,
+   "up": 0.778,
+   "up_1y": 0.39,
+   "median_total": 3693,
+   "p10": -2421,
+   "p90": 10174,
+   "deepest_hole": -2959,
+   "evals_year": 2.29,
+   "pass": 0.339,
+   "payouts_year": 0.87
+  },
+  "none": {
+   "per_year": 103,
+   "up": 0.467,
+   "up_1y": 0.238,
+   "median_total": -440,
+   "p10": -4035,
+   "p90": 5943,
+   "deepest_hole": -4035,
+   "evals_year": 3.35,
+   "pass": 0.292,
+   "payouts_year": 0.45
+  },
+  "noskill": {
+   "per_year": -135,
+   "up": 0.393,
+   "up_1y": 0.202,
+   "median_total": -978,
+   "p10": -4304,
+   "p90": 4867,
+   "deepest_hole": -4573,
+   "evals_year": 3.59,
+   "pass": 0.279,
+   "payouts_year": 0.37
+  },
+  "cost2": {
+   "per_year": 2621,
+   "up": 0.93,
+   "up_1y": 0.539,
+   "median_total": 8462,
+   "p10": 905,
+   "p90": 14136,
+   "deepest_hole": -2152,
+   "evals_year": 1.75,
+   "pass": 0.394,
+   "payouts_year": 1.37
+  },
+  "real_order": {
+   "per_year_median": 3293,
+   "worst_start": 1916,
+   "up_share": 1.0,
+   "up_after_1y": 0.76,
+   "deepest_hole": -2690
+  }
+ },
+ {
+  "account": "Tradeify Select Daily 50K",
+  "mix": "D",
+  "shares": [
+   0.4,
+   0.4,
+   0.35
+  ],
+  "dev_half": 348,
+  "full": {
+   "per_year": 628,
+   "up": 0.68,
+   "up_1y": 0.378,
+   "median_total": 1646,
+   "p10": -1566,
+   "p90": 5872,
+   "deepest_hole": -1631,
+   "evals_year": 2.9,
+   "pass": 0.399,
+   "payouts_year": 1.53
+  },
+  "half": {
+   "per_year": 100,
+   "up": 0.446,
+   "up_1y": 0.254,
+   "median_total": -404,
+   "p10": -1914,
+   "p90": 3505,
+   "deepest_hole": -2088,
+   "evals_year": 3.37,
+   "pass": 0.296,
+   "payouts_year": 0.92
+  },
+  "none": {
+   "per_year": -282,
+   "up": 0.254,
+   "up_1y": 0.16,
+   "median_total": -1664,
+   "p10": -2436,
+   "p90": 1776,
+   "deepest_hole": -2436,
+   "evals_year": 3.92,
+   "pass": 0.221,
+   "payouts_year": 0.55
+  },
+  "noskill": {
+   "per_year": -356,
+   "up": 0.221,
+   "up_1y": 0.144,
+   "median_total": -1773,
+   "p10": -2436,
+   "p90": 1422,
+   "deepest_hole": -2436,
+   "evals_year": 4.05,
+   "pass": 0.204,
+   "payouts_year": 0.49
+  },
+  "cost2": {
+   "per_year": 458,
+   "up": 0.616,
+   "up_1y": 0.342,
+   "median_total": 1075,
+   "p10": -1740,
+   "p90": 5255,
+   "deepest_hole": -1740,
+   "evals_year": 2.96,
+   "pass": 0.368,
+   "payouts_year": 1.32
+  },
+  "real_order": {
+   "per_year_median": 114,
+   "worst_start": -231,
+   "up_share": 0.85,
+   "up_after_1y": 0.46,
+   "deepest_hole": -1392
+  }
+ },
+ {
+  "account": "Tradeify Select Daily 50K",
+  "mix": "D+We",
+  "shares": [
+   0.6,
+   0.4,
+   0.35
+  ],
+  "dev_half": 398,
+  "full": {
+   "per_year": 1022,
+   "up": 0.79,
+   "up_1y": 0.514,
+   "median_total": 2646,
+   "p10": -1496,
+   "p90": 7929,
+   "deepest_hole": -2088,
+   "evals_year": 4.48,
+   "pass": 0.375,
+   "payouts_year": 2.51
+  },
+  "half": {
+   "per_year": 277,
+   "up": 0.546,
+   "up_1y": 0.373,
+   "median_total": 345,
+   "p10": -2784,
+   "p90": 4949,
+   "deepest_hole": -2784,
+   "evals_year": 5.13,
+   "pass": 0.308,
+   "payouts_year": 1.65
+  },
+  "none": {
+   "per_year": -318,
+   "up": 0.307,
+   "up_1y": 0.24,
+   "median_total": -1476,
+   "p10": -3480,
+   "p90": 2385,
+   "deepest_hole": -3480,
+   "evals_year": 5.97,
+   "pass": 0.247,
+   "payouts_year": 1.02
+  },
+  "noskill": {
+   "per_year": -432,
+   "up": 0.261,
+   "up_1y": 0.22,
+   "median_total": -1916,
+   "p10": -3654,
+   "p90": 1844,
+   "deepest_hole": -3654,
+   "evals_year": 6.22,
+   "pass": 0.232,
+   "payouts_year": 0.94
+  },
+  "cost2": {
+   "per_year": 754,
+   "up": 0.725,
+   "up_1y": 0.452,
+   "median_total": 1833,
+   "p10": -2093,
+   "p90": 6794,
+   "deepest_hole": -2436,
+   "evals_year": 4.6,
+   "pass": 0.352,
+   "payouts_year": 2.19
+  },
+  "real_order": {
+   "per_year_median": 1071,
+   "worst_start": 579,
+   "up_share": 1.0,
+   "up_after_1y": 0.54,
+   "deepest_hole": -2088
+  }
+ },
+ {
+  "account": "Tradeify Select Daily 50K",
+  "mix": "D+Wn",
+  "shares": [
+   0.6,
+   0.4,
+   0.35
+  ],
+  "dev_half": 611,
+  "full": {
+   "per_year": 1144,
+   "up": 0.811,
+   "up_1y": 0.54,
+   "median_total": 3062,
+   "p10": -1317,
+   "p90": 8443,
+   "deepest_hole": -2165,
+   "evals_year": 4.78,
+   "pass": 0.381,
+   "payouts_year": 2.77
+  },
+  "half": {
+   "per_year": 343,
+   "up": 0.582,
+   "up_1y": 0.393,
+   "median_total": 675,
+   "p10": -2854,
+   "p90": 5325,
+   "deepest_hole": -2958,
+   "evals_year": 5.42,
+   "pass": 0.309,
+   "payouts_year": 1.79
+  },
+  "none": {
+   "per_year": -291,
+   "up": 0.328,
+   "up_1y": 0.259,
+   "median_total": -1363,
+   "p10": -3480,
+   "p90": 2448,
+   "deepest_hole": -3588,
+   "evals_year": 6.25,
+   "pass": 0.246,
+   "payouts_year": 1.14
+  },
+  "noskill": {
+   "per_year": -390,
+   "up": 0.284,
+   "up_1y": 0.238,
+   "median_total": -1673,
+   "p10": -3654,
+   "p90": 2205,
+   "deepest_hole": -3654,
+   "evals_year": 6.47,
+   "pass": 0.232,
+   "payouts_year": 1.07
+  },
+  "cost2": {
+   "per_year": 968,
+   "up": 0.776,
+   "up_1y": 0.503,
+   "median_total": 2523,
+   "p10": -1676,
+   "p90": 7773,
+   "deepest_hole": -2269,
+   "evals_year": 4.83,
+   "pass": 0.369,
+   "payouts_year": 2.56
+  },
+  "real_order": {
+   "per_year_median": 458,
+   "worst_start": 10,
+   "up_share": 1.0,
+   "up_after_1y": 0.47,
+   "deepest_hole": -3132
+  }
+ },
+ {
+  "account": "Tradeify Select Daily 50K",
+  "mix": "D+Wn+N*",
+  "shares": [
+   0.05,
+   0.4,
+   0.35
+  ],
+  "dev_half": 947,
+  "full": {
+   "per_year": 1532,
+   "up": 0.84,
+   "up_1y": 0.532,
+   "median_total": 3979,
+   "p10": -920,
+   "p90": 10724,
+   "deepest_hole": -1740,
+   "evals_year": 3.76,
+   "pass": 0.445,
+   "payouts_year": 2.58
+  },
+  "half": {
+   "per_year": 624,
+   "up": 0.632,
+   "up_1y": 0.38,
+   "median_total": 1428,
+   "p10": -2088,
+   "p90": 6787,
+   "deepest_hole": -2262,
+   "evals_year": 4.08,
+   "pass": 0.33,
+   "payouts_year": 1.6
+  },
+  "none": {
+   "per_year": -5,
+   "up": 0.402,
+   "up_1y": 0.249,
+   "median_total": -911,
+   "p10": -2610,
+   "p90": 3679,
+   "deepest_hole": -2610,
+   "evals_year": 4.55,
+   "pass": 0.23,
+   "payouts_year": 0.95
+  },
+  "noskill": {
+   "per_year": -114,
+   "up": 0.358,
+   "up_1y": 0.228,
+   "median_total": -1274,
+   "p10": -2610,
+   "p90": 3121,
+   "deepest_hole": -2688,
+   "evals_year": 4.65,
+   "pass": 0.214,
+   "payouts_year": 0.83
+  },
+  "cost2": {
+   "per_year": 1316,
+   "up": 0.803,
+   "up_1y": 0.507,
+   "median_total": 3463,
+   "p10": -1209,
+   "p90": 9447,
+   "deepest_hole": -1740,
+   "evals_year": 3.8,
+   "pass": 0.424,
+   "payouts_year": 2.35
+  },
+  "real_order": {
+   "per_year_median": 3035,
+   "worst_start": 1896,
+   "up_share": 1.0,
+   "up_after_1y": 0.68,
+   "deepest_hole": -1843
+  }
+ },
+ {
+  "account": "Lucid Flex 50K",
+  "mix": "D",
+  "shares": [
+   0.6,
+   0.4,
+   0.05
+  ],
+  "dev_half": 860,
+  "full": {
+   "per_year": 1124,
+   "up": 0.876,
+   "up_1y": 0.602,
+   "median_total": 3144,
+   "p10": -325,
+   "p90": 7229,
+   "deepest_hole": -978,
+   "evals_year": 3.88,
+   "pass": 0.357,
+   "payouts_year": 1.69
+  },
+  "half": {
+   "per_year": 601,
+   "up": 0.736,
+   "up_1y": 0.482,
+   "median_total": 1486,
+   "p10": -1245,
+   "p90": 5195,
+   "deepest_hole": -1334,
+   "evals_year": 4.56,
+   "pass": 0.29,
+   "payouts_year": 1.16
+  },
+  "none": {
+   "per_year": 212,
+   "up": 0.55,
+   "up_1y": 0.344,
+   "median_total": 277,
+   "p10": -1600,
+   "p90": 3458,
+   "deepest_hole": -1600,
+   "evals_year": 5.39,
+   "pass": 0.229,
+   "payouts_year": 0.8
+  },
+  "noskill": {
+   "per_year": 123,
+   "up": 0.494,
+   "up_1y": 0.329,
+   "median_total": -22,
+   "p10": -1689,
+   "p90": 3117,
+   "deepest_hole": -1689,
+   "evals_year": 5.59,
+   "pass": 0.216,
+   "payouts_year": 0.72
+  },
+  "cost2": {
+   "per_year": 992,
+   "up": 0.862,
+   "up_1y": 0.573,
+   "median_total": 2732,
+   "p10": -423,
+   "p90": 6791,
+   "deepest_hole": -978,
+   "evals_year": 3.99,
+   "pass": 0.341,
+   "payouts_year": 1.55
+  },
+  "real_order": {
+   "per_year_median": 770,
+   "worst_start": 111,
+   "up_share": 1.0,
+   "up_after_1y": 0.5,
+   "deepest_hole": -1867
+  }
+ },
+ {
+  "account": "Lucid Flex 50K",
+  "mix": "D+We",
+  "shares": [
+   0.6,
+   0.4,
+   0.05
+  ],
+  "dev_half": 1035,
+  "full": {
+   "per_year": 1500,
+   "up": 0.924,
+   "up_1y": 0.673,
+   "median_total": 4270,
+   "p10": 364,
+   "p90": 8903,
+   "deepest_hole": -889,
+   "evals_year": 4.34,
+   "pass": 0.376,
+   "payouts_year": 2.15
+  },
+  "half": {
+   "per_year": 824,
+   "up": 0.8,
+   "up_1y": 0.55,
+   "median_total": 2119,
+   "p10": -876,
+   "p90": 6268,
+   "deepest_hole": -1334,
+   "evals_year": 5.04,
+   "pass": 0.307,
+   "payouts_year": 1.46
+  },
+  "none": {
+   "per_year": 324,
+   "up": 0.605,
+   "up_1y": 0.404,
+   "median_total": 565,
+   "p10": -1689,
+   "p90": 4192,
+   "deepest_hole": -1689,
+   "evals_year": 5.91,
+   "pass": 0.247,
+   "payouts_year": 0.98
+  },
+  "noskill": {
+   "per_year": 218,
+   "up": 0.545,
+   "up_1y": 0.378,
+   "median_total": 295,
+   "p10": -1778,
+   "p90": 3591,
+   "deepest_hole": -1778,
+   "evals_year": 6.15,
+   "pass": 0.232,
+   "payouts_year": 0.88
+  },
+  "cost2": {
+   "per_year": 1254,
+   "up": 0.892,
+   "up_1y": 0.624,
+   "median_total": 3444,
+   "p10": -74,
+   "p90": 7966,
+   "deepest_hole": -980,
+   "evals_year": 4.52,
+   "pass": 0.351,
+   "payouts_year": 1.89
+  },
+  "real_order": {
+   "per_year_median": 1657,
+   "worst_start": 943,
+   "up_share": 1.0,
+   "up_after_1y": 0.61,
+   "deepest_hole": -1067
+  }
+ },
+ {
+  "account": "Lucid Flex 50K",
+  "mix": "D+Wn",
+  "shares": [
+   0.6,
+   0.4,
+   0.1
+  ],
+  "dev_half": 1314,
+  "full": {
+   "per_year": 1756,
+   "up": 0.917,
+   "up_1y": 0.687,
+   "median_total": 4918,
+   "p10": 385,
+   "p90": 10760,
+   "deepest_hole": -889,
+   "evals_year": 4.6,
+   "pass": 0.381,
+   "payouts_year": 2.17
+  },
+  "half": {
+   "per_year": 969,
+   "up": 0.807,
+   "up_1y": 0.568,
+   "median_total": 2432,
+   "p10": -881,
+   "p90": 7250,
+   "deepest_hole": -1334,
+   "evals_year": 5.28,
+   "pass": 0.31,
+   "payouts_year": 1.48
+  },
+  "none": {
+   "per_year": 395,
+   "up": 0.604,
+   "up_1y": 0.414,
+   "median_total": 690,
+   "p10": -1689,
+   "p90": 4753,
+   "deepest_hole": -1778,
+   "evals_year": 6.17,
+   "pass": 0.243,
+   "payouts_year": 0.99
+  },
+  "noskill": {
+   "per_year": 292,
+   "up": 0.546,
+   "up_1y": 0.381,
+   "median_total": 372,
+   "p10": -1778,
+   "p90": 4334,
+   "deepest_hole": -1778,
+   "evals_year": 6.4,
+   "pass": 0.233,
+   "payouts_year": 0.91
+  },
+  "cost2": {
+   "per_year": 1574,
+   "up": 0.909,
+   "up_1y": 0.662,
+   "median_total": 4282,
+   "p10": 160,
+   "p90": 10007,
+   "deepest_hole": -978,
+   "evals_year": 4.69,
+   "pass": 0.368,
+   "payouts_year": 2.02
+  },
+  "real_order": {
+   "per_year_median": 1839,
+   "worst_start": 1091,
+   "up_share": 1.0,
+   "up_after_1y": 0.65,
+   "deepest_hole": -1067
+  }
+ },
+ {
+  "account": "Lucid Flex 50K",
+  "mix": "D+Wn+N*",
+  "shares": [
+   0.6,
+   0.4,
+   0.05
+  ],
+  "dev_half": 1955,
+  "full": {
+   "per_year": 2540,
+   "up": 0.936,
+   "up_1y": 0.682,
+   "median_total": 6981,
+   "p10": 843,
+   "p90": 15262,
+   "deepest_hole": -1156,
+   "evals_year": 5.96,
+   "pass": 0.314,
+   "payouts_year": 2.36
+  },
+  "half": {
+   "per_year": 1457,
+   "up": 0.801,
+   "up_1y": 0.546,
+   "median_total": 3677,
+   "p10": -1148,
+   "p90": 10768,
+   "deepest_hole": -1778,
+   "evals_year": 6.73,
+   "pass": 0.263,
+   "payouts_year": 1.61
+  },
+  "none": {
+   "per_year": 694,
+   "up": 0.64,
+   "up_1y": 0.418,
+   "median_total": 1362,
+   "p10": -2223,
+   "p90": 7122,
+   "deepest_hole": -2223,
+   "evals_year": 7.81,
+   "pass": 0.209,
+   "payouts_year": 1.11
+  },
+  "noskill": {
+   "per_year": 553,
+   "up": 0.591,
+   "up_1y": 0.394,
+   "median_total": 886,
+   "p10": -2311,
+   "p90": 6672,
+   "deepest_hole": -2311,
+   "evals_year": 8.09,
+   "pass": 0.198,
+   "payouts_year": 1.02
+  },
+  "cost2": {
+   "per_year": 2314,
+   "up": 0.908,
+   "up_1y": 0.642,
+   "median_total": 6346,
+   "p10": 111,
+   "p90": 14170,
+   "deepest_hole": -1332,
+   "evals_year": 6.04,
+   "pass": 0.307,
+   "payouts_year": 2.2
+  },
+  "real_order": {
+   "per_year_median": 4730,
+   "worst_start": 3690,
+   "up_share": 1.0,
+   "up_after_1y": 0.78,
+   "deepest_hole": -1689
+  }
+ },
+ {
+  "account": "Lucid Flex 100K",
+  "mix": "D",
+  "shares": [
+   0.6,
+   0.4,
+   0.05
+  ],
+  "dev_half": 833,
+  "full": {
+   "per_year": 1087,
+   "up": 0.788,
+   "up_1y": 0.478,
+   "median_total": 2969,
+   "p10": -1408,
+   "p90": 8211,
+   "deepest_hole": -1806,
+   "evals_year": 3.58,
+   "pass": 0.29,
+   "payouts_year": 1.48
+  },
+  "half": {
+   "per_year": 440,
+   "up": 0.588,
+   "up_1y": 0.344,
+   "median_total": 860,
+   "p10": -2258,
+   "p90": 5516,
+   "deepest_hole": -2258,
+   "evals_year": 4.28,
+   "pass": 0.223,
+   "payouts_year": 0.98
+  },
+  "none": {
+   "per_year": -8,
+   "up": 0.434,
+   "up_1y": 0.258,
+   "median_total": -579,
+   "p10": -2709,
+   "p90": 3478,
+   "deepest_hole": -2709,
+   "evals_year": 5.08,
+   "pass": 0.173,
+   "payouts_year": 0.68
+  },
+  "noskill": {
+   "per_year": -112,
+   "up": 0.379,
+   "up_1y": 0.234,
+   "median_total": -899,
+   "p10": -2709,
+   "p90": 3040,
+   "deepest_hole": -2860,
+   "evals_year": 5.29,
+   "pass": 0.161,
+   "payouts_year": 0.61
+  },
+  "cost2": {
+   "per_year": 902,
+   "up": 0.734,
+   "up_1y": 0.442,
+   "median_total": 2472,
+   "p10": -1656,
+   "p90": 7455,
+   "deepest_hole": -1806,
+   "evals_year": 3.69,
+   "pass": 0.269,
+   "payouts_year": 1.32
+  },
+  "real_order": {
+   "per_year_median": -284,
+   "worst_start": -740,
+   "up_share": 0.22,
+   "up_after_1y": 0.4,
+   "deepest_hole": -2860
+  }
+ },
+ {
+  "account": "Lucid Flex 100K",
+  "mix": "D+We",
+  "shares": [
+   0.6,
+   0.4,
+   0.1
+  ],
+  "dev_half": 1032,
+  "full": {
+   "per_year": 1625,
+   "up": 0.852,
+   "up_1y": 0.558,
+   "median_total": 4543,
+   "p10": -774,
+   "p90": 10704,
+   "deepest_hole": -1656,
+   "evals_year": 3.94,
+   "pass": 0.316,
+   "payouts_year": 1.96
+  },
+  "half": {
+   "per_year": 723,
+   "up": 0.666,
+   "up_1y": 0.412,
+   "median_total": 1685,
+   "p10": -2258,
+   "p90": 7429,
+   "deepest_hole": -2408,
+   "evals_year": 4.7,
+   "pass": 0.24,
+   "payouts_year": 1.27
+  },
+  "none": {
+   "per_year": 171,
+   "up": 0.488,
+   "up_1y": 0.315,
+   "median_total": -105,
+   "p10": -2860,
+   "p90": 4606,
+   "deepest_hole": -2860,
+   "evals_year": 5.59,
+   "pass": 0.189,
+   "payouts_year": 0.89
+  },
+  "noskill": {
+   "per_year": -17,
+   "up": 0.424,
+   "up_1y": 0.288,
+   "median_total": -678,
+   "p10": -3010,
+   "p90": 3862,
+   "deepest_hole": -3010,
+   "evals_year": 5.84,
+   "pass": 0.171,
+   "payouts_year": 0.76
+  },
+  "cost2": {
+   "per_year": 1257,
+   "up": 0.788,
+   "up_1y": 0.494,
+   "median_total": 3500,
+   "p10": -1438,
+   "p90": 9450,
+   "deepest_hole": -1956,
+   "evals_year": 4.12,
+   "pass": 0.289,
+   "payouts_year": 1.68
+  },
+  "real_order": {
+   "per_year_median": 1800,
+   "worst_start": 860,
+   "up_share": 1.0,
+   "up_after_1y": 0.48,
+   "deepest_hole": -2345
+  }
+ },
+ {
+  "account": "Lucid Flex 100K",
+  "mix": "D+Wn",
+  "shares": [
+   0.6,
+   0.4,
+   0.05
+  ],
+  "dev_half": 1310,
+  "full": {
+   "per_year": 1851,
+   "up": 0.858,
+   "up_1y": 0.566,
+   "median_total": 5082,
+   "p10": -661,
+   "p90": 12297,
+   "deepest_hole": -1656,
+   "evals_year": 4.17,
+   "pass": 0.322,
+   "payouts_year": 2.01
+  },
+  "half": {
+   "per_year": 847,
+   "up": 0.694,
+   "up_1y": 0.416,
+   "median_total": 2009,
+   "p10": -2258,
+   "p90": 7978,
+   "deepest_hole": -2408,
+   "evals_year": 4.88,
+   "pass": 0.242,
+   "payouts_year": 1.3
+  },
+  "none": {
+   "per_year": 156,
+   "up": 0.482,
+   "up_1y": 0.309,
+   "median_total": -156,
+   "p10": -2860,
+   "p90": 4881,
+   "deepest_hole": -3010,
+   "evals_year": 5.79,
+   "pass": 0.187,
+   "payouts_year": 0.85
+  },
+  "noskill": {
+   "per_year": 56,
+   "up": 0.428,
+   "up_1y": 0.281,
+   "median_total": -588,
+   "p10": -3010,
+   "p90": 4691,
+   "deepest_hole": -3010,
+   "evals_year": 5.96,
+   "pass": 0.179,
+   "payouts_year": 0.79
+  },
+  "cost2": {
+   "per_year": 1600,
+   "up": 0.834,
+   "up_1y": 0.555,
+   "median_total": 4268,
+   "p10": -1109,
+   "p90": 11247,
+   "deepest_hole": -1806,
+   "evals_year": 4.29,
+   "pass": 0.3,
+   "payouts_year": 1.84
+  },
+  "real_order": {
+   "per_year_median": 889,
+   "worst_start": 264,
+   "up_share": 1.0,
+   "up_after_1y": 0.47,
+   "deepest_hole": -3462
+  }
+ },
+ {
+  "account": "Lucid Flex 100K",
+  "mix": "D+Wn+N*",
+  "shares": [
+   0.6,
+   0.4,
+   0.05
+  ],
+  "dev_half": 2008,
+  "full": {
+   "per_year": 2693,
+   "up": 0.867,
+   "up_1y": 0.58,
+   "median_total": 7516,
+   "p10": -1009,
+   "p90": 17322,
+   "deepest_hole": -2258,
+   "evals_year": 5.55,
+   "pass": 0.265,
+   "payouts_year": 2.2
+  },
+  "half": {
+   "per_year": 1373,
+   "up": 0.709,
+   "up_1y": 0.464,
+   "median_total": 3227,
+   "p10": -2950,
+   "p90": 12136,
+   "deepest_hole": -3160,
+   "evals_year": 6.36,
+   "pass": 0.209,
+   "payouts_year": 1.48
+  },
+  "none": {
+   "per_year": 422,
+   "up": 0.52,
+   "up_1y": 0.34,
+   "median_total": 316,
+   "p10": -3762,
+   "p90": 7939,
+   "deepest_hole": -3762,
+   "evals_year": 7.48,
+   "pass": 0.157,
+   "payouts_year": 0.98
+  },
+  "noskill": {
+   "per_year": 254,
+   "up": 0.48,
+   "up_1y": 0.313,
+   "median_total": -209,
+   "p10": -3762,
+   "p90": 7174,
+   "deepest_hole": -3913,
+   "evals_year": 7.66,
+   "pass": 0.151,
+   "payouts_year": 0.89
+  },
+  "cost2": {
+   "per_year": 2374,
+   "up": 0.85,
+   "up_1y": 0.547,
+   "median_total": 6541,
+   "p10": -1334,
+   "p90": 16092,
+   "deepest_hole": -2409,
+   "evals_year": 5.64,
+   "pass": 0.258,
+   "payouts_year": 2.03
+  },
+  "real_order": {
+   "per_year_median": 4747,
+   "worst_start": 2945,
+   "up_share": 1.0,
+   "up_after_1y": 0.64,
+   "deepest_hole": -1956
+  }
+ },
+ {
+  "account": "Lucid Flex 150K",
+  "mix": "D",
+  "shares": [
+   0.6,
+   0.4,
+   0.05
+  ],
+  "dev_half": 1114,
+  "full": {
+   "per_year": 1408,
+   "up": 0.772,
+   "up_1y": 0.453,
+   "median_total": 4002,
+   "p10": -2261,
+   "p90": 10768,
+   "deepest_hole": -2487,
+   "evals_year": 3.14,
+   "pass": 0.294,
+   "payouts_year": 1.49
+  },
+  "half": {
+   "per_year": 620,
+   "up": 0.598,
+   "up_1y": 0.326,
+   "median_total": 1345,
+   "p10": -3165,
+   "p90": 7600,
+   "deepest_hole": -3165,
+   "evals_year": 3.73,
+   "pass": 0.228,
+   "payouts_year": 1.0
+  },
+  "none": {
+   "per_year": -12,
+   "up": 0.433,
+   "up_1y": 0.236,
+   "median_total": -813,
+   "p10": -3844,
+   "p90": 4824,
+   "deepest_hole": -3844,
+   "evals_year": 4.55,
+   "pass": 0.177,
+   "payouts_year": 0.69
+  },
+  "noskill": {
+   "per_year": -140,
+   "up": 0.398,
+   "up_1y": 0.232,
+   "median_total": -1439,
+   "p10": -3844,
+   "p90": 4457,
+   "deepest_hole": -3844,
+   "evals_year": 4.74,
+   "pass": 0.166,
+   "payouts_year": 0.62
+  },
+  "cost2": {
+   "per_year": 1164,
+   "up": 0.722,
+   "up_1y": 0.41,
+   "median_total": 3263,
+   "p10": -2487,
+   "p90": 9577,
+   "deepest_hole": -2676,
+   "evals_year": 3.24,
+   "pass": 0.271,
+   "payouts_year": 1.33
+  },
+  "real_order": {
+   "per_year_median": 734,
+   "worst_start": -648,
+   "up_share": 0.82,
+   "up_after_1y": 0.38,
+   "deepest_hole": -4070
+  }
+ },
+ {
+  "account": "Lucid Flex 150K",
+  "mix": "D+We",
+  "shares": [
+   0.6,
+   0.4,
+   0.05
+  ],
+  "dev_half": 1343,
+  "full": {
+   "per_year": 2026,
+   "up": 0.842,
+   "up_1y": 0.542,
+   "median_total": 5757,
+   "p10": -1410,
+   "p90": 13219,
+   "deepest_hole": -2487,
+   "evals_year": 3.43,
+   "pass": 0.314,
+   "payouts_year": 1.93
+  },
+  "half": {
+   "per_year": 920,
+   "up": 0.665,
+   "up_1y": 0.387,
+   "median_total": 2303,
+   "p10": -3165,
+   "p90": 9555,
+   "deepest_hole": -3391,
+   "evals_year": 4.09,
+   "pass": 0.245,
+   "payouts_year": 1.26
+  },
+  "none": {
+   "per_year": 183,
+   "up": 0.494,
+   "up_1y": 0.302,
+   "median_total": -47,
+   "p10": -4070,
+   "p90": 6144,
+   "deepest_hole": -4070,
+   "evals_year": 4.95,
+   "pass": 0.193,
+   "payouts_year": 0.87
+  },
+  "noskill": {
+   "per_year": -27,
+   "up": 0.434,
+   "up_1y": 0.274,
+   "median_total": -829,
+   "p10": -4296,
+   "p90": 5394,
+   "deepest_hole": -4296,
+   "evals_year": 5.19,
+   "pass": 0.179,
+   "payouts_year": 0.76
+  },
+  "cost2": {
+   "per_year": 1649,
+   "up": 0.796,
+   "up_1y": 0.482,
+   "median_total": 4688,
+   "p10": -2107,
+   "p90": 12232,
+   "deepest_hole": -2713,
+   "evals_year": 3.56,
+   "pass": 0.292,
+   "payouts_year": 1.69
+  },
+  "real_order": {
+   "per_year_median": 1922,
+   "worst_start": 1097,
+   "up_share": 1.0,
+   "up_after_1y": 0.61,
+   "deepest_hole": -2487
+  }
+ },
+ {
+  "account": "Lucid Flex 150K",
+  "mix": "D+Wn",
+  "shares": [
+   0.6,
+   0.4,
+   0.1
+  ],
+  "dev_half": 1833,
+  "full": {
+   "per_year": 2495,
+   "up": 0.856,
+   "up_1y": 0.557,
+   "median_total": 6892,
+   "p10": -1188,
+   "p90": 16640,
+   "deepest_hole": -2459,
+   "evals_year": 3.71,
+   "pass": 0.326,
+   "payouts_year": 2.11
+  },
+  "half": {
+   "per_year": 1163,
+   "up": 0.686,
+   "up_1y": 0.408,
+   "median_total": 2877,
+   "p10": -3165,
+   "p90": 10894,
+   "deepest_hole": -3391,
+   "evals_year": 4.4,
+   "pass": 0.246,
+   "payouts_year": 1.36
+  },
+  "none": {
+   "per_year": 148,
+   "up": 0.451,
+   "up_1y": 0.285,
+   "median_total": -652,
+   "p10": -4070,
+   "p90": 6805,
+   "deepest_hole": -4070,
+   "evals_year": 5.27,
+   "pass": 0.189,
+   "payouts_year": 0.86
+  },
+  "noskill": {
+   "per_year": 47,
+   "up": 0.43,
+   "up_1y": 0.283,
+   "median_total": -801,
+   "p10": -4152,
+   "p90": 5989,
+   "deepest_hole": -4296,
+   "evals_year": 5.46,
+   "pass": 0.178,
+   "payouts_year": 0.82
+  },
+  "cost2": {
+   "per_year": 2159,
+   "up": 0.816,
+   "up_1y": 0.53,
+   "median_total": 5901,
+   "p10": -1918,
+   "p90": 15252,
+   "deepest_hole": -2644,
+   "evals_year": 3.82,
+   "pass": 0.308,
+   "payouts_year": 1.92
+  },
+  "real_order": {
+   "per_year_median": 2535,
+   "worst_start": -550,
+   "up_share": 1.0,
+   "up_after_1y": 0.48,
+   "deepest_hole": -4243
+  }
+ },
+ {
+  "account": "Lucid Flex 150K",
+  "mix": "D+Wn+N*",
+  "shares": [
+   0.6,
+   0.4,
+   0.05
+  ],
+  "dev_half": 2626,
+  "full": {
+   "per_year": 3503,
+   "up": 0.867,
+   "up_1y": 0.578,
+   "median_total": 9736,
+   "p10": -1147,
+   "p90": 22836,
+   "deepest_hole": -3296,
+   "evals_year": 4.99,
+   "pass": 0.279,
+   "payouts_year": 2.35
+  },
+  "half": {
+   "per_year": 1857,
+   "up": 0.734,
+   "up_1y": 0.44,
+   "median_total": 4708,
+   "p10": -4296,
+   "p90": 15976,
+   "deepest_hole": -4522,
+   "evals_year": 5.74,
+   "pass": 0.214,
+   "payouts_year": 1.58
+  },
+  "none": {
+   "per_year": 474,
+   "up": 0.516,
+   "up_1y": 0.337,
+   "median_total": 245,
+   "p10": -5426,
+   "p90": 9965,
+   "deepest_hole": -5426,
+   "evals_year": 6.78,
+   "pass": 0.159,
+   "payouts_year": 1.02
+  },
+  "noskill": {
+   "per_year": 377,
+   "up": 0.494,
+   "up_1y": 0.325,
+   "median_total": -80,
+   "p10": -5426,
+   "p90": 9656,
+   "deepest_hole": -5426,
+   "evals_year": 7.01,
+   "pass": 0.152,
+   "payouts_year": 0.99
+  },
+  "cost2": {
+   "per_year": 3153,
+   "up": 0.866,
+   "up_1y": 0.548,
+   "median_total": 8536,
+   "p10": -1596,
+   "p90": 20728,
+   "deepest_hole": -3391,
+   "evals_year": 5.08,
+   "pass": 0.267,
+   "payouts_year": 2.19
+  },
+  "real_order": {
+   "per_year_median": 4601,
+   "worst_start": 2771,
+   "up_share": 1.0,
+   "up_after_1y": 0.5,
+   "deepest_hole": -3720
+  }
+ },
+ {
+  "account": "Phidias Premium 50K",
+  "mix": "D",
+  "shares": [
+   0.6,
+   0.25,
+   0.05
+  ],
+  "dev_half": 566,
+  "full": {
+   "per_year": 942,
+   "up": 0.828,
+   "up_1y": 0.378,
+   "median_total": 2520,
+   "p10": -1160,
+   "p90": 6455,
+   "deepest_hole": -1450,
+   "evals_year": 1.87,
+   "pass": 0.372,
+   "payouts_year": 0.76
+  },
+  "half": {
+   "per_year": 305,
+   "up": 0.61,
+   "up_1y": 0.248,
+   "median_total": 485,
+   "p10": -1740,
+   "p90": 4220,
+   "deepest_hole": -1885,
+   "evals_year": 2.71,
+   "pass": 0.313,
+   "payouts_year": 0.45
+  },
+  "none": {
+   "per_year": -128,
+   "up": 0.363,
+   "up_1y": 0.166,
+   "median_total": -820,
+   "p10": -2320,
+   "p90": 2230,
+   "deepest_hole": -2320,
+   "evals_year": 3.7,
+   "pass": 0.263,
+   "payouts_year": 0.27
+  },
+  "noskill": {
+   "per_year": -218,
+   "up": 0.293,
+   "up_1y": 0.162,
+   "median_total": -1255,
+   "p10": -2320,
+   "p90": 1840,
+   "deepest_hole": -2320,
+   "evals_year": 3.97,
+   "pass": 0.249,
+   "payouts_year": 0.23
+  },
+  "cost2": {
+   "per_year": 785,
+   "up": 0.796,
+   "up_1y": 0.345,
+   "median_total": 2130,
+   "p10": -1305,
+   "p90": 6165,
+   "deepest_hole": -1450,
+   "evals_year": 2.05,
+   "pass": 0.363,
+   "payouts_year": 0.68
+  },
+  "real_order": {
+   "per_year_median": 819,
+   "worst_start": -593,
+   "up_share": 0.87,
+   "up_after_1y": 0.32,
+   "deepest_hole": -1595
+  }
+ },
+ {
+  "account": "Phidias Premium 50K",
+  "mix": "D+We",
+  "shares": [
+   0.6,
+   0.25,
+   0.05
+  ],
+  "dev_half": 663,
+  "full": {
+   "per_year": 1406,
+   "up": 0.878,
+   "up_1y": 0.446,
+   "median_total": 3930,
+   "p10": -385,
+   "p90": 9375,
+   "deepest_hole": -1305,
+   "evals_year": 1.82,
+   "pass": 0.391,
+   "payouts_year": 1.01
+  },
+  "half": {
+   "per_year": 518,
+   "up": 0.656,
+   "up_1y": 0.294,
+   "median_total": 1210,
+   "p10": -1740,
+   "p90": 5620,
+   "deepest_hole": -1885,
+   "evals_year": 2.77,
+   "pass": 0.324,
+   "payouts_year": 0.58
+  },
+  "none": {
+   "per_year": -101,
+   "up": 0.362,
+   "up_1y": 0.184,
+   "median_total": -675,
+   "p10": -2465,
+   "p90": 2715,
+   "deepest_hole": -2465,
+   "evals_year": 4.0,
+   "pass": 0.265,
+   "payouts_year": 0.31
+  },
+  "noskill": {
+   "per_year": -236,
+   "up": 0.288,
+   "up_1y": 0.162,
+   "median_total": -1160,
+   "p10": -2610,
+   "p90": 1795,
+   "deepest_hole": -2610,
+   "evals_year": 4.35,
+   "pass": 0.255,
+   "payouts_year": 0.26
+  },
+  "cost2": {
+   "per_year": 1075,
+   "up": 0.826,
+   "up_1y": 0.384,
+   "median_total": 2810,
+   "p10": -1160,
+   "p90": 8020,
+   "deepest_hole": -1595,
+   "evals_year": 2.12,
+   "pass": 0.364,
+   "payouts_year": 0.85
+  },
+  "real_order": {
+   "per_year_median": 1784,
+   "worst_start": 865,
+   "up_share": 1.0,
+   "up_after_1y": 0.3,
+   "deepest_hole": -1450
+  }
+ },
+ {
+  "account": "Phidias Premium 50K",
+  "mix": "D+Wn",
+  "shares": [
+   0.6,
+   0.25,
+   0.05
+  ],
+  "dev_half": 989,
+  "full": {
+   "per_year": 1689,
+   "up": 0.896,
+   "up_1y": 0.524,
+   "median_total": 4508,
+   "p10": -95,
+   "p90": 10455,
+   "deepest_hole": -1450,
+   "evals_year": 1.94,
+   "pass": 0.409,
+   "payouts_year": 1.18
+  },
+  "half": {
+   "per_year": 582,
+   "up": 0.654,
+   "up_1y": 0.354,
+   "median_total": 1405,
+   "p10": -2030,
+   "p90": 6165,
+   "deepest_hole": -2030,
+   "evals_year": 3.1,
+   "pass": 0.334,
+   "payouts_year": 0.65
+  },
+  "none": {
+   "per_year": -79,
+   "up": 0.368,
+   "up_1y": 0.235,
+   "median_total": -675,
+   "p10": -2610,
+   "p90": 2860,
+   "deepest_hole": -2610,
+   "evals_year": 4.35,
+   "pass": 0.279,
+   "payouts_year": 0.36
+  },
+  "noskill": {
+   "per_year": -180,
+   "up": 0.306,
+   "up_1y": 0.221,
+   "median_total": -820,
+   "p10": -2610,
+   "p90": 2375,
+   "deepest_hole": -2755,
+   "evals_year": 4.6,
+   "pass": 0.264,
+   "payouts_year": 0.32
+  },
+  "cost2": {
+   "per_year": 1428,
+   "up": 0.857,
+   "up_1y": 0.486,
+   "median_total": 3875,
+   "p10": -385,
+   "p90": 10165,
+   "deepest_hole": -1595,
+   "evals_year": 2.17,
+   "pass": 0.387,
+   "payouts_year": 1.06
+  },
+  "real_order": {
+   "per_year_median": 2026,
+   "worst_start": 994,
+   "up_share": 1.0,
+   "up_after_1y": 0.32,
+   "deepest_hole": -3045
+  }
+ },
+ {
+  "account": "Phidias Premium 50K",
+  "mix": "D+Wn+N*",
+  "shares": [
+   0.6,
+   0.1,
+   0.05
+  ],
+  "dev_half": 816,
+  "full": {
+   "per_year": 1616,
+   "up": 0.908,
+   "up_1y": 0.608,
+   "median_total": 4510,
+   "p10": 50,
+   "p90": 9875,
+   "deepest_hole": -1450,
+   "evals_year": 2.2,
+   "pass": 0.423,
+   "payouts_year": 1.18
+  },
+  "half": {
+   "per_year": 623,
+   "up": 0.691,
+   "up_1y": 0.439,
+   "median_total": 1505,
+   "p10": -1885,
+   "p90": 6020,
+   "deepest_hole": -2175,
+   "evals_year": 3.49,
+   "pass": 0.372,
+   "payouts_year": 0.72
+  },
+  "none": {
+   "per_year": -105,
+   "up": 0.376,
+   "up_1y": 0.287,
+   "median_total": -675,
+   "p10": -2900,
+   "p90": 2860,
+   "deepest_hole": -3045,
+   "evals_year": 4.99,
+   "pass": 0.317,
+   "payouts_year": 0.4
+  },
+  "noskill": {
+   "per_year": -210,
+   "up": 0.331,
+   "up_1y": 0.263,
+   "median_total": -965,
+   "p10": -3045,
+   "p90": 2425,
+   "deepest_hole": -3045,
+   "evals_year": 5.34,
+   "pass": 0.306,
+   "payouts_year": 0.37
+  },
+  "cost2": {
+   "per_year": 1391,
+   "up": 0.877,
+   "up_1y": 0.574,
+   "median_total": 3930,
+   "p10": -385,
+   "p90": 8455,
+   "deepest_hole": -1595,
+   "evals_year": 2.43,
+   "pass": 0.411,
+   "payouts_year": 1.07
+  },
+  "real_order": {
+   "per_year_median": 1717,
+   "worst_start": 1054,
+   "up_share": 1.0,
+   "up_after_1y": 0.84,
+   "deepest_hole": -1160
+  }
+ },
+ {
+  "account": "Phidias Premium 100K",
+  "mix": "D",
+  "shares": [
+   0.6,
+   0.25,
+   0.05
+  ],
+  "dev_half": 486,
+  "full": {
+   "per_year": 877,
+   "up": 0.764,
+   "up_1y": 0.3,
+   "median_total": 2615,
+   "p10": -1800,
+   "p90": 7530,
+   "deepest_hole": -1980,
+   "evals_year": 2.01,
+   "pass": 0.304,
+   "payouts_year": 0.62
+  },
+  "half": {
+   "per_year": 184,
+   "up": 0.534,
+   "up_1y": 0.202,
+   "median_total": 255,
+   "p10": -2340,
+   "p90": 4677,
+   "deepest_hole": -2520,
+   "evals_year": 2.85,
+   "pass": 0.245,
+   "payouts_year": 0.36
+  },
+  "none": {
+   "per_year": -317,
+   "up": 0.286,
+   "up_1y": 0.126,
+   "median_total": -1800,
+   "p10": -2880,
+   "p90": 2130,
+   "deepest_hole": -2880,
+   "evals_year": 3.88,
+   "pass": 0.2,
+   "payouts_year": 0.2
+  },
+  "noskill": {
+   "per_year": -411,
+   "up": 0.232,
+   "up_1y": 0.114,
+   "median_total": -1980,
+   "p10": -3060,
+   "p90": 1697,
+   "deepest_hole": -3060,
+   "evals_year": 4.14,
+   "pass": 0.183,
+   "payouts_year": 0.18
+  },
+  "cost2": {
+   "per_year": 701,
+   "up": 0.712,
+   "up_1y": 0.264,
+   "median_total": 1695,
+   "p10": -1980,
+   "p90": 6814,
+   "deepest_hole": -1980,
+   "evals_year": 2.14,
+   "pass": 0.294,
+   "payouts_year": 0.55
+  },
+  "real_order": {
+   "per_year_median": 473,
+   "worst_start": -859,
+   "up_share": 0.83,
+   "up_after_1y": 0.2,
+   "deepest_hole": -1800
+  }
+ },
+ {
+  "account": "Phidias Premium 100K",
+  "mix": "D+We",
+  "shares": [
+   0.6,
+   0.25,
+   0.05
+  ],
+  "dev_half": 609,
+  "full": {
+   "per_year": 1382,
+   "up": 0.828,
+   "up_1y": 0.345,
+   "median_total": 3695,
+   "p10": -1458,
+   "p90": 10046,
+   "deepest_hole": -1800,
+   "evals_year": 2.0,
+   "pass": 0.319,
+   "payouts_year": 0.86
+  },
+  "half": {
+   "per_year": 377,
+   "up": 0.573,
+   "up_1y": 0.226,
+   "median_total": 435,
+   "p10": -2520,
+   "p90": 5280,
+   "deepest_hole": -2520,
+   "evals_year": 2.93,
+   "pass": 0.258,
+   "payouts_year": 0.46
+  },
+  "none": {
+   "per_year": -285,
+   "up": 0.292,
+   "up_1y": 0.146,
+   "median_total": -1620,
+   "p10": -3240,
+   "p90": 2615,
+   "deepest_hole": -3240,
+   "evals_year": 4.13,
+   "pass": 0.202,
+   "payouts_year": 0.24
+  },
+  "noskill": {
+   "per_year": -442,
+   "up": 0.215,
+   "up_1y": 0.128,
+   "median_total": -2160,
+   "p10": -3420,
+   "p90": 1770,
+   "deepest_hole": -3420,
+   "evals_year": 4.47,
+   "pass": 0.194,
+   "payouts_year": 0.19
+  },
+  "cost2": {
+   "per_year": 1050,
+   "up": 0.772,
+   "up_1y": 0.312,
+   "median_total": 2795,
+   "p10": -1800,
+   "p90": 7913,
+   "deepest_hole": -1980,
+   "evals_year": 2.21,
+   "pass": 0.302,
+   "payouts_year": 0.72
+  },
+  "real_order": {
+   "per_year_median": 2121,
+   "worst_start": 331,
+   "up_share": 1.0,
+   "up_after_1y": 0.32,
+   "deepest_hole": -2520
+  }
+ },
+ {
+  "account": "Phidias Premium 100K",
+  "mix": "D+Wn",
+  "shares": [
+   0.6,
+   0.25,
+   0.05
+  ],
+  "dev_half": 1053,
+  "full": {
+   "per_year": 1798,
+   "up": 0.853,
+   "up_1y": 0.44,
+   "median_total": 4850,
+   "p10": -1080,
+   "p90": 12724,
+   "deepest_hole": -1800,
+   "evals_year": 2.07,
+   "pass": 0.336,
+   "payouts_year": 1.05
+  },
+  "half": {
+   "per_year": 518,
+   "up": 0.587,
+   "up_1y": 0.294,
+   "median_total": 615,
+   "p10": -2700,
+   "p90": 6990,
+   "deepest_hole": -2700,
+   "evals_year": 3.21,
+   "pass": 0.266,
+   "payouts_year": 0.55
+  },
+  "none": {
+   "per_year": -260,
+   "up": 0.298,
+   "up_1y": 0.182,
+   "median_total": -1185,
+   "p10": -3240,
+   "p90": 2795,
+   "deepest_hole": -3240,
+   "evals_year": 4.53,
+   "pass": 0.211,
+   "payouts_year": 0.29
+  },
+  "noskill": {
+   "per_year": -359,
+   "up": 0.251,
+   "up_1y": 0.173,
+   "median_total": -1620,
+   "p10": -3420,
+   "p90": 2435,
+   "deepest_hole": -3420,
+   "evals_year": 4.8,
+   "pass": 0.196,
+   "payouts_year": 0.26
+  },
+  "cost2": {
+   "per_year": 1554,
+   "up": 0.812,
+   "up_1y": 0.412,
+   "median_total": 4310,
+   "p10": -1800,
+   "p90": 11810,
+   "deepest_hole": -2160,
+   "evals_year": 2.25,
+   "pass": 0.319,
+   "payouts_year": 0.95
+  },
+  "real_order": {
+   "per_year_median": 1968,
+   "worst_start": 418,
+   "up_share": 1.0,
+   "up_after_1y": 0.23,
+   "deepest_hole": -3060
+  }
+ },
+ {
+  "account": "Phidias Premium 100K",
+  "mix": "D+Wn+N*",
+  "shares": [
+   0.6,
+   0.1,
+   0.05
+  ],
+  "dev_half": 968,
+  "full": {
+   "per_year": 1953,
+   "up": 0.896,
+   "up_1y": 0.582,
+   "median_total": 5460,
+   "p10": -105,
+   "p90": 12350,
+   "deepest_hole": -1800,
+   "evals_year": 2.22,
+   "pass": 0.378,
+   "payouts_year": 1.15
+  },
+  "half": {
+   "per_year": 692,
+   "up": 0.66,
+   "up_1y": 0.39,
+   "median_total": 1715,
+   "p10": -2520,
+   "p90": 7335,
+   "deepest_hole": -2880,
+   "evals_year": 3.47,
+   "pass": 0.316,
+   "payouts_year": 0.67
+  },
+  "none": {
+   "per_year": -171,
+   "up": 0.358,
+   "up_1y": 0.253,
+   "median_total": -1005,
+   "p10": -3600,
+   "p90": 3410,
+   "deepest_hole": -3600,
+   "evals_year": 4.93,
+   "pass": 0.264,
+   "payouts_year": 0.37
+  },
+  "noskill": {
+   "per_year": -309,
+   "up": 0.298,
+   "up_1y": 0.22,
+   "median_total": -1365,
+   "p10": -3780,
+   "p90": 2795,
+   "deepest_hole": -3780,
+   "evals_year": 5.21,
+   "pass": 0.256,
+   "payouts_year": 0.33
+  },
+  "cost2": {
+   "per_year": 1676,
+   "up": 0.85,
+   "up_1y": 0.548,
+   "median_total": 4850,
+   "p10": -645,
+   "p90": 10570,
+   "deepest_hole": -1980,
+   "evals_year": 2.44,
+   "pass": 0.364,
+   "payouts_year": 1.04
+  },
+  "real_order": {
+   "per_year_median": 1912,
+   "worst_start": 1243,
+   "up_share": 1.0,
+   "up_after_1y": 0.75,
+   "deepest_hole": -1980
+  }
+ },
+ {
+  "account": "FundedNext Futures Flex 150K",
+  "mix": "D",
+  "shares": [
+   0.6,
+   0.4,
+   0.05
+  ],
+  "dev_half": 916,
+  "full": {
+   "per_year": 1230,
+   "up": 0.734,
+   "up_1y": 0.428,
+   "median_total": 3677,
+   "p10": -2742,
+   "p90": 10327,
+   "deepest_hole": -2860,
+   "evals_year": 3.15,
+   "pass": 0.296,
+   "payouts_year": 1.41
+  },
+  "half": {
+   "per_year": 343,
+   "up": 0.535,
+   "up_1y": 0.289,
+   "median_total": 553,
+   "p10": -3640,
+   "p90": 6517,
+   "deepest_hole": -3640,
+   "evals_year": 3.84,
+   "pass": 0.223,
+   "payouts_year": 0.91
+  },
+  "none": {
+   "per_year": -312,
+   "up": 0.352,
+   "up_1y": 0.216,
+   "median_total": -1920,
+   "p10": -4420,
+   "p90": 3858,
+   "deepest_hole": -4420,
+   "evals_year": 4.61,
+   "pass": 0.174,
+   "payouts_year": 0.6
+  },
+  "noskill": {
+   "per_year": -414,
+   "up": 0.322,
+   "up_1y": 0.211,
+   "median_total": -2364,
+   "p10": -4680,
+   "p90": 3718,
+   "deepest_hole": -4680,
+   "evals_year": 4.82,
+   "pass": 0.165,
+   "payouts_year": 0.56
+  },
+  "cost2": {
+   "per_year": 965,
+   "up": 0.688,
+   "up_1y": 0.395,
+   "median_total": 2812,
+   "p10": -2860,
+   "p90": 8779,
+   "deepest_hole": -3120,
+   "evals_year": 3.25,
+   "pass": 0.28,
+   "payouts_year": 1.26
+  },
+  "real_order": {
+   "per_year_median": -429,
+   "worst_start": -1119,
+   "up_share": 0.21,
+   "up_after_1y": 0.28,
+   "deepest_hole": -4680
+  }
+ },
+ {
+  "account": "FundedNext Futures Flex 150K",
+  "mix": "D+We",
+  "shares": [
+   0.6,
+   0.4,
+   0.2
+  ],
+  "dev_half": 992,
+  "full": {
+   "per_year": 2050,
+   "up": 0.79,
+   "up_1y": 0.5,
+   "median_total": 4881,
+   "p10": -2466,
+   "p90": 16203,
+   "deepest_hole": -3017,
+   "evals_year": 3.63,
+   "pass": 0.321,
+   "payouts_year": 1.8
+  },
+  "half": {
+   "per_year": 759,
+   "up": 0.572,
+   "up_1y": 0.351,
+   "median_total": 1008,
+   "p10": -3849,
+   "p90": 10319,
+   "deepest_hole": -3900,
+   "evals_year": 4.39,
+   "pass": 0.242,
+   "payouts_year": 1.15
+  },
+  "none": {
+   "per_year": -141,
+   "up": 0.365,
+   "up_1y": 0.262,
+   "median_total": -1563,
+   "p10": -4680,
+   "p90": 5521,
+   "deepest_hole": -4680,
+   "evals_year": 5.23,
+   "pass": 0.188,
+   "payouts_year": 0.77
+  },
+  "noskill": {
+   "per_year": -351,
+   "up": 0.324,
+   "up_1y": 0.242,
+   "median_total": -2196,
+   "p10": -4940,
+   "p90": 4590,
+   "deepest_hole": -4940,
+   "evals_year": 5.52,
+   "pass": 0.171,
+   "payouts_year": 0.68
+  },
+  "cost2": {
+   "per_year": 1650,
+   "up": 0.735,
+   "up_1y": 0.454,
+   "median_total": 3898,
+   "p10": -2858,
+   "p90": 14099,
+   "deepest_hole": -3209,
+   "evals_year": 3.78,
+   "pass": 0.291,
+   "payouts_year": 1.59
+  },
+  "real_order": {
+   "per_year_median": 3911,
+   "worst_start": 424,
+   "up_share": 1.0,
+   "up_after_1y": 0.46,
+   "deepest_hole": -3309
+  }
+ },
+ {
+  "account": "FundedNext Futures Flex 150K",
+  "mix": "D+Wn",
+  "shares": [
+   0.6,
+   0.4,
+   0.1
+  ],
+  "dev_half": 1461,
+  "full": {
+   "per_year": 2196,
+   "up": 0.826,
+   "up_1y": 0.524,
+   "median_total": 5803,
+   "p10": -1852,
+   "p90": 15601,
+   "deepest_hole": -2891,
+   "evals_year": 3.82,
+   "pass": 0.322,
+   "payouts_year": 1.97
+  },
+  "half": {
+   "per_year": 842,
+   "up": 0.622,
+   "up_1y": 0.362,
+   "median_total": 1975,
+   "p10": -3900,
+   "p90": 9859,
+   "deepest_hole": -3900,
+   "evals_year": 4.53,
+   "pass": 0.242,
+   "payouts_year": 1.27
+  },
+  "none": {
+   "per_year": -107,
+   "up": 0.394,
+   "up_1y": 0.255,
+   "median_total": -1422,
+   "p10": -4680,
+   "p90": 5693,
+   "deepest_hole": -4703,
+   "evals_year": 5.37,
+   "pass": 0.186,
+   "payouts_year": 0.81
+  },
+  "noskill": {
+   "per_year": -264,
+   "up": 0.355,
+   "up_1y": 0.239,
+   "median_total": -1826,
+   "p10": -4940,
+   "p90": 5107,
+   "deepest_hole": -4940,
+   "evals_year": 5.56,
+   "pass": 0.18,
+   "payouts_year": 0.75
+  },
+  "cost2": {
+   "per_year": 1886,
+   "up": 0.776,
+   "up_1y": 0.482,
+   "median_total": 5100,
+   "p10": -2472,
+   "p90": 14473,
+   "deepest_hole": -3120,
+   "evals_year": 3.89,
+   "pass": 0.306,
+   "payouts_year": 1.8
+  },
+  "real_order": {
+   "per_year_median": -29,
+   "worst_start": -597,
+   "up_share": 0.47,
+   "up_after_1y": 0.36,
+   "deepest_hole": -5710
+  }
+ },
+ {
+  "account": "FundedNext Futures Flex 150K",
+  "mix": "D+Wn+N*",
+  "shares": [
+   0.6,
+   0.4,
+   0.1
+  ],
+  "dev_half": 2288,
+  "full": {
+   "per_year": 3641,
+   "up": 0.86,
+   "up_1y": 0.54,
+   "median_total": 9898,
+   "p10": -1982,
+   "p90": 25092,
+   "deepest_hole": -3900,
+   "evals_year": 5.13,
+   "pass": 0.271,
+   "payouts_year": 2.22
+  },
+  "half": {
+   "per_year": 1614,
+   "up": 0.658,
+   "up_1y": 0.402,
+   "median_total": 3179,
+   "p10": -5125,
+   "p90": 16692,
+   "deepest_hole": -5200,
+   "evals_year": 5.95,
+   "pass": 0.211,
+   "payouts_year": 1.43
+  },
+  "none": {
+   "per_year": 219,
+   "up": 0.462,
+   "up_1y": 0.306,
+   "median_total": -682,
+   "p10": -6240,
+   "p90": 9635,
+   "deepest_hole": -6240,
+   "evals_year": 7.04,
+   "pass": 0.162,
+   "payouts_year": 0.95
+  },
+  "noskill": {
+   "per_year": -51,
+   "up": 0.407,
+   "up_1y": 0.289,
+   "median_total": -1592,
+   "p10": -6500,
+   "p90": 8335,
+   "deepest_hole": -6500,
+   "evals_year": 7.29,
+   "pass": 0.155,
+   "payouts_year": 0.86
+  },
+  "cost2": {
+   "per_year": 3142,
+   "up": 0.834,
+   "up_1y": 0.518,
+   "median_total": 8350,
+   "p10": -2725,
+   "p90": 22423,
+   "deepest_hole": -4173,
+   "evals_year": 5.2,
+   "pass": 0.261,
+   "payouts_year": 2.05
+  },
+  "real_order": {
+   "per_year_median": 6163,
+   "worst_start": 3495,
+   "up_share": 1.0,
+   "up_after_1y": 0.51,
+   "deepest_hole": -4680
+  }
+ },
+ {
+  "account": "MyFundedFutures Builder 50K",
+  "mix": "D",
+  "shares": [
+   0.6,
+   0.4,
+   0.2
+  ],
+  "dev_half": 646,
+  "full": {
+   "per_year": 1068,
+   "up": 0.776,
+   "up_1y": 0.476,
+   "median_total": 2985,
+   "p10": -1070,
+   "p90": 7412,
+   "deepest_hole": -1284,
+   "evals_year": 2.77,
+   "pass": 0.386,
+   "payouts_year": 1.05
+  },
+  "half": {
+   "per_year": 387,
+   "up": 0.548,
+   "up_1y": 0.356,
+   "median_total": 503,
+   "p10": -1605,
+   "p90": 5259,
+   "deepest_hole": -1605,
+   "evals_year": 3.68,
+   "pass": 0.318,
+   "payouts_year": 0.67
+  },
+  "none": {
+   "per_year": -61,
+   "up": 0.319,
+   "up_1y": 0.25,
+   "median_total": -877,
+   "p10": -1926,
+   "p90": 2686,
+   "deepest_hole": -1926,
+   "evals_year": 4.67,
+   "pass": 0.246,
+   "payouts_year": 0.42
+  },
+  "noskill": {
+   "per_year": -145,
+   "up": 0.284,
+   "up_1y": 0.21,
+   "median_total": -1030,
+   "p10": -1926,
+   "p90": 2147,
+   "deepest_hole": -1926,
+   "evals_year": 4.9,
+   "pass": 0.237,
+   "payouts_year": 0.37
+  },
+  "cost2": {
+   "per_year": 865,
+   "up": 0.713,
+   "up_1y": 0.44,
+   "median_total": 2036,
+   "p10": -1284,
+   "p90": 6835,
+   "deepest_hole": -1391,
+   "evals_year": 2.94,
+   "pass": 0.371,
+   "payouts_year": 0.94
+  },
+  "real_order": {
+   "per_year_median": 1382,
+   "worst_start": -69,
+   "up_share": 0.94,
+   "up_after_1y": 0.55,
+   "deepest_hole": -1498
+  }
+ },
+ {
+  "account": "MyFundedFutures Builder 50K",
+  "mix": "D+We",
+  "shares": [
+   0.6,
+   0.4,
+   0.05
+  ],
+  "dev_half": 801,
+  "full": {
+   "per_year": 1273,
+   "up": 0.883,
+   "up_1y": 0.554,
+   "median_total": 3899,
+   "p10": -283,
+   "p90": 7655,
+   "deepest_hole": -1177,
+   "evals_year": 2.91,
+   "pass": 0.404,
+   "payouts_year": 1.67
+  },
+  "half": {
+   "per_year": 578,
+   "up": 0.693,
+   "up_1y": 0.392,
+   "median_total": 1622,
+   "p10": -1605,
+   "p90": 5108,
+   "deepest_hole": -1712,
+   "evals_year": 3.71,
+   "pass": 0.331,
+   "payouts_year": 1.07
+  },
+  "none": {
+   "per_year": 10,
+   "up": 0.42,
+   "up_1y": 0.264,
+   "median_total": -453,
+   "p10": -2033,
+   "p90": 2907,
+   "deepest_hole": -2033,
+   "evals_year": 4.77,
+   "pass": 0.258,
+   "payouts_year": 0.62
+  },
+  "noskill": {
+   "per_year": -114,
+   "up": 0.35,
+   "up_1y": 0.228,
+   "median_total": -878,
+   "p10": -2140,
+   "p90": 2424,
+   "deepest_hole": -2140,
+   "evals_year": 5.09,
+   "pass": 0.245,
+   "payouts_year": 0.53
+  },
+  "cost2": {
+   "per_year": 1037,
+   "up": 0.846,
+   "up_1y": 0.496,
+   "median_total": 3264,
+   "p10": -783,
+   "p90": 6447,
+   "deepest_hole": -1284,
+   "evals_year": 3.09,
+   "pass": 0.382,
+   "payouts_year": 1.48
+  },
+  "real_order": {
+   "per_year_median": 1343,
+   "worst_start": 843,
+   "up_share": 1.0,
+   "up_after_1y": 0.43,
+   "deepest_hole": -1498
+  }
+ },
+ {
+  "account": "MyFundedFutures Builder 50K",
+  "mix": "D+Wn",
+  "shares": [
+   0.6,
+   0.4,
+   0.05
+  ],
+  "dev_half": 1112,
+  "full": {
+   "per_year": 1678,
+   "up": 0.89,
+   "up_1y": 0.588,
+   "median_total": 5021,
+   "p10": -159,
+   "p90": 10103,
+   "deepest_hole": -1284,
+   "evals_year": 3.32,
+   "pass": 0.421,
+   "payouts_year": 1.78
+  },
+  "half": {
+   "per_year": 777,
+   "up": 0.692,
+   "up_1y": 0.434,
+   "median_total": 1944,
+   "p10": -1712,
+   "p90": 6576,
+   "deepest_hole": -1712,
+   "evals_year": 4.09,
+   "pass": 0.341,
+   "payouts_year": 1.12
+  },
+  "none": {
+   "per_year": 84,
+   "up": 0.431,
+   "up_1y": 0.274,
+   "median_total": -536,
+   "p10": -2033,
+   "p90": 3901,
+   "deepest_hole": -2033,
+   "evals_year": 5.15,
+   "pass": 0.264,
+   "payouts_year": 0.66
+  },
+  "noskill": {
+   "per_year": -10,
+   "up": 0.385,
+   "up_1y": 0.247,
+   "median_total": -787,
+   "p10": -2140,
+   "p90": 3299,
+   "deepest_hole": -2140,
+   "evals_year": 5.37,
+   "pass": 0.253,
+   "payouts_year": 0.59
+  },
+  "cost2": {
+   "per_year": 1491,
+   "up": 0.862,
+   "up_1y": 0.542,
+   "median_total": 4506,
+   "p10": -630,
+   "p90": 9692,
+   "deepest_hole": -1284,
+   "evals_year": 3.45,
+   "pass": 0.402,
+   "payouts_year": 1.66
+  },
+  "real_order": {
+   "per_year_median": 2393,
+   "worst_start": 1251,
+   "up_share": 1.0,
+   "up_after_1y": 0.5,
+   "deepest_hole": -1926
+  }
+ },
+ {
+  "account": "MyFundedFutures Builder 50K",
+  "mix": "D+Wn+N*",
+  "shares": [
+   0.6,
+   0.25,
+   0.05
+  ],
+  "dev_half": 1614,
+  "full": {
+   "per_year": 2477,
+   "up": 0.956,
+   "up_1y": 0.678,
+   "median_total": 7144,
+   "p10": 1595,
+   "p90": 13390,
+   "deepest_hole": -1070,
+   "evals_year": 3.47,
+   "pass": 0.464,
+   "payouts_year": 2.03
+  },
+  "half": {
+   "per_year": 1220,
+   "up": 0.794,
+   "up_1y": 0.499,
+   "median_total": 3388,
+   "p10": -1229,
+   "p90": 8611,
+   "deepest_hole": -1819,
+   "evals_year": 4.46,
+   "pass": 0.394,
+   "payouts_year": 1.25
+  },
+  "none": {
+   "per_year": 367,
+   "up": 0.556,
+   "up_1y": 0.349,
+   "median_total": 436,
+   "p10": -2247,
+   "p90": 5320,
+   "deepest_hole": -2354,
+   "evals_year": 5.79,
+   "pass": 0.327,
+   "payouts_year": 0.78
+  },
+  "noskill": {
+   "per_year": 228,
+   "up": 0.498,
+   "up_1y": 0.329,
+   "median_total": -5,
+   "p10": -2354,
+   "p90": 4947,
+   "deepest_hole": -2461,
+   "evals_year": 6.06,
+   "pass": 0.316,
+   "payouts_year": 0.71
+  },
+  "cost2": {
+   "per_year": 2232,
+   "up": 0.926,
+   "up_1y": 0.631,
+   "median_total": 6716,
+   "p10": 620,
+   "p90": 12745,
+   "deepest_hole": -1177,
+   "evals_year": 3.61,
+   "pass": 0.448,
+   "payouts_year": 1.88
+  },
+  "real_order": {
+   "per_year_median": 2957,
+   "worst_start": 2113,
+   "up_share": 1.0,
+   "up_after_1y": 0.81,
+   "deepest_hole": -1177
+  }
+ }
+]
