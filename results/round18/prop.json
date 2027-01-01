@@ -1,0 +1,446 @@
+[
+ {
+  "account": "Lucid Daily 50K",
+  "mix": "D",
+  "real": {
+   "pass": 0.618,
+   "days": 179.0,
+   "paid_share": 0.358,
+   "first_pay_days": 345.0,
+   "paid": 1290,
+   "fees": 85,
+   "value": 1205,
+   "se": 34,
+   "open": 0.014
+  },
+  "half": {
+   "pass": 0.416,
+   "days": 187.0,
+   "paid_share": 0.163,
+   "first_pay_days": 353.0,
+   "paid": 425,
+   "fees": 85,
+   "value": 339,
+   "se": 19,
+   "open": 0.02
+  },
+  "coin": {
+   "pass": 0.226,
+   "days": 180.0,
+   "paid_share": 0.05,
+   "first_pay_days": 358.0,
+   "paid": 93,
+   "fees": 85,
+   "value": 7,
+   "se": 8,
+   "open": 0.014
+  }
+ },
+ {
+  "account": "Lucid Daily 50K",
+  "mix": "DW",
+  "real": {
+   "pass": 0.649,
+   "days": 130.0,
+   "paid_share": 0.389,
+   "first_pay_days": 247.0,
+   "paid": 1862,
+   "fees": 85,
+   "value": 1776,
+   "se": 47,
+   "open": 0.001
+  },
+  "half": {
+   "pass": 0.42,
+   "days": 139.5,
+   "paid_share": 0.169,
+   "first_pay_days": 265.0,
+   "paid": 526,
+   "fees": 85,
+   "value": 441,
+   "se": 24,
+   "open": 0.003
+  },
+  "coin": {
+   "pass": 0.22,
+   "days": 140.0,
+   "paid_share": 0.048,
+   "first_pay_days": 272.0,
+   "paid": 99,
+   "fees": 85,
+   "value": 14,
+   "se": 9,
+   "open": 0.001
+  }
+ },
+ {
+  "account": "Lucid Daily 50K",
+  "mix": "DM",
+  "real": {
+   "pass": 0.541,
+   "days": 100.5,
+   "paid_share": 0.276,
+   "first_pay_days": 196.0,
+   "paid": 1207,
+   "fees": 85,
+   "value": 1122,
+   "se": 42,
+   "open": 0.001
+  },
+  "half": {
+   "pass": 0.387,
+   "days": 106.0,
+   "paid_share": 0.134,
+   "first_pay_days": 199.0,
+   "paid": 396,
+   "fees": 85,
+   "value": 311,
+   "se": 21,
+   "open": 0.001
+  },
+  "coin": {
+   "pass": 0.239,
+   "days": 106.5,
+   "paid_share": 0.049,
+   "first_pay_days": 200.0,
+   "paid": 106,
+   "fees": 85,
+   "value": 20,
+   "se": 10,
+   "open": 0.001
+  }
+ },
+ {
+  "account": "Lucid Daily 50K",
+  "mix": "DWM",
+  "real": {
+   "pass": 0.552,
+   "days": 82.0,
+   "paid_share": 0.283,
+   "first_pay_days": 156.0,
+   "paid": 1335,
+   "fees": 85,
+   "value": 1250,
+   "se": 46,
+   "open": 0.0
+  },
+  "half": {
+   "pass": 0.379,
+   "days": 86.0,
+   "paid_share": 0.132,
+   "first_pay_days": 163.0,
+   "paid": 401,
+   "fees": 85,
+   "value": 315,
+   "se": 23,
+   "open": 0.0
+  },
+  "coin": {
+   "pass": 0.225,
+   "days": 89.0,
+   "paid_share": 0.048,
+   "first_pay_days": 166.0,
+   "paid": 102,
+   "fees": 85,
+   "value": 16,
+   "se": 9,
+   "open": 0.001
+  }
+ },
+ {
+  "account": "Tradeify Growth Gauntlet 50K",
+  "mix": "D",
+  "real": {
+   "pass": 0.618,
+   "days": 179.0,
+   "paid_share": 0.37,
+   "first_pay_days": 382.0,
+   "paid": 1248,
+   "fees": 95,
+   "value": 1153,
+   "se": 31,
+   "open": 0.014
+  },
+  "half": {
+   "pass": 0.416,
+   "days": 187.0,
+   "paid_share": 0.161,
+   "first_pay_days": 397.0,
+   "paid": 431,
+   "fees": 95,
+   "value": 336,
+   "se": 18,
+   "open": 0.02
+  },
+  "coin": {
+   "pass": 0.226,
+   "days": 180.0,
+   "paid_share": 0.047,
+   "first_pay_days": 408.0,
+   "paid": 97,
+   "fees": 95,
+   "value": 2,
+   "se": 8,
+   "open": 0.014
+  }
+ },
+ {
+  "account": "Tradeify Growth Gauntlet 50K",
+  "mix": "DW",
+  "real": {
+   "pass": 0.649,
+   "days": 130.0,
+   "paid_share": 0.41,
+   "first_pay_days": 273.0,
+   "paid": 1690,
+   "fees": 95,
+   "value": 1595,
+   "se": 38,
+   "open": 0.001
+  },
+  "half": {
+   "pass": 0.42,
+   "days": 139.5,
+   "paid_share": 0.172,
+   "first_pay_days": 295.0,
+   "paid": 518,
+   "fees": 95,
+   "value": 423,
+   "se": 21,
+   "open": 0.003
+  },
+  "coin": {
+   "pass": 0.22,
+   "days": 140.0,
+   "paid_share": 0.047,
+   "first_pay_days": 302.0,
+   "paid": 105,
+   "fees": 95,
+   "value": 10,
+   "se": 9,
+   "open": 0.001
+  }
+ },
+ {
+  "account": "Tradeify Growth Gauntlet 50K",
+  "mix": "DM",
+  "real": {
+   "pass": 0.546,
+   "days": 99.0,
+   "paid_share": 0.293,
+   "first_pay_days": 218.0,
+   "paid": 1077,
+   "fees": 95,
+   "value": 982,
+   "se": 32,
+   "open": 0.0
+  },
+  "half": {
+   "pass": 0.39,
+   "days": 102.0,
+   "paid_share": 0.135,
+   "first_pay_days": 221.0,
+   "paid": 377,
+   "fees": 95,
+   "value": 282,
+   "se": 18,
+   "open": 0.0
+  },
+  "coin": {
+   "pass": 0.245,
+   "days": 101.0,
+   "paid_share": 0.048,
+   "first_pay_days": 226.0,
+   "paid": 102,
+   "fees": 95,
+   "value": 7,
+   "se": 8,
+   "open": 0.0
+  }
+ },
+ {
+  "account": "Tradeify Growth Gauntlet 50K",
+  "mix": "DWM",
+  "real": {
+   "pass": 0.558,
+   "days": 80.0,
+   "paid_share": 0.309,
+   "first_pay_days": 177.0,
+   "paid": 1236,
+   "fees": 95,
+   "value": 1141,
+   "se": 35,
+   "open": 0.0
+  },
+  "half": {
+   "pass": 0.383,
+   "days": 84.0,
+   "paid_share": 0.137,
+   "first_pay_days": 184.5,
+   "paid": 403,
+   "fees": 95,
+   "value": 308,
+   "se": 20,
+   "open": 0.0
+  },
+  "coin": {
+   "pass": 0.232,
+   "days": 88.0,
+   "paid_share": 0.047,
+   "first_pay_days": 180.0,
+   "paid": 106,
+   "fees": 95,
+   "value": 11,
+   "se": 9,
+   "open": 0.0
+  }
+ },
+ {
+  "account": "Tradeify Growth Gauntlet 100K",
+  "mix": "D",
+  "real": {
+   "pass": 0.396,
+   "days": 364.0,
+   "paid_share": 0.234,
+   "first_pay_days": 650.0,
+   "paid": 761,
+   "fees": 170,
+   "value": 591,
+   "se": 25,
+   "open": 0.496
+  },
+  "half": {
+   "pass": 0.176,
+   "days": 369.0,
+   "paid_share": 0.06,
+   "first_pay_days": 682.5,
+   "paid": 156,
+   "fees": 170,
+   "value": -14,
+   "se": 11,
+   "open": 0.547
+  },
+  "coin": {
+   "pass": 0.053,
+   "days": 373.5,
+   "paid_share": 0.008,
+   "first_pay_days": 672.5,
+   "paid": 17,
+   "fees": 170,
+   "value": -153,
+   "se": 3,
+   "open": 0.442
+  }
+ },
+ {
+  "account": "Tradeify Growth Gauntlet 100K",
+  "mix": "DW",
+  "real": {
+   "pass": 0.653,
+   "days": 305.0,
+   "paid_share": 0.502,
+   "first_pay_days": 561.0,
+   "paid": 2248,
+   "fees": 170,
+   "value": 2078,
+   "se": 44,
+   "open": 0.241
+  },
+  "half": {
+   "pass": 0.319,
+   "days": 335.0,
+   "paid_share": 0.152,
+   "first_pay_days": 615.0,
+   "paid": 506,
+   "fees": 170,
+   "value": 336,
+   "se": 22,
+   "open": 0.356
+  },
+  "coin": {
+   "pass": 0.095,
+   "days": 349.0,
+   "paid_share": 0.018,
+   "first_pay_days": 632.0,
+   "paid": 47,
+   "fees": 170,
+   "value": -123,
+   "se": 6,
+   "open": 0.273
+  }
+ },
+ {
+  "account": "Tradeify Growth Gauntlet 100K",
+  "mix": "DM",
+  "real": {
+   "pass": 0.617,
+   "days": 271.0,
+   "paid_share": 0.44,
+   "first_pay_days": 502.5,
+   "paid": 1985,
+   "fees": 170,
+   "value": 1815,
+   "se": 44,
+   "open": 0.128
+  },
+  "half": {
+   "pass": 0.351,
+   "days": 292.0,
+   "paid_share": 0.164,
+   "first_pay_days": 541.0,
+   "paid": 590,
+   "fees": 170,
+   "value": 420,
+   "se": 25,
+   "open": 0.177
+  },
+  "coin": {
+   "pass": 0.14,
+   "days": 299.0,
+   "paid_share": 0.035,
+   "first_pay_days": 566.5,
+   "paid": 96,
+   "fees": 170,
+   "value": -74,
+   "se": 9,
+   "open": 0.136
+  }
+ },
+ {
+  "account": "Tradeify Growth Gauntlet 100K",
+  "mix": "DWM",
+  "real": {
+   "pass": 0.714,
+   "days": 229.5,
+   "paid_share": 0.54,
+   "first_pay_days": 423.0,
+   "paid": 3015,
+   "fees": 170,
+   "value": 2845,
+   "se": 53,
+   "open": 0.053
+  },
+  "half": {
+   "pass": 0.427,
+   "days": 265.0,
+   "paid_share": 0.216,
+   "first_pay_days": 496.0,
+   "paid": 864,
+   "fees": 170,
+   "value": 694,
+   "se": 31,
+   "open": 0.096
+  },
+  "coin": {
+   "pass": 0.155,
+   "days": 276.0,
+   "paid_share": 0.036,
+   "first_pay_days": 475.5,
+   "paid": 112,
+   "fees": 170,
+   "value": -58,
+   "se": 11,
+   "open": 0.078
+  }
+ }
+]

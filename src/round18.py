@@ -68,7 +68,7 @@ def sh(x):
 def judge(r, a, b, S, B):
     """Net daily excess returns r on [a, b): Sharpe, yearly return, worst drop, and alpha against SPY and IEF with HAC t."""
     import statsmodels.api as sm
-    x = r[a:b].dropna(); e = (1 + x).cumprod(); j = pd.concat([x, S, B], axis=1, keys="rsb").dropna(); m = sm.OLS(j.r, sm.add_constant(j[["s", "b"]])).fit(cov_type="HAC", cov_kwds={"maxlags": 10}); t = m.tvalues["const"]
+    x = r[a:b].dropna(); e = (1 + x).cumprod(); j = pd.concat([x, S, B], axis=1, keys=list("rsb")).dropna(); m = sm.OLS(j.r, sm.add_constant(j[["s", "b"]])).fit(cov_type="HAC", cov_kwds={"maxlags": 10}); t = m.tvalues["const"]
     return {"from": str(x.index[0].date()), "to": str(x.index[-1].date()), "sharpe": sh(x), "year%": round(x.mean() * 25200, 1), "vol%": round(x.std() * 25200 / 252 ** .5, 1), "drop%": round(float((e / e.cummax() - 1).min()) * 100, 1), "worst_day%": round(x.min() * 100, 1),
             "alpha%": round(m.params["const"] * 25200, 1), "t": round(float(t), 2), "p": round(float(1 - stats.norm.cdf(t)), 4), "beta_spy": round(m.params["s"], 2), "years_up": f"{(x.groupby(x.index.year).sum() > 0).sum()}/{x.index.year.nunique()}"}
 
@@ -94,7 +94,7 @@ def pairs(P, n=20, z=2.0, cost=C):
 def main():
     P = prices(); R = P.pct_change(fill_method=None); rf = (P["^IRX"].ffill() / 100 / 252).shift(1); ix = P.index; S = R["SPY"] - rf; B = R["IEF"] - rf; F = {}; N = {}
     fd = {s: fday(s) for s in FUT}; zn = fd["ZN"]
-    def mend(r, k, c): on = (left(r.index) < k); return r.where(on, 0) - 2 * c * (left(r.index) == 0)
+    def mend(r, k, c): r = r[:"2026-11-30"] if r.index[-1] < pd.Timestamp("2026-12-30") else r; on = (left(r.index) < k); return r.where(on, 0) - 2 * c * (left(r.index) == 0)
     F["1 month-end bonds"] = (mend(zn, 3, COST["ZN"]), "2019"); N["1 month-end bonds"] = {**{f"{s} last {k}": mend(fd[s], k, COST[s]) for s in ("ZN", "ZB") for k in (2, 3, 4, 5)}, **{f"{s} last {k}": mend(R[s].dropna() - rf, k, C) for s in ("IEF", "TLT") for k in (3, 5)}}
     def vol(cut, lag=1, size=.5): g = (P["^VIX"] / P["^VIX3M"] < cut).astype(float).where(P["^VIX3M"].notna()); w = -size * g.shift(lag); return (w * (R["VIXY"] - rf) - w.diff().abs() * .001).where(R["VIXY"].notna())
     F["2 short volatility"] = (vol(1.0), "2015"); N["2 short volatility"] = {f"cut {c} lag {l}": vol(c, l) for c in (.9, .95, 1.0, 9) for l in (1, 2)}
