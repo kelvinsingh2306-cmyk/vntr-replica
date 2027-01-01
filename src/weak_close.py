@@ -18,6 +18,7 @@ import pandas as pd
 LEDGER = Path(__file__).resolve().parent.parent / "results" / "dashboard" / "paper_w.json"
 START = "2027-01-04"            # first session that can hold a paper trade
 MULT, COST, LEVEL = 5.0, 4.0, .30
+ROOT, INDEX = "ES", "^GSPC"      # plan_paper.py switches these to NQ and ^NDX
 # sessions that are closed or end early (CME equity index futures): never traded, never used as a signal
 SHORT = {"2025-07-03", "2025-07-04", "2025-09-01", "2025-11-27", "2025-11-28", "2025-12-24", "2025-12-25", "2026-01-01", "2026-01-19", "2026-02-16", "2026-04-03", "2026-05-25", "2026-06-19", "2026-07-03", "2026-09-07", "2026-11-26", "2026-11-27", "2026-12-24", "2026-12-25",
          "2027-01-01", "2027-01-18", "2027-02-15", "2027-03-26", "2027-05-31", "2027-06-18", "2027-07-05", "2027-09-06", "2027-11-25", "2027-11-26", "2027-12-24"}
@@ -37,13 +38,13 @@ def front(day):
         for m, c in ((3, "H"), (6, "M"), (9, "U"), (12, "Z")):
             third = pd.Timestamp(y, m, 1); third += pd.Timedelta(days=(4 - third.dayofweek) % 7 + 14)
             if day < third - pd.Timedelta(days=2):
-                return f"ES{c}{y % 100:02d}.CME", day >= third - pd.Timedelta(days=4)
+                return f"{ROOT}{c}{y % 100:02d}.CME", day >= third - pd.Timedelta(days=4)
 
 
 def hourly(period):
     """Hourly bars with each session taken from one contract; `mix` marks sessions that ES=F may have stitched together."""
     days = lambda d: (d.index.tz_convert("America/New_York") + pd.Timedelta(hours=6)).tz_localize(None).normalize()
-    c = yahoo("ES=F", "1h", period); k = {d: front(d) for d in days(c).unique()}; now = pd.Timestamp.now(tz="America/New_York").tz_localize(None).normalize(); out = []
+    c = yahoo(f"{ROOT}=F", "1h", period); k = {d: front(d) for d in days(c).unique()}; now = pd.Timestamp.now(tz="America/New_York").tz_localize(None).normalize(); out = []
     need = {v[0] for d, v in k.items() if d >= now - pd.Timedelta(days=75)}
     for tic in sorted({v[0] for v in k.values()}):
         x = yahoo(tic, "1h", "60d") if tic in need else c.iloc[:0]; mine = [d for d, v in k.items() if v[0] == tic]
@@ -57,7 +58,7 @@ def sessions(period="60d"):
     """One row per session (named by the day it ends): open at 18:00, price at 09:00, high, low, close at 16:00."""
     d = hourly(period); t = d.index.tz_convert("America/New_York"); d = d[(t.hour < 16) | (t.hour >= 18)]; t = d.index.tz_convert("America/New_York"); day = (t + pd.Timedelta(hours=6)).tz_localize(None).normalize(); now = pd.Timestamp.now(tz="America/New_York")
     d = d.assign(h=(t.hour - 18) % 24, day=day); d = d[d.day.dt.dayofweek < 5]; g = d.groupby("day"); s = pd.DataFrame({"open": g.Open.first(), "high": g.High.max(), "low": g.Low.min(), "close": g.Close.last(), "first": g.h.min(), "last": g.h.max(), "bars": g.size(), "mix": g.mix.max().astype(bool)})
-    s["nine"] = d[d.h <= 14].groupby("day").Close.last(); s["nine_h"] = d[d.h <= 14].groupby("day").h.max()
+    s["nine"] = d[d.h <= 14].groupby("day").Close.last(); s["nine_h"] = d[d.h <= 14].groupby("day").h.max(); s["low_nine"] = d[d.h <= 14].groupby("day").Low.min()
     s["full"] = (s["first"] == 0) & (s["last"] == 21) & (s.bars >= 19) & ~s["mix"] & ~s.index.strftime("%Y-%m-%d").isin(list(SHORT)); today = now.tz_localize(None).normalize()
     if now.hour * 60 + now.minute < 970 and today in s.index:
         s.loc[today, "full"] = False                       # still trading, or the last bar may still move
@@ -65,7 +66,7 @@ def sessions(period="60d"):
 
 
 def trend():
-    c = yahoo("^GSPC", "1d", "5y")["Close"]; c.index = pd.DatetimeIndex(c.index).tz_localize(None).normalize(); return pd.DataFrame({"close": c, "avg": c.rolling(200).mean()}).dropna()
+    c = yahoo(INDEX, "1d", "5y")["Close"]; c.index = pd.DatetimeIndex(c.index).tz_localize(None).normalize(); return pd.DataFrame({"close": c, "avg": c.rolling(200).mean()}).dropna()
 
 
 def next_day(d):
