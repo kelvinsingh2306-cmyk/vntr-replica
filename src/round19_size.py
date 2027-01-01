@@ -121,7 +121,7 @@ def many(U, path, e, T, f, caps, split, c, hz, fe, ff, fl, kmax):
     o = np.zeros((len(path), 6))
     for i in numba.prange(len(path)):
         r = life(U, path[i], e, T, f, caps, split, c, hz, fe, ff, fl, kmax)
-        for z in range(6): o[i, z] = r[z]
+        o[i, 0] = r[0]; o[i, 1] = r[1]; o[i, 2] = r[2]; o[i, 3] = r[3]; o[i, 4] = r[4]; o[i, 5] = r[5]
     return o
 
 
