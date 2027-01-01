@@ -50,7 +50,7 @@ def main():
     for k, n in itertools.product((2, 3, 4), (1, 2, 4)):
         rs = []
         for s in ALL:
-            m = M[s]; z = hr[s] / m["sd"]; z[:, :1] = 0; z[:, 21 - n + 1:] = 0; hit = np.abs(np.nan_to_num(z)) > k; on = hit.any(1); e = hit.argmax(1); sd = np.where(on, -np.sign(np.nan_to_num(z)[np.arange(len(e)), e]), 0); rs.append(res(m, sd, e, e + n))
+            m = M[s]; z = (hr[s] / m["sd"]).copy(); z[:, :1] = 0; z[:, 21 - n + 1:] = 0; hit = np.abs(np.nan_to_num(z)) > k; on = hit.any(1); e = hit.argmax(1); sd = np.where(on, -np.sign(np.nan_to_num(z)[np.arange(len(e)), e]), 0); rs.append(res(m, sd, e, e + n))
         G["3 shock fade", (k, n)] = pool(rs)
     for L, t0 in itertools.product((20, 40, 60), (1.5, 2.)):
         rs = []
@@ -61,7 +61,7 @@ def main():
     for k, n in itertools.product((1.5, 2.5), (1, 2)):
         rs = []
         for a, b, w in (("CL", "6C", 1), ("GC", "SI", 1), ("GC", "6A", 1), ("ES", "6J", -1), ("ES", "HG", 1), ("NQ", "RTY", 1), ("HG", "6A", 1)):
-            m = M[b]; z = pd.DataFrame(np.nan_to_num(hr[a] / M[a]["sd"]), M[a]["idx"]).reindex(m["idx"]).fillna(0).to_numpy(); z[:, :8] = 0; z[:, 21 - n + 1:] = 0; hit = np.abs(z) > k; on = hit.any(1); e = hit.argmax(1); rs.append(res(m, np.where(on, w * np.sign(z[np.arange(len(e)), e]), 0), e, e + n))
+            m = M[b]; z = pd.DataFrame(np.nan_to_num(hr[a] / M[a]["sd"]), M[a]["idx"]).reindex(m["idx"]).fillna(0).to_numpy().copy(); z[:, :8] = 0; z[:, 21 - n + 1:] = 0; hit = np.abs(z) > k; on = hit.any(1); e = hit.argmax(1); rs.append(res(m, np.where(on, w * np.sign(z[np.arange(len(e)), e]), 0), e, e + n))
         G["5 lead and lag", (k, n)] = pool(rs)
     for o, w in itertools.product((12, 14, 16), (1, -1)):
         rs = []
