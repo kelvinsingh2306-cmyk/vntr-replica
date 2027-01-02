@@ -1,0 +1,98 @@
+{
+ "D+W 2019-26": {
+  "per_year": 856,
+  "up": 0.906,
+  "up_1y": 0.607,
+  "median_total": 2022,
+  "p10": 29,
+  "p90": 5861,
+  "deepest_hole": -444,
+  "evals_year": 2.29,
+  "pass": 0.479,
+  "payouts_year": 1.42
+ },
+ "D+W 2023-26": {
+  "per_year": 1455,
+  "up": 0.971,
+  "up_1y": 0.767,
+  "median_total": 3945,
+  "p10": 937,
+  "p90": 8309,
+  "deepest_hole": -356,
+  "evals_year": 2.37,
+  "pass": 0.567,
+  "payouts_year": 2.03
+ },
+ "drawn setup 2019-26": {
+  "per_year": -297,
+  "up": 0.0,
+  "up_1y": 0.0,
+  "median_total": -889,
+  "p10": -978,
+  "p90": -800,
+  "deepest_hole": -978,
+  "evals_year": 3.34,
+  "pass": 0.004,
+  "payouts_year": 0.0
+ },
+ "drawn setup 2023-26": {
+  "per_year": -260,
+  "up": 0.0,
+  "up_1y": 0.0,
+  "median_total": -800,
+  "p10": -889,
+  "p90": -711,
+  "deepest_hole": -889,
+  "evals_year": 2.93,
+  "pass": 0.008,
+  "payouts_year": 0.0
+ },
+ "every flip, both sides 2019-26": {
+  "per_year": -691,
+  "up": 0.0,
+  "up_1y": 0.0,
+  "median_total": -2045,
+  "p10": -2223,
+  "p90": -1956,
+  "deepest_hole": -2223,
+  "evals_year": 7.78,
+  "pass": 0.014,
+  "payouts_year": 0.0
+ },
+ "every flip, both sides 2023-26": {
+  "per_year": -631,
+  "up": 0.0,
+  "up_1y": 0.001,
+  "median_total": -1867,
+  "p10": -2045,
+  "p90": -1778,
+  "deepest_hole": -2045,
+  "evals_year": 7.13,
+  "pass": 0.026,
+  "payouts_year": 0.0
+ },
+ "D+W+drawn setup 2019-26": {
+  "per_year": -290,
+  "up": 0.087,
+  "up_1y": 0.079,
+  "median_total": -1156,
+  "p10": -1334,
+  "p90": -166,
+  "deepest_hole": -1334,
+  "evals_year": 4.31,
+  "pass": 0.063,
+  "payouts_year": 0.14
+ },
+ "D+W+drawn setup 2023-26": {
+  "per_year": -28,
+  "up": 0.316,
+  "up_1y": 0.245,
+  "median_total": -515,
+  "p10": -1156,
+  "p90": 1843,
+  "deepest_hole": -1156,
+  "evals_year": 3.94,
+  "pass": 0.142,
+  "payouts_year": 0.45
+ }
+}
