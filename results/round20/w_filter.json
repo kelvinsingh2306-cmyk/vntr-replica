@@ -1,0 +1,322 @@
+{
+ "stop None, last 30 min, delta": {
+  "2010-18": {
+   "n_sold": 246,
+   "sold": 0.051,
+   "win_sold": 0.63,
+   "n_not": 146,
+   "not_sold": 0.084,
+   "win_not": 0.64,
+   "t_diff": -0.96
+  },
+  "2019-26": {
+   "n_sold": 235,
+   "sold": 0.088,
+   "win_sold": 0.62,
+   "n_not": 136,
+   "not_sold": -0.008,
+   "win_not": 0.57,
+   "t_diff": 1.83
+  }
+ },
+ "stop None, last 30 min, price": {
+  "2010-18": {
+   "n_sold": 257,
+   "sold": 0.049,
+   "win_sold": 0.63,
+   "n_not": 135,
+   "not_sold": 0.089,
+   "win_not": 0.64,
+   "t_diff": -1.14
+  },
+  "2019-26": {
+   "n_sold": 256,
+   "sold": 0.067,
+   "win_sold": 0.61,
+   "n_not": 115,
+   "not_sold": 0.021,
+   "win_not": 0.58,
+   "t_diff": 0.81
+  }
+ },
+ "stop None, last 60 min, delta": {
+  "2010-18": {
+   "n_sold": 280,
+   "sold": 0.051,
+   "win_sold": 0.62,
+   "n_not": 112,
+   "not_sold": 0.094,
+   "win_not": 0.66,
+   "t_diff": -1.18
+  },
+  "2019-26": {
+   "n_sold": 254,
+   "sold": 0.081,
+   "win_sold": 0.63,
+   "n_not": 117,
+   "not_sold": -0.007,
+   "win_not": 0.55,
+   "t_diff": 1.59
+  }
+ },
+ "stop None, last 60 min, price": {
+  "2010-18": {
+   "n_sold": 291,
+   "sold": 0.055,
+   "win_sold": 0.63,
+   "n_not": 101,
+   "not_sold": 0.087,
+   "win_not": 0.63,
+   "t_diff": -0.9
+  },
+  "2019-26": {
+   "n_sold": 278,
+   "sold": 0.076,
+   "win_sold": 0.64,
+   "n_not": 93,
+   "not_sold": -0.017,
+   "win_not": 0.49,
+   "t_diff": 1.45
+  }
+ },
+ "stop None, last 120 min, delta": {
+  "2010-18": {
+   "n_sold": 301,
+   "sold": 0.067,
+   "win_sold": 0.64,
+   "n_not": 91,
+   "not_sold": 0.051,
+   "win_not": 0.58,
+   "t_diff": 0.4
+  },
+  "2019-26": {
+   "n_sold": 278,
+   "sold": 0.094,
+   "win_sold": 0.64,
+   "n_not": 93,
+   "not_sold": -0.069,
+   "win_not": 0.49,
+   "t_diff": 2.65
+  }
+ },
+ "stop None, last 120 min, price": {
+  "2010-18": {
+   "n_sold": 324,
+   "sold": 0.068,
+   "win_sold": 0.64,
+   "n_not": 68,
+   "not_sold": 0.037,
+   "win_not": 0.57,
+   "t_diff": 0.7
+  },
+  "2019-26": {
+   "n_sold": 292,
+   "sold": 0.072,
+   "win_sold": 0.62,
+   "n_not": 79,
+   "not_sold": -0.019,
+   "win_not": 0.53,
+   "t_diff": 1.29
+  }
+ },
+ "stop None, last 180 min, delta": {
+  "2010-18": {
+   "n_sold": 319,
+   "sold": 0.058,
+   "win_sold": 0.62,
+   "n_not": 73,
+   "not_sold": 0.084,
+   "win_not": 0.67,
+   "t_diff": -0.6
+  },
+  "2019-26": {
+   "n_sold": 294,
+   "sold": 0.065,
+   "win_sold": 0.62,
+   "n_not": 77,
+   "not_sold": 0.007,
+   "win_not": 0.53,
+   "t_diff": 0.89
+  }
+ },
+ "stop None, last 180 min, price": {
+  "2010-18": {
+   "n_sold": 337,
+   "sold": 0.064,
+   "win_sold": 0.64,
+   "n_not": 55,
+   "not_sold": 0.057,
+   "win_not": 0.6,
+   "t_diff": 0.13
+  },
+  "2019-26": {
+   "n_sold": 314,
+   "sold": 0.05,
+   "win_sold": 0.61,
+   "n_not": 57,
+   "not_sold": 0.069,
+   "win_not": 0.58,
+   "t_diff": -0.24
+  }
+ },
+ "stop 0.5, last 30 min, delta": {
+  "2010-18": {
+   "n_sold": 246,
+   "sold": 0.048,
+   "win_sold": 0.61,
+   "n_not": 146,
+   "not_sold": 0.069,
+   "win_not": 0.62,
+   "t_diff": -0.63
+  },
+  "2019-26": {
+   "n_sold": 235,
+   "sold": 0.069,
+   "win_sold": 0.6,
+   "n_not": 136,
+   "not_sold": 0.012,
+   "win_not": 0.54,
+   "t_diff": 1.29
+  }
+ },
+ "stop 0.5, last 30 min, price": {
+  "2010-18": {
+   "n_sold": 257,
+   "sold": 0.05,
+   "win_sold": 0.61,
+   "n_not": 135,
+   "not_sold": 0.067,
+   "win_not": 0.62,
+   "t_diff": -0.5
+  },
+  "2019-26": {
+   "n_sold": 256,
+   "sold": 0.052,
+   "win_sold": 0.59,
+   "n_not": 115,
+   "not_sold": 0.04,
+   "win_not": 0.55,
+   "t_diff": 0.25
+  }
+ },
+ "stop 0.5, last 60 min, delta": {
+  "2010-18": {
+   "n_sold": 280,
+   "sold": 0.041,
+   "win_sold": 0.6,
+   "n_not": 112,
+   "not_sold": 0.091,
+   "win_not": 0.65,
+   "t_diff": -1.39
+  },
+  "2019-26": {
+   "n_sold": 254,
+   "sold": 0.072,
+   "win_sold": 0.6,
+   "n_not": 117,
+   "not_sold": -0.004,
+   "win_not": 0.51,
+   "t_diff": 1.66
+  }
+ },
+ "stop 0.5, last 60 min, price": {
+  "2010-18": {
+   "n_sold": 291,
+   "sold": 0.048,
+   "win_sold": 0.61,
+   "n_not": 101,
+   "not_sold": 0.077,
+   "win_not": 0.62,
+   "t_diff": -0.78
+  },
+  "2019-26": {
+   "n_sold": 278,
+   "sold": 0.064,
+   "win_sold": 0.61,
+   "n_not": 93,
+   "not_sold": -0.001,
+   "win_not": 0.46,
+   "t_diff": 1.25
+  }
+ },
+ "stop 0.5, last 120 min, delta": {
+  "2010-18": {
+   "n_sold": 301,
+   "sold": 0.06,
+   "win_sold": 0.62,
+   "n_not": 91,
+   "not_sold": 0.043,
+   "win_not": 0.57,
+   "t_diff": 0.44
+  },
+  "2019-26": {
+   "n_sold": 278,
+   "sold": 0.074,
+   "win_sold": 0.61,
+   "n_not": 93,
+   "not_sold": -0.03,
+   "win_not": 0.47,
+   "t_diff": 2.14
+  }
+ },
+ "stop 0.5, last 120 min, price": {
+  "2010-18": {
+   "n_sold": 324,
+   "sold": 0.061,
+   "win_sold": 0.62,
+   "n_not": 68,
+   "not_sold": 0.028,
+   "win_not": 0.57,
+   "t_diff": 0.75
+  },
+  "2019-26": {
+   "n_sold": 292,
+   "sold": 0.053,
+   "win_sold": 0.59,
+   "n_not": 79,
+   "not_sold": 0.029,
+   "win_not": 0.51,
+   "t_diff": 0.44
+  }
+ },
+ "stop 0.5, last 180 min, delta": {
+  "2010-18": {
+   "n_sold": 319,
+   "sold": 0.05,
+   "win_sold": 0.6,
+   "n_not": 73,
+   "not_sold": 0.08,
+   "win_not": 0.66,
+   "t_diff": -0.72
+  },
+  "2019-26": {
+   "n_sold": 294,
+   "sold": 0.055,
+   "win_sold": 0.59,
+   "n_not": 77,
+   "not_sold": 0.022,
+   "win_not": 0.51,
+   "t_diff": 0.59
+  }
+ },
+ "stop 0.5, last 180 min, price": {
+  "2010-18": {
+   "n_sold": 337,
+   "sold": 0.054,
+   "win_sold": 0.61,
+   "n_not": 55,
+   "not_sold": 0.065,
+   "win_not": 0.6,
+   "t_diff": -0.23
+  },
+  "2019-26": {
+   "n_sold": 314,
+   "sold": 0.042,
+   "win_sold": 0.58,
+   "n_not": 57,
+   "not_sold": 0.084,
+   "win_not": 0.56,
+   "t_diff": -0.67
+  }
+ }
+}
